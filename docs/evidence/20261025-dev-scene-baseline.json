@@ -1,0 +1,332 @@
+{
+  "capturedUTC": "2026-10-25T07:53:13.041142+00:00",
+  "gitBranch": "dev",
+  "baselineCommit": "<redacted>",
+  "processPresent": [
+    "71376"
+  ],
+  "artifact": {
+    "workspaceSHA256": "5651fc7835a73e66965edec99ddc0a3533830ad2273eac6d8b0de68d3613c70d",
+    "installedSHA256": "5651fc7835a73e66965edec99ddc0a3533830ad2273eac6d8b0de68d3613c70d",
+    "bytes": 1947599216,
+    "manifest": {
+      "createdAtUTC": "2026-10-24T16:02:18Z",
+      "target": "arm64-apple-ios15.0-macabi",
+      "sdkVersion": "27.0",
+      "sourceSHA256": "931ac82573b34d77aee38ccc05ce23d9d10f9b2b31c7a1b67206cd1cf331375d",
+      "dylibSHA256": "5651fc7835a73e66965edec99ddc0a3533830ad2273eac6d8b0de68d3613c70d"
+    }
+  },
+  "frame": {
+    "vSyncRequested": 0,
+    "vSyncSetterWrites": 0,
+    "targetFrameRateRequested": 120,
+    "targetFrameRateCurrent": 120,
+    "targetFrameRateGetterReads": 1173,
+    "vSyncGetterReads": 1173,
+    "displayPresentation": [
+      {
+        "recentP95IntervalMs": 8.333541656611487,
+        "presentedFrames": 135550,
+        "lifetimeWindowSeconds": 1175.864430708345,
+        "recentIntervalCount": 512,
+        "recentRateHz": 119.53326113646916,
+        "recentWindowSeconds": 4.283326625009067,
+        "lifetimeRateHz": 115.27604412555007,
+        "layerIdentity": "0x749e871620",
+        "callbacks": 135873,
+        "skippedOrUnpresented": 323,
+        "measurement": "MTLDrawable.presentedTime via addPresentedHandler",
+        "nonIncreasingTimestamps": 0,
+        "recentMeanIntervalMs": 8.365872314470835
+      }
+    ],
+    "targetFrameRateSetterWrites": 2,
+    "timeUTC": "2026-10-25T07:53:07Z",
+    "vSyncCurrent": 0,
+    "pid": 71376
+  },
+  "fx": {
+    "pid": 71376,
+    "requestedEnabled": true,
+    "controllerActive": true,
+    "pending": false,
+    "error": null
+  },
+  "fxGPU": {
+    "active": true,
+    "successfulFXCompleted": 129605,
+    "encoded": 129606,
+    "committed": 129606,
+    "errors": 0,
+    "failed": false,
+    "lastObservedPath": "spatial",
+    "lastSuccessfulFXCompletedFrameSequence": 3619592
+  },
+  "precision": {
+    "pid": 71376,
+    "timeUTC": "2026-10-25T07:34:42Z",
+    "liveHGSceneRTSize": "UnityEngine.Vector2Int raw=000007e0,000004ec int=2016,1260 float=0.000,0.000",
+    "liveHGFinalRTSize": "UnityEngine.Vector2Int raw=00000bd0,00000762 int=3024,1890 float=0.000,0.000",
+    "lastSelectedScale": 0.6666666865348816,
+    "lastHGRemappedRenderingScale": null
+  },
+  "metal": {
+    "pid": 71376,
+    "timeUTC": "2026-10-25T07:52:42Z",
+    "completedCommandBuffers": 398879,
+    "errorCommandBuffers": 0,
+    "renderTargetShapes": [
+      {
+        "shape": "color:1008x630:1:10:Other",
+        "count": 128955
+      },
+      {
+        "shape": "color:1008x630:1:55:R32Float",
+        "count": 128955
+      },
+      {
+        "shape": "color:1008x630:1:92:Other",
+        "count": 128955
+      },
+      {
+        "shape": "color:1024x1024:1:10:Other",
+        "count": 2
+      },
+      {
+        "shape": "color:1024x32:1:115:RGBA16Float",
+        "count": 2
+      },
+      {
+        "shape": "color:128x128:1:92:Other",
+        "count": 132968
+      },
+      {
+        "shape": "color:1920x1200:1:80:BGRA8Unorm",
+        "count": 4
+      },
+      {
+        "shape": "color:2016x1260:1:55:R32Float",
+        "count": 262424
+      },
+      {
+        "shape": "color:2016x1260:1:70:RGBA8Unorm",
+        "count": 262424
+      },
+      {
+        "shape": "color:2016x1260:1:71:RGBA8Unorm_sRGB",
+        "count": 131212
+      },
+      {
+        "shape": "color:2016x1260:1:90:Other",
+        "count": 384309
+      },
+      {
+        "shape": "color:2016x1260:1:92:Other",
+        "count": 513264
+      },
+      {
+        "shape": "color:256x64:1:92:Other",
+        "count": 132969
+      },
+      {
+        "shape": "color:300x300:1:71:RGBA8Unorm_sRGB",
+        "count": 1
+      },
+      {
+        "shape": "color:300x450:1:71:RGBA8Unorm_sRGB",
+        "count": 1
+      },
+      {
+        "shape": "color:3024x1890:1:55:R32Float",
+        "count": 2
+      },
+      {
+        "shape": "color:3024x1890:1:70:RGBA8Unorm",
+        "count": 695
+      },
+      {
+        "shape": "color:3024x1890:1:71:RGBA8Unorm_sRGB",
+        "count": 4
+      },
+      {
+        "shape": "color:3024x1890:1:80:BGRA8Unorm",
+        "count": 265951
+      },
+      {
+        "shape": "color:3024x1890:1:90:Other",
+        "count": 2
+      },
+      {
+        "shape": "color:3024x1890:1:92:Other",
+        "count": 576
+      },
+      {
+        "shape": "color:32x32:1:92:Other",
+        "count": 132968
+      },
+      {
+        "shape": "color:512x512:1:10:Other",
+        "count": 128945
+      },
+      {
+        "shape": "color:512x512:1:30:Other",
+        "count": 128945
+      },
+      {
+        "shape": "color:600x2:1:70:RGBA8Unorm",
+        "count": 1
+      },
+      {
+        "shape": "color:600x374:1:70:RGBA8Unorm",
+        "count": 6268
+      },
+      {
+        "shape": "color:600x522:1:70:RGBA8Unorm",
+        "count": 1
+      },
+      {
+        "shape": "color:600x556:1:70:RGBA8Unorm",
+        "count": 126654
+      },
+      {
+        "shape": "color:600x600:1:71:RGBA8Unorm_sRGB",
+        "count": 1
+      },
+      {
+        "shape": "color:600x900:1:71:RGBA8Unorm_sRGB",
+        "count": 1
+      },
+      {
+        "shape": "color:64x64:1:115:RGBA16Float",
+        "count": 128955
+      },
+      {
+        "shape": "color:768x768:1:70:RGBA8Unorm",
+        "count": 2
+      },
+      {
+        "shape": "depth:1008x630:1:252:Depth32Float",
+        "count": 128955
+      },
+      {
+        "shape": "depth:12288x8192:1:250:Other",
+        "count": 77
+      },
+      {
+        "shape": "depth:1920x1200:1:260:Depth32Float_Stencil8",
+        "count": 2
+      },
+      {
+        "shape": "depth:1x1:1:250:Other",
+        "count": 3
+      },
+      {
+        "shape": "depth:2016x1260:1:260:Depth32Float_Stencil8",
+        "count": 515521
+      },
+      {
+        "shape": "depth:2048x2048:1:250:Other",
+        "count": 129101
+      },
+      {
+        "shape": "depth:3024x1890:1:260:Depth32Float_Stencil8",
+        "count": 133672
+      },
+      {
+        "shape": "stencil:1920x1200:1:260:Depth32Float_Stencil8",
+        "count": 2
+      },
+      {
+        "shape": "stencil:2016x1260:1:260:Depth32Float_Stencil8",
+        "count": 515521
+      },
+      {
+        "shape": "stencil:3024x1890:1:260:Depth32Float_Stencil8",
+        "count": 133672
+      }
+    ]
+  },
+  "memory": {
+    "residentBytes": 3169779712,
+    "label": "periodic",
+    "physicalMemoryBytes": 51539607552,
+    "dirtyLimitBytesRemaining": 0,
+    "metalCurrentAllocatedBytes": 3291217920,
+    "fixedProcessLimitVerified": false,
+    "schema": "ufr.memory-snapshot.v1",
+    "timeUnixSeconds": 1792914762.977468,
+    "taskInfoKernReturn": 0,
+    "taskInfoReturnedIntegers": 93,
+    "metalRecommendedWorkingSetBytes": 40200896512,
+    "interpretation": "Point-in-time public task_info and Metal gauges. Null is unavailable; zero remaining does not establish an unlimited budget. Metal allocations can overlap process footprint. Recommended working set is a performance guideline, not a process cap.",
+    "physFootprintBytes": 6358798824,
+    "pid": 71376,
+    "compressedBytes": 756744192,
+    "hasUnifiedMemory": true
+  },
+  "configurationSHA256": "ef8d8f410de253e85ffee5a7d9966922a3951052a86adf5e30cef1d463d73a31",
+  "fxPreferenceSHA256": "70e4ceab61c84dfef341cb5cf0136b3e6f1b2586e7a10d3f11b467711fe4ef0d",
+  "configuration": {
+    "UFR_OBSERVE_ONLY": 0,
+    "UFR_FPS": 120,
+    "UFR_VSYNC": 0,
+    "UFR_QUALITY": 2,
+    "UFR_PRECISION": 2,
+    "UFR_PRECISION_NATIVE_RES": 0,
+    "UFR_METALFX": 0,
+    "UFR_METALFX_INPUT_SCALE": 1.0,
+    "UFR_METALFX_OUTPUT": 0,
+    "UFR_DISTANCE": 2,
+    "UFR_EFFECTS": 2,
+    "UFR_SSR_SAMPLES": 16,
+    "UFR_CSM_QUALITY": 0,
+    "UFR_DISTANCE_FORCE_LOD0": 1,
+    "UFR_HG_SCENE_STREAM_FIX": 1,
+    "UFR_SCENE_STREAM_RADIUS": 512,
+    "UFR_RESOLUTION_GUARD": 1,
+    "UFR_INPUT_SCALE_GUARD": 1,
+    "UFR_DESKTOP": 0,
+    "UFR_TEXTURE": 2,
+    "UFR_TEXTURE_CODE": 1,
+    "UFR_TEXTURE_BUDGET_MB": 4096,
+    "UFR_TEXTURE_FORCE_ALL": 1,
+    "UFR_RT": 1,
+    "UFR_RT_FORCE": 1,
+    "UFR_RT_TRACE": 0,
+    "UFR_RT_MSL": 1,
+    "UFR_RT_NATIVE_CAP": 0,
+    "UFR_MTL": 1,
+    "UFR_DEV": 0,
+    "UFR_CAPTURE": 0,
+    "UFR_HID": 1,
+    "UFR_HID_GAIN": 0.6,
+    "UFR_SAMPLE_SECONDS": 60,
+    "UFR_PC_TEXTURES": 0,
+    "UFR_PC_TEXTURE_BATCH": 1,
+    "UFR_PC_TEXTURE_BUDGET_MB": 8192,
+    "UFR_PC_TEXTURE_DRAW_AUDIT": 0,
+    "UFR_PC_TEXTURE_EXTERNAL": 0,
+    "UFR_PC_TEXTURE_MATERIAL_SCAN_INTERVAL": 300,
+    "UFR_PC_TEXTURE_STATUS_INTERVAL": 300,
+    "UFR_FEATURE_LOG": 1,
+    "UFR_CONTACT_SHADOW": 1,
+    "UFR_GTAO": 1,
+    "UFR_SSR": 0,
+    "UFR_SSR_MARK_DIRTY": 0,
+    "UFR_SSR_AFTER": 120,
+    "UFR_SSR_UNSAFE_EXPERIMENT": 0
+  },
+  "fxPreference": {
+    "schema": "ufr-fx-preference-v1",
+    "enabled": true
+  },
+  "feedback": "User confirmed interactive scene and that image is no longer blurry. No new controlled image A/B performed.",
+  "limitations": [
+    "Values are point-in-time; individual status timestamps differ. Do not merge counters from different PIDs.",
+    "FX preference drives the plugin CPP Spatial graft; this does not prove the game-native MetalFX scaler.",
+    "Current source has comment/whitespace edits after artifact build; rebuild before claiming source/installed binary correspondence.",
+    "No measured shader factory latency exists in the current plugin.",
+    "Short recent frame window is not whole-game sustained120FPS."
+  ]
+}

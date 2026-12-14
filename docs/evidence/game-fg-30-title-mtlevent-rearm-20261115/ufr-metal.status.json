@@ -1,0 +1,248 @@
+{
+  "gpuDurationMeanNs" : 2294829,
+  "present" : {
+    "measurement" : "CPU present request; not display FPS",
+    "presentCalls" : 12379,
+    "recentPresentRateHz" : 101.14067636030114,
+    "recentIntervalCount" : 512,
+    "presentWindowSeconds" : 177.89611495804274,
+    "presentRateHz" : 69.579934350558375,
+    "presentMeanIntervalMs" : 9.8872188320910936,
+    "presentP95IntervalMs" : 17.429500003345311
+  },
+  "indexedDrawCalls" : 394278,
+  "colorPasses" : 100921,
+  "indirectDrawCalls" : 19826,
+  "drawCalls" : 101922,
+  "submittedVertices" : 342900,
+  "cppSpatialContinuous" : {
+    "lastTransitionCandidateFrameSequence" : 0,
+    "poolFactoryCount" : 2,
+    "reuse" : 9621,
+    "lastUnsupportedAtSeconds" : 0,
+    "errors" : 0,
+    "lastSuccessfulFXCompletedFrameSequence" : 176978,
+    "completed" : 9623,
+    "transitionPassThroughStreak" : 0,
+    "dropped" : 0,
+    "selected" : 9623,
+    "committed" : 9623,
+    "generation" : 1,
+    "transitionPassThroughCandidates" : 0,
+    "stopping" : false,
+    "gpuDurationMaxSeconds" : 0.021857916668523103,
+    "tag" : "metalfx-spatial-075-native",
+    "gpuStartTime" : 272334.47308212501,
+    "until" : 1.7976931348623157e+308,
+    "lastObservedPath" : "spatial",
+    "outputCount" : 2,
+    "inFlight" : 0,
+    "gpuEndTime" : 272502.45459400001,
+    "active" : true,
+    "firstUnsupported" : null,
+    "transitionWindowSeconds" : 0.5,
+    "encoded" : 9623,
+    "gpuDurationTotalSeconds" : 37.416643370990641,
+    "successfulFXCompleted" : 9623,
+    "failed" : false,
+    "unsupportedPassThroughCandidates" : 0,
+    "expired" : false,
+    "persistent" : true,
+    "lastNativeCandidateFrameSequence" : 0,
+    "lastUnsupportedCandidateFrameSequence" : 0,
+    "firstFailure" : null,
+    "peakInFlight" : 2,
+    "notBefore" : 13.924583,
+    "gpuTimingValidCount" : 9623,
+    "nativePassThroughCandidates" : 0,
+    "transitionPassThroughLimit" : 8,
+    "applied" : 9623
+  },
+  "errorCommandBuffers" : 0,
+  "renderPasses" : 100925,
+  "shaderTiming" : {
+    "gaps" : [
+      "stitchedLibrary",
+      "intersectionFunctionTable",
+      "asyncFunctionConstantValues"
+    ],
+    "clock" : "CLOCK_UPTIME_RAW",
+    "recordsCompleted" : 0,
+    "events" : [
+
+    ],
+    "recordsPending" : 0,
+    "slowEvents" : [
+
+    ],
+    "coverage" : [
+      "library",
+      "computePipeline",
+      "renderPipeline",
+      "compiler"
+    ],
+    "stopReason" : null,
+    "configuredSeconds" : 120,
+    "stopped" : false,
+    "capacity" : 512,
+    "startedMonotonicNs" : 0,
+    "enabled" : false,
+    "recordsAdmitted" : 0,
+    "captureToken" : 0,
+    "recordsDropped" : 0,
+    "clockCorrelation" : "entry\/submit\/completionMonotonicNs divided by 1e9 share mach_absolute_time uptime with MTLDrawable.presentedTime; API elapsed is not pure compiler CPU time",
+    "functionFactoriesEnabled" : false
+  },
+  "shaderCache" : {
+    "coverage" : "classic render descriptor factories, sync\/async; system Metal HUD excluded; compute archives require qualified explicit experiment; original compute\/function\/Metal4 execution passes through",
+    "policy" : "GPU\/OS\/game-build\/RT-policy namespace; utility-queue device compilation; atomic bounded files; normal Metal fallback preserved",
+    "unsupportedFactoryCalls" : 0,
+    "requested" : false,
+    "stores" : [
+
+    ]
+  },
+  "depthPasses" : 39662,
+  "submittedIndices" : 2846377773,
+  "gpuDurationSamples" : 39009,
+  "completedCommandBuffers" : 39009,
+  "timeUTC" : "2026-11-15T13:37:50Z",
+  "displayPresentation" : [
+    {
+      "recentP95IntervalMs" : 99.999875004868954,
+      "presentedFrames" : 4786,
+      "lifetimeWindowSeconds" : 174.4662900416879,
+      "recentIntervalCount" : 512,
+      "recentRateHz" : 29.602556623983475,
+      "recentWindowSeconds" : 17.29580341669498,
+      "lifetimeRateHz" : 27.426501697586662,
+      "layerIdentity" : "0x79ea0db7b0",
+      "callbacks" : 12376,
+      "skippedOrUnpresented" : 7407,
+      "measurement" : "MTLDrawable.presentedTime via addPresentedHandler",
+      "nonIncreasingTimestamps" : 183,
+      "recentMeanIntervalMs" : 33.780866048232383
+    }
+  ],
+  "pid" : 79487,
+  "gpuDurationTotalNs" : 89519009656,
+  "renderTargetShapes" : [
+    {
+      "shape" : "color:1024x32:1:115:RGBA16Float",
+      "count" : 1
+    },
+    {
+      "shape" : "color:128x128:1:92:Other",
+      "count" : 9914
+    },
+    {
+      "shape" : "color:1920x1200:1:80:BGRA8Unorm",
+      "count" : 12
+    },
+    {
+      "shape" : "color:2268x1418:1:55:R32Float",
+      "count" : 19474
+    },
+    {
+      "shape" : "color:2268x1418:1:70:RGBA8Unorm",
+      "count" : 19474
+    },
+    {
+      "shape" : "color:2268x1418:1:71:RGBA8Unorm_sRGB",
+      "count" : 9737
+    },
+    {
+      "shape" : "color:2268x1418:1:90:Other",
+      "count" : 19474
+    },
+    {
+      "shape" : "color:2268x1418:1:92:Other",
+      "count" : 19474
+    },
+    {
+      "shape" : "color:256x64:1:92:Other",
+      "count" : 9914
+    },
+    {
+      "shape" : "color:3024x1890:1:55:R32Float",
+      "count" : 352
+    },
+    {
+      "shape" : "color:3024x1890:1:70:RGBA8Unorm",
+      "count" : 352
+    },
+    {
+      "shape" : "color:3024x1890:1:71:RGBA8Unorm_sRGB",
+      "count" : 176
+    },
+    {
+      "shape" : "color:3024x1890:1:80:BGRA8Unorm",
+      "count" : 22287
+    },
+    {
+      "shape" : "color:3024x1890:1:90:Other",
+      "count" : 352
+    },
+    {
+      "shape" : "color:3024x1890:1:92:Other",
+      "count" : 352
+    },
+    {
+      "shape" : "color:32x32:1:92:Other",
+      "count" : 9914
+    },
+    {
+      "shape" : "color:512x512:1:10:Other",
+      "count" : 323
+    },
+    {
+      "shape" : "color:512x512:1:30:Other",
+      "count" : 323
+    },
+    {
+      "shape" : "color:600x2:1:70:RGBA8Unorm",
+      "count" : 1
+    },
+    {
+      "shape" : "color:600x374:1:70:RGBA8Unorm",
+      "count" : 196
+    },
+    {
+      "shape" : "color:600x556:1:70:RGBA8Unorm",
+      "count" : 416
+    },
+    {
+      "shape" : "color:600x658:1:70:RGBA8Unorm",
+      "count" : 7968
+    },
+    {
+      "shape" : "depth:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 6
+    },
+    {
+      "shape" : "depth:1x1:1:250:Other",
+      "count" : 2
+    },
+    {
+      "shape" : "depth:2268x1418:1:260:Depth32Float_Stencil8",
+      "count" : 29211
+    },
+    {
+      "shape" : "depth:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 10443
+    },
+    {
+      "shape" : "stencil:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 6
+    },
+    {
+      "shape" : "stencil:2268x1418:1:260:Depth32Float_Stencil8",
+      "count" : 29211
+    },
+    {
+      "shape" : "stencil:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 10443
+    }
+  ],
+  "gpuDurationMaxNs" : 21857916
+}

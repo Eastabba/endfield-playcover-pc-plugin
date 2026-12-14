@@ -1,0 +1,18 @@
+{
+  "residentBytes" : 3874537472,
+  "label" : "periodic",
+  "physicalMemoryBytes" : 51539607552,
+  "dirtyLimitBytesRemaining" : 0,
+  "metalCurrentAllocatedBytes" : 2574368768,
+  "fixedProcessLimitVerified" : false,
+  "schema" : "ufr.memory-snapshot.v1",
+  "timeUnixSeconds" : 1794405130.4671741,
+  "taskInfoKernReturn" : 0,
+  "taskInfoReturnedIntegers" : 93,
+  "metalRecommendedWorkingSetBytes" : 40200896512,
+  "interpretation" : "Point-in-time public task_info and Metal gauges. Null is unavailable; zero remaining does not establish an unlimited budget. Metal allocations can overlap process footprint. Recommended working set is a performance guideline, not a process cap.",
+  "physFootprintBytes" : 5285646920,
+  "pid" : 65316,
+  "compressedBytes" : 0,
+  "hasUnifiedMemory" : true
+}

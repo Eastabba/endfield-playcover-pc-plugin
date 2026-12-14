@@ -1,0 +1,53 @@
+{
+  "schema": "ufr.fg-on-control.v1",
+  "before": {
+    "config": {
+      "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+      "size": 1531,
+      "sha256": "588e2c14d7117e08fb1e4a2713f3b3c50343aebafb2d0e76d173e42a3ff24f98",
+      "mode": 384,
+      "inode": 373574369,
+      "device": 16777231,
+      "nlink": 1
+    },
+    "preference": {
+      "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/Library/Application Support/UnityFPSResolutionUnlocker/frame-generation.json",
+      "size": 50,
+      "sha256": "49191f88c878570a27c4d3c46ba3dbee31dcc3a2799ce1322a1d810f153d7748",
+      "mode": 384,
+      "inode": 373574370,
+      "device": 16777231,
+      "nlink": 1
+    }
+  },
+  "after": {
+    "config": {
+      "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+      "size": 1332,
+      "sha256": "7d920618ec45a6a0399314b099389b70e72a38435de22c32d39e983d5adfbdac",
+      "mode": 384,
+      "inode": 373745816,
+      "device": 16777231,
+      "nlink": 1
+    },
+    "preference": {
+      "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/Library/Application Support/UnityFPSResolutionUnlocker/frame-generation.json",
+      "size": 58,
+      "sha256": "a266a352754a8b2fa8ff00c42a9238dc5c53a4844f62641980f7a48d829424e8",
+      "mode": 384,
+      "inode": 373745817,
+      "device": 16777231,
+      "nlink": 1
+    },
+    "configValues": {
+      "UFR_FG": 1,
+      "UFR_FG_PRODUCER_FPS": 60,
+      "UFR_FG_HUD": 1,
+      "UFR_METALFX": 1,
+      "UFR_METALFX_INPUT_SCALE": 0.75,
+      "UFR_PC_TEXTURES": 0
+    },
+    "changedAtUTC": "2026-11-11T18:53:32Z",
+    "reason": "fresh PlayCover UI launch for FG-on scene A/B"
+  }
+}

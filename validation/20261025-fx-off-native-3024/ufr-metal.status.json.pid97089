@@ -1,0 +1,127 @@
+{
+  "depthPasses" : 79655,
+  "drawCalls" : 199457,
+  "colorPasses" : 199806,
+  "completedCommandBuffers" : 59755,
+  "renderPasses" : 199810,
+  "gpuDurationMaxNs" : 20395624,
+  "present" : {
+    "measurement" : "CPU present request; not display FPS",
+    "presentCalls" : 19920,
+    "recentPresentRateHz" : 117.7418290107851,
+    "recentIntervalCount" : 512,
+    "presentWindowSeconds" : 179.68303474999993,
+    "presentRateHz" : 110.85632000658319,
+    "presentMeanIntervalMs" : 8.4931583652263498,
+    "presentP95IntervalMs" : 10.574833999271505
+  },
+  "submittedVertices" : 658128,
+  "displayPresentation" : [
+    {
+      "recentP95IntervalMs" : 8.3334583323448896,
+      "presentedFrames" : 19901,
+      "lifetimeWindowSeconds" : 175.76231966666819,
+      "recentIntervalCount" : 512,
+      "recentRateHz" : 117.92718783088517,
+      "recentWindowSeconds" : 4.3416620833377237,
+      "lifetimeRateHz" : 113.22108195738534,
+      "layerIdentity" : "0x78e2856f70",
+      "callbacks" : 19916,
+      "skippedOrUnpresented" : 15,
+      "measurement" : "MTLDrawable.presentedTime via addPresentedHandler",
+      "nonIncreasingTimestamps" : 0,
+      "recentMeanIntervalMs" : 8.4798087565189917
+    }
+  ],
+  "renderTargetShapes" : [
+    {
+      "shape" : "color:1024x32:1:115:RGBA16Float",
+      "count" : 1
+    },
+    {
+      "shape" : "color:128x128:1:92:Other",
+      "count" : 19912
+    },
+    {
+      "shape" : "color:1920x1200:1:80:BGRA8Unorm",
+      "count" : 4
+    },
+    {
+      "shape" : "color:256x64:1:92:Other",
+      "count" : 19912
+    },
+    {
+      "shape" : "color:3024x1890:1:55:R32Float",
+      "count" : 39822
+    },
+    {
+      "shape" : "color:3024x1890:1:70:RGBA8Unorm",
+      "count" : 39822
+    },
+    {
+      "shape" : "color:3024x1890:1:71:RGBA8Unorm_sRGB",
+      "count" : 19911
+    },
+    {
+      "shape" : "color:3024x1890:1:80:BGRA8Unorm",
+      "count" : 39835
+    },
+    {
+      "shape" : "color:3024x1890:1:90:Other",
+      "count" : 39822
+    },
+    {
+      "shape" : "color:3024x1890:1:92:Other",
+      "count" : 39822
+    },
+    {
+      "shape" : "color:32x32:1:92:Other",
+      "count" : 19912
+    },
+    {
+      "shape" : "color:512x512:1:10:Other",
+      "count" : 335
+    },
+    {
+      "shape" : "color:512x512:1:30:Other",
+      "count" : 335
+    },
+    {
+      "shape" : "color:600x2:1:70:RGBA8Unorm",
+      "count" : 1
+    },
+    {
+      "shape" : "color:600x374:1:70:RGBA8Unorm",
+      "count" : 19915
+    },
+    {
+      "shape" : "depth:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 2
+    },
+    {
+      "shape" : "depth:1x1:1:250:Other",
+      "count" : 2
+    },
+    {
+      "shape" : "depth:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 79651
+    },
+    {
+      "shape" : "stencil:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 2
+    },
+    {
+      "shape" : "stencil:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 79651
+    }
+  ],
+  "gpuDurationSamples" : 59755,
+  "gpuDurationTotalNs" : 177192453118,
+  "timeUTC" : "2026-10-24T16:16:24Z",
+  "submittedIndices" : 5712351033,
+  "indirectDrawCalls" : 39822,
+  "pid" : 97089,
+  "errorCommandBuffers" : 0,
+  "gpuDurationMeanNs" : 2965315,
+  "indexedDrawCalls" : 810338
+}

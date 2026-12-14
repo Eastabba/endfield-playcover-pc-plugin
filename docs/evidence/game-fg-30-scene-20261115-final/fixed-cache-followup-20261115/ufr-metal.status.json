@@ -1,0 +1,436 @@
+{
+  "gpuDurationMeanNs" : 2669998,
+  "present" : {
+    "measurement" : "CPU present request; not display FPS",
+    "presentCalls" : 17604,
+    "recentPresentRateHz" : 46.545256728331267,
+    "recentIntervalCount" : 512,
+    "presentWindowSeconds" : 362.74173762497958,
+    "presentRateHz" : 48.527638741695768,
+    "presentMeanIntervalMs" : 21.484466308493211,
+    "presentP95IntervalMs" : 33.622250019107014
+  },
+  "indexedDrawCalls" : 6018380,
+  "colorPasses" : 140598,
+  "indirectDrawCalls" : 22302,
+  "drawCalls" : 156324,
+  "submittedVertices" : 616497,
+  "cppSpatialContinuous" : {
+    "lastTransitionCandidateFrameSequence" : 0,
+    "poolFactoryCount" : 2,
+    "reuse" : 10798,
+    "lastUnsupportedAtSeconds" : 194.39744200000001,
+    "errors" : 0,
+    "lastSuccessfulFXCompletedFrameSequence" : 269456,
+    "completed" : 10799,
+    "transitionPassThroughStreak" : 0,
+    "dropped" : 0,
+    "selected" : 10800,
+    "committed" : 10800,
+    "generation" : 1,
+    "transitionPassThroughCandidates" : 0,
+    "stopping" : false,
+    "gpuDurationMaxSeconds" : 0.037862166704144329,
+    "tag" : "metalfx-spatial-075-native",
+    "gpuStartTime" : 269050.7058761667,
+    "until" : 1.7976931348623157e+308,
+    "lastObservedPath" : "spatial",
+    "outputCount" : 2,
+    "inFlight" : 1,
+    "gpuEndTime" : 269403.54772379168,
+    "active" : true,
+    "firstUnsupported" : {
+      "unmodified" : true,
+      "applied" : false,
+      "atSeconds" : 188.34522699999999,
+      "frameSequence" : 107419,
+      "candidatePresent" : false,
+      "candidateClosed" : false,
+      "handlerRegistered" : false,
+      "encoderCount" : 6,
+      "prepared" : false,
+      "reason" : "unsupported-original-render-path",
+      "leaseAcquired" : false,
+      "openEncoders" : 0,
+      "encoded" : false,
+      "selected" : false,
+      "passObservationLimit" : 8,
+      "recentPasses" : [
+        {
+          "draws" : 0,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 0,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x0",
+          "width" : 0,
+          "indirectDraws" : 0,
+          "encoderIndex" : 0,
+          "vertices" : 0,
+          "indices" : 0,
+          "height" : 0,
+          "indexedDraws" : 0,
+          "kind" : "aux",
+          "pixelFormat" : 0,
+          "storageMode" : 0,
+          "strictNativeAttachment" : false
+        },
+        {
+          "draws" : 0,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 0,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x0",
+          "width" : 0,
+          "indirectDraws" : 0,
+          "encoderIndex" : 1,
+          "vertices" : 0,
+          "indices" : 0,
+          "height" : 0,
+          "indexedDraws" : 0,
+          "kind" : "aux",
+          "pixelFormat" : 0,
+          "storageMode" : 0,
+          "strictNativeAttachment" : false
+        },
+        {
+          "draws" : 0,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 0,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x0",
+          "width" : 0,
+          "indirectDraws" : 0,
+          "encoderIndex" : 2,
+          "vertices" : 0,
+          "indices" : 0,
+          "height" : 0,
+          "indexedDraws" : 0,
+          "kind" : "render",
+          "pixelFormat" : 0,
+          "storageMode" : 0,
+          "strictNativeAttachment" : false
+        },
+        {
+          "draws" : 1,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 5,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x7aa1849b80",
+          "width" : 256,
+          "indirectDraws" : 0,
+          "encoderIndex" : 3,
+          "vertices" : 3,
+          "indices" : 0,
+          "height" : 64,
+          "indexedDraws" : 0,
+          "kind" : "render",
+          "pixelFormat" : 92,
+          "storageMode" : 2,
+          "strictNativeAttachment" : false
+        },
+        {
+          "draws" : 1,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 5,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x7aa1849e00",
+          "width" : 32,
+          "indirectDraws" : 0,
+          "encoderIndex" : 4,
+          "vertices" : 3,
+          "indices" : 0,
+          "height" : 32,
+          "indexedDraws" : 0,
+          "kind" : "render",
+          "pixelFormat" : 92,
+          "storageMode" : 2,
+          "strictNativeAttachment" : false
+        },
+        {
+          "draws" : 1,
+          "strictScaledAttachment" : false,
+          "closed" : true,
+          "usage" : 5,
+          "strictTransitionAttachment" : false,
+          "texture" : "0x7aa1849900",
+          "width" : 128,
+          "indirectDraws" : 0,
+          "encoderIndex" : 5,
+          "vertices" : 3,
+          "indices" : 0,
+          "height" : 128,
+          "indexedDraws" : 0,
+          "kind" : "render",
+          "pixelFormat" : 92,
+          "storageMode" : 2,
+          "strictNativeAttachment" : false
+        }
+      ]
+    },
+    "transitionWindowSeconds" : 0.5,
+    "encoded" : 10800,
+    "gpuDurationTotalSeconds" : 70.788027709000744,
+    "successfulFXCompleted" : 10799,
+    "failed" : false,
+    "unsupportedPassThroughCandidates" : 102,
+    "expired" : false,
+    "persistent" : true,
+    "lastNativeCandidateFrameSequence" : 0,
+    "lastUnsupportedCandidateFrameSequence" : 108430,
+    "firstFailure" : null,
+    "peakInFlight" : 2,
+    "notBefore" : 12.962097,
+    "gpuTimingValidCount" : 10799,
+    "nativePassThroughCandidates" : 0,
+    "transitionPassThroughLimit" : 8,
+    "applied" : 10800
+  },
+  "errorCommandBuffers" : 0,
+  "renderPasses" : 157472,
+  "shaderTiming" : {
+    "gaps" : [
+      "stitchedLibrary",
+      "intersectionFunctionTable",
+      "asyncFunctionConstantValues"
+    ],
+    "clock" : "CLOCK_UPTIME_RAW",
+    "recordsCompleted" : 0,
+    "events" : [
+
+    ],
+    "recordsPending" : 0,
+    "slowEvents" : [
+
+    ],
+    "coverage" : [
+      "library",
+      "computePipeline",
+      "renderPipeline",
+      "compiler"
+    ],
+    "stopReason" : null,
+    "configuredSeconds" : 120,
+    "stopped" : false,
+    "capacity" : 512,
+    "startedMonotonicNs" : 0,
+    "enabled" : false,
+    "recordsAdmitted" : 0,
+    "captureToken" : 0,
+    "recordsDropped" : 0,
+    "clockCorrelation" : "entry\/submit\/completionMonotonicNs divided by 1e9 share mach_absolute_time uptime with MTLDrawable.presentedTime; API elapsed is not pure compiler CPU time",
+    "functionFactoriesEnabled" : false
+  },
+  "shaderCache" : {
+    "coverage" : "classic render descriptor factories, sync\/async; system Metal HUD excluded; compute archives require qualified explicit experiment; original compute\/function\/Metal4 execution passes through",
+    "policy" : "GPU\/OS\/game-build\/RT-policy namespace; utility-queue device compilation; atomic bounded files; normal Metal fallback preserved",
+    "unsupportedFactoryCalls" : 0,
+    "requested" : false,
+    "stores" : [
+
+    ]
+  },
+  "depthPasses" : 67356,
+  "submittedIndices" : 37004331705,
+  "gpuDurationSamples" : 65998,
+  "completedCommandBuffers" : 65998,
+  "timeUTC" : "2026-11-15T12:46:12Z",
+  "displayPresentation" : [
+    {
+      "recentP95IntervalMs" : 83.333208342082798,
+      "presentedFrames" : 10117,
+      "lifetimeWindowSeconds" : 359.82855016668327,
+      "recentIntervalCount" : 512,
+      "recentRateHz" : 26.5514709663791,
+      "recentWindowSeconds" : 19.283300750015769,
+      "lifetimeRateHz" : 28.113388988489014,
+      "layerIdentity" : "0x7aaa8c4450",
+      "callbacks" : 17600,
+      "skippedOrUnpresented" : 7413,
+      "measurement" : "MTLDrawable.presentedTime via addPresentedHandler",
+      "nonIncreasingTimestamps" : 70,
+      "recentMeanIntervalMs" : 37.662696777374549
+    }
+  ],
+  "pid" : 63827,
+  "gpuDurationTotalNs" : 176214584326,
+  "renderTargetShapes" : [
+    {
+      "shape" : "color:1024x32:1:115:RGBA16Float",
+      "count" : 2
+    },
+    {
+      "shape" : "color:1134x709:1:10:Other",
+      "count" : 5757
+    },
+    {
+      "shape" : "color:1134x709:1:55:R32Float",
+      "count" : 5757
+    },
+    {
+      "shape" : "color:1134x709:1:92:Other",
+      "count" : 5757
+    },
+    {
+      "shape" : "color:128x128:1:70:RGBA8Unorm",
+      "count" : 689
+    },
+    {
+      "shape" : "color:128x128:1:71:RGBA8Unorm_sRGB",
+      "count" : 689
+    },
+    {
+      "shape" : "color:128x128:1:92:Other",
+      "count" : 11254
+    },
+    {
+      "shape" : "color:1920x1200:1:55:R32Float",
+      "count" : 2
+    },
+    {
+      "shape" : "color:1920x1200:1:70:RGBA8Unorm",
+      "count" : 2
+    },
+    {
+      "shape" : "color:1920x1200:1:71:RGBA8Unorm_sRGB",
+      "count" : 1
+    },
+    {
+      "shape" : "color:1920x1200:1:80:BGRA8Unorm",
+      "count" : 20
+    },
+    {
+      "shape" : "color:1920x1200:1:90:Other",
+      "count" : 2
+    },
+    {
+      "shape" : "color:1920x1200:1:92:Other",
+      "count" : 2
+    },
+    {
+      "shape" : "color:2268x1418:1:55:R32Float",
+      "count" : 22300
+    },
+    {
+      "shape" : "color:2268x1418:1:70:RGBA8Unorm",
+      "count" : 22300
+    },
+    {
+      "shape" : "color:2268x1418:1:71:RGBA8Unorm_sRGB",
+      "count" : 11150
+    },
+    {
+      "shape" : "color:2268x1418:1:90:Other",
+      "count" : 22311
+    },
+    {
+      "shape" : "color:2268x1418:1:92:Other",
+      "count" : 22311
+    },
+    {
+      "shape" : "color:256x64:1:92:Other",
+      "count" : 11254
+    },
+    {
+      "shape" : "color:3024x1890:1:80:BGRA8Unorm",
+      "count" : 28846
+    },
+    {
+      "shape" : "color:32x32:1:92:Other",
+      "count" : 11254
+    },
+    {
+      "shape" : "color:512x512:1:10:Other",
+      "count" : 1309
+    },
+    {
+      "shape" : "color:512x512:1:30:Other",
+      "count" : 711
+    },
+    {
+      "shape" : "color:512x512:1:70:RGBA8Unorm",
+      "count" : 299
+    },
+    {
+      "shape" : "color:600x2:1:70:RGBA8Unorm",
+      "count" : 1
+    },
+    {
+      "shape" : "color:600x374:1:70:RGBA8Unorm",
+      "count" : 310
+    },
+    {
+      "shape" : "color:600x556:1:70:RGBA8Unorm",
+      "count" : 95
+    },
+    {
+      "shape" : "color:600x658:1:70:RGBA8Unorm",
+      "count" : 12657
+    },
+    {
+      "shape" : "color:64x64:1:115:RGBA16Float",
+      "count" : 5764
+    },
+    {
+      "shape" : "color:768x768:1:70:RGBA8Unorm",
+      "count" : 3
+    },
+    {
+      "shape" : "color:900x900:1:71:RGBA8Unorm_sRGB",
+      "count" : 1
+    },
+    {
+      "shape" : "depth:1134x709:1:252:Depth32Float",
+      "count" : 5757
+    },
+    {
+      "shape" : "depth:12288x8192:1:250:Other",
+      "count" : 5203
+    },
+    {
+      "shape" : "depth:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 13
+    },
+    {
+      "shape" : "depth:1x1:1:250:Other",
+      "count" : 3
+    },
+    {
+      "shape" : "depth:2048x2048:1:250:Other",
+      "count" : 138
+    },
+    {
+      "shape" : "depth:2268x1418:1:260:Depth32Float_Stencil8",
+      "count" : 33461
+    },
+    {
+      "shape" : "depth:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 11253
+    },
+    {
+      "shape" : "depth:512x512:1:252:Depth32Float",
+      "count" : 5764
+    },
+    {
+      "shape" : "depth:8192x8192:1:250:Other",
+      "count" : 5764
+    },
+    {
+      "shape" : "stencil:1920x1200:1:260:Depth32Float_Stencil8",
+      "count" : 13
+    },
+    {
+      "shape" : "stencil:2268x1418:1:260:Depth32Float_Stencil8",
+      "count" : 33461
+    },
+    {
+      "shape" : "stencil:3024x1890:1:260:Depth32Float_Stencil8",
+      "count" : 11253
+    }
+  ],
+  "gpuDurationMaxNs" : 37862166
+}

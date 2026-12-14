@@ -1,0 +1,45 @@
+{
+  "schema": "ufr.install-after.v1",
+  "capturedAtUTC": "2026-11-11T19:07:11Z",
+  "plugin": {
+    "path": "~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UserPlugins/libUnityFPSResolutionUnlocker.dylib",
+    "size": 2014219824,
+    "sha256": "598bb5f148238fa438173749c831a0e877d51bf996e708b2bdb09bb940a3bf74",
+    "mode": 493,
+    "inode": 373751007,
+    "device": 16777231,
+    "nlink": 1,
+    "manifestSha256": "598bb5f148238fa438173749c831a0e877d51bf996e708b2bdb09bb940a3bf74",
+    "matchesManifest": true
+  },
+  "build": {
+    "createdAtUTC": "2026-11-11T19:05:28Z",
+    "target": "arm64-apple-ios15.0-macabi",
+    "sdkVersion": "27.2",
+    "sourceSHA256": "01e475bdb1901f95498a482a7bed329d87ed7ce128f9606a3847158556de219a",
+    "dylibSHA256": "598bb5f148238fa438173749c831a0e877d51bf996e708b2bdb09bb940a3bf74"
+  },
+  "config": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+    "size": 1332,
+    "sha256": "66ce5307891e8492e51b02b28d71ffff5cb7636f5a7bd8621949923881cfb4c9",
+    "values": {
+      "UFR_FG": 1,
+      "UFR_FG_PRODUCER_FPS": 30,
+      "UFR_FG_HUD": 1,
+      "UFR_METALFX": 1,
+      "UFR_METALFX_INPUT_SCALE": 0.75,
+      "UFR_PC_TEXTURES": 0
+    }
+  },
+  "computerUse": {
+    "baselineSceneEntered": true,
+    "baselineHUD": "MetalFX ACTIVE (requested ON), Frame generation OFF",
+    "fgOnRestart": "blocked by PlayCover launch alias macOS NSOSStatus -10670; no direct Endfield open used"
+  },
+  "validation": {
+    "fullTests": "bash tests/run.sh PASS",
+    "targetedGameFGTerminal": "python3 tests/game_fg_terminal_regression.py PASS O0/O2/ASanUBSan",
+    "installedCodesign": "codesign --verify --strict PASS"
+  }
+}

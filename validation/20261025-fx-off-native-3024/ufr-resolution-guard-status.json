@@ -1,0 +1,211 @@
+{
+  "nativeProfileVersion" : "1.6.3",
+  "hgLOD" : {
+    "quality" : 2,
+    "parentInstalled" : true,
+    "changes" : 175,
+    "tagCalls" : 3115,
+    "nativeProfileVersion" : "1.6.3",
+    "managedRawBridge" : true,
+    "gate" : "validated inspected native culling",
+    "parentCalls" : 89,
+    "legacyParentPulseVerified" : false,
+    "streamingRefreshes" : 6,
+    "enabled" : true,
+    "pendingStreamingRefresh" : false,
+    "pendingStreamingOffsetRestore" : false,
+    "streamingOffsetRestoreTarget" : null,
+    "tagInstalled" : true,
+    "parentSquared" : 9.9999998245167004e-15,
+    "tags" : [
+      {
+        "tag" : 0,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 1,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 2,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 3,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 4,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 5,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 6,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 7,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 8,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 9,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 10,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 11,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 12,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 13,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 14,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 15,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 16,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 17,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 18,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 19,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 20,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 21,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 22,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 23,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 24,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 25,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 26,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 27,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 28,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 29,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 30,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 31,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 32,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 33,
+        "squared" : 9.9999998245167004e-15
+      },
+      {
+        "tag" : 34,
+        "squared" : 9.9999998245167004e-15
+      }
+    ],
+    "measurement" : "actual CPU culling state; GPU mesh execution requires separate validation"
+  },
+  "legacyLODDelegation" : {
+    "installed" : false,
+    "reason" : "source-built main forwards raw HG requests; no legacy wrapper transaction required",
+    "required" : false
+  },
+  "measurement" : "real Screen readback and request counters; GPU attachments must be verified separately",
+  "active" : true,
+  "sourceSHA256" : "56c050b72199af0b3c488902bb271ea5481a953857867745fc344936689c071c",
+  "targetWidth" : 3024,
+  "platformInstalled" : true,
+  "policyRaised" : 93,
+  "inputGate" : "validated inspected input-only build; cache refreshed",
+  "inputCacheRefreshes" : 1,
+  "inputDirectRefreshes" : 1,
+  "hgSceneStreaming" : {
+    "calls" : 0,
+    "installed" : true,
+    "selectedDefault" : 0,
+    "requestedChunk" : 0,
+    "lastScene" : 0,
+    "requestedDefault" : 0,
+    "raised" : 0,
+    "gate" : "validated inspected scene source submission",
+    "selectedChunk" : 0,
+    "enabled" : true,
+    "measurement" : "cumulative counters and last raised submission; OFF restores on next real scene update; GPU and visual results require separate evidence",
+    "radiusFloor" : 512
+  },
+  "expectedUnityUUID" : "40B9C954-0207-3FD5-9E81-E387D087D480",
+  "actualScreenHeight" : 1890,
+  "targetHeight" : 1890,
+  "consecutiveRecoveryFailures" : 0,
+  "versionGate" : "validated inspected build",
+  "policyCalls" : 94,
+  "bundleID" : "com.gryphline.endfield.ios",
+  "inputCalls" : 153,
+  "enabled" : true,
+  "inputEnabled" : true,
+  "actualScreenWidth" : 3024,
+  "inputInstalled" : true,
+  "timeUTC" : "2026-10-24T16:01:33Z",
+  "platformCalls" : 2,
+  "pid" : 93997,
+  "platformRaised" : 0,
+  "policyInstalled" : true,
+  "unityBase" : 5249187840,
+  "recoveryRequests" : 1
+}

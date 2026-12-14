@@ -1,0 +1,40 @@
+# Build products and signed install artifacts
+*.dylib
+*.gputrace
+.ufr-build*/
+.ufr-install.*
+.ufr-launcher*
+
+# Embedded / generated PC texture payloads (local artifact; too large for GitHub)
+UFRPCTextures.bin
+UFRPCTextures.part*.bin
+pc-textures/payloads/
+pc-textures/samples/
+
+# Local rollback backups and app/runtime state
+.ufr-backups/
+.codex/
+analysis/
+reports/
+validation/*
+!validation/README.md
+!validation/20261025-fx-off-native-3024/
+!validation/20261025-fx-off-native-3024/**
+
+# External reverse-engineering dependency and generated Python state
+tools/Il2CppDumper-src/
+tools/il2cppdumper/bin/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# Local crash dumps, extracted packages and temporary output
+*.ips
+*.ipa
+*.chk
+/tmp/
+
+# Local operator instructions and incident records may contain machine paths
+AGENTS.md
+DUALSENSE_HANDOFF.md
+INCIDENT-20261018-GAME-VFS-CORRUPTION.md

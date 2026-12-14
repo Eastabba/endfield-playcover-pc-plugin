@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a crash, rendering glitch, or unexpected behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please check that you fully quit and relaunched *Arknights: Endfield* through PlayCover after installing or changing `ufr-config.json`.
+  - type: input
+    id: environment
+    attributes:
+      label: System Environment
+      description: Mac model, macOS version, PlayCover version, and game version
+      placeholder: "e.g. MacBook Pro M4 Pro, macOS 15.x / 26.x, PlayCover 3.x, Endfield 1.7.2"
+    validations:
+      required: true
+  - type: input
+    id: preset
+    attributes:
+      label: Config Preset / Key Settings
+      description: Which preset or key options were enabled (e.g. MetalFX, Frame Generation, Metal RT, DualSense)?
+      placeholder: "e.g. configs/max-quality.json, MetalFX Temporal, FG=On, RT=Off"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs (Redacted)
+      description: Paste relevant snippets from ~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr.log or status JSONs. Please redact personal usernames/paths.
+      render: text

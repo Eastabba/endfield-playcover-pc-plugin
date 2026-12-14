@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Technical Reference & Configuration Docs
+    url: https://github.com/Eastabba/endfield-playcover-pc-plugin/blob/main/docs/TECHNICAL_REFERENCE.md
+    about: Check environment variables, Metal RT setup, DualSense options, and troubleshooting first.

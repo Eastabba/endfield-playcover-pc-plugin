@@ -1,0 +1,18 @@
+{
+  "capturedAtUTC": "2026-11-15T10:12:47Z",
+  "installed": {
+    "path": "~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UserPlugins/libUnityFPSResolutionUnlocker.dylib",
+    "size": 2014220144,
+    "inode": 376546105,
+    "nlink": 1,
+    "dev": 16777234,
+    "sha256": "c1a01e4dd67907caae7cf18447071b77e8b9bd835bba391952813eebd9e1fb83"
+  },
+  "workspace": {
+    "path": "<repo-root>/libUnityFPSResolutionUnlocker.dylib",
+    "size": 2014220144,
+    "sha256": "c1a01e4dd67907caae7cf18447071b77e8b9bd835bba391952813eebd9e1fb83"
+  },
+  "codesignVerifyExit": 0,
+  "source": "current PlayCover container read-only status copied into workspace; no game container output redirected"
+}

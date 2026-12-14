@@ -1,0 +1,42 @@
+{
+  "pid": 79487,
+  "files": {
+    "ufr-frame.status.json": {
+      "bytes": 923,
+      "sha256": "4831534194c9a0efafb9562fa1b2504815f64e9af8ad513efc95e608aebf96d8"
+    },
+    "ufr-fx-settings.status.json": {
+      "bytes": 1352,
+      "sha256": "cf21683b93b86745f5d56bde45acba23309e43b7ca6e1017adc636e71bf8c8d3"
+    },
+    "ufr-game-fg.status.json": {
+      "bytes": 982350,
+      "sha256": "28094304a70cf3b2a108255fc8bd0e6109fcce085af7d3c0996190014661ce05"
+    },
+    "ufr-hid.status.json": {
+      "bytes": 4958,
+      "sha256": "3464dd1884ad4116fd1c7ca8016b1bae9991b0114e9dd20eff59ce091230a39a"
+    },
+    "ufr-metal.status.json": {
+      "bytes": 6660,
+      "sha256": "ad8f7ad3e1a89498ee990548f0c76a3d7e322b1f8d44f7cc380ce28fa381d8a0"
+    }
+  },
+  "workspace": "<repo-root>",
+  "configuration": {
+    "UFR_FG": 1,
+    "UFR_FG_PRODUCER_FPS": 30,
+    "UFR_FG_HUD": 1,
+    "UFR_METALFX": 1,
+    "UFR_METALFX_INPUT_SCALE": 0.75,
+    "UFR_PC_TEXTURES": 0
+  },
+  "claims": [
+    "MTLEvent FI signal is present in product runtime",
+    "transient presentation rearm observed",
+    "GPU and present queue errors are zero in sampled runtime"
+  ],
+  "limitations": [
+    "Computer Use remained on title/loading surface; no gameplay scene transition was observed in this run"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "ufr.game-fg-terminal-regression.v1",
+  "scope": "CPU-only extracted bridge behavior; no game launch, Metal device, GPU, or display claim",
+  "bridgeSHA256": "8d1ee0a929b299af303bef219fbdeddfdda2d8e248bb96b8712ca33872f33f70",
+  "productionFunctions": [
+    "StatusLocked presentation expression",
+    "StopLocked",
+    "ProductStatusLocked",
+    "UpdateProductStatsLocked",
+    "terminal capture/clear helpers when present"
+  ],
+  "sessionChecks": {
+    "drainCaptureAfterRealReleaseGate": true,
+    "productSessionClearsTerminalState": true,
+    "finiteSessionClearsTerminalState": true,
+    "finiteClearBeforePresenterReset": true,
+    "terminalClearEncapsulated": true
+  },
+  "runs": [
+    {
+      "name": "O0",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS terminal presentation snapshot, product counters, session isolation, and stop classification\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "O2",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS terminal presentation snapshot, product counters, session isolation, and stop classification\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "ASanUBSan",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS terminal presentation snapshot, product counters, session isolation, and stop classification\n",
+      "stderr": "",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,42 @@
+{
+  "pid": 82594,
+  "installedDylibSHA256": "5346ba95408ea7a14adbfbbadd78586f88bd58a90c711ebcfad488e374319196",
+  "configuration": {
+    "UFR_FG": 1,
+    "UFR_FG_PRODUCER_FPS": 30,
+    "UFR_FG_HUD": 1,
+    "UFR_METALFX": 1,
+    "UFR_METALFX_INPUT_SCALE": 0.75,
+    "UFR_PC_TEXTURES": 0
+  },
+  "claims": [
+    "MTLEvent FI signal/wait path is active in the real product process",
+    "presentedTime transient loss rearm path is implemented and covered by CPU regression",
+    "GPU producer and independent present queue report zero errors in sampled runtime"
+  ],
+  "limitations": [
+    "Computer Use remained on the title/loading surface; gameplay scene transition was not observed in this run"
+  ],
+  "files": {
+    "ufr-frame.status.json": {
+      "bytes": 916,
+      "sha256": "6627d0dd03fc9e3f2dda091b968e2c3022925b110889e381234d6b5dd5c24a67"
+    },
+    "ufr-fx-settings.status.json": {
+      "bytes": 1349,
+      "sha256": "9ea3c48b6befdc44c5c28507f5db73f5a4dfa8a9f4fd52541f9596cabae5f9c5"
+    },
+    "ufr-game-fg.status.json": {
+      "bytes": 43487,
+      "sha256": "202daf6e50759a5f8dc0aceeb3524e5070f78ed7f24e28f11687a0759458400b"
+    },
+    "ufr-hid.status.json": {
+      "bytes": 4963,
+      "sha256": "1d524c7db4cfef5f867f45ffcc50a9d8cf5370c4a0a1aaf272ed1a6adeb1d18c"
+    },
+    "ufr-metal.status.json": {
+      "bytes": 6726,
+      "sha256": "b9881f533af68e4c8e85823366a5c2d725ed387814283f1583bd51b9d0bf37ca"
+    }
+  }
+}

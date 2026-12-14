@@ -1,0 +1,47 @@
+{
+  "schema": "ufr.game-fg.low-pc-evidence.v1",
+  "capturedAtUTC": "2026-11-11T13:53:00Z",
+  "pid": 65316,
+  "files": {
+    "ufr-config.json": {
+      "sha256": "4a555c826e6b3627a21e1c7a8d8e187360e376c5bd1ad7be897f0c887cfc7ede",
+      "size": 1531,
+      "mtime": 1794404236.9300969
+    },
+    "ufr-game-fg.status.json": {
+      "sha256": "9cda901f8f549098c6d2f7cbe27b414e979aed887fd50181023e71976b847ac4",
+      "size": 758987,
+      "mtime": 1794405179.7713685
+    },
+    "ufr-fx-settings.status.json": {
+      "sha256": "9c3a4091eb36aa4ac38c7514fe514dbe5d7adf2c898b6fb050fe47ee00c693a2",
+      "size": 3532,
+      "mtime": 1794405179.7735274
+    },
+    "ufr-frame.status.json": {
+      "sha256": "61fa62386d0c9831a157e877fbf2bc429dd8ca7531c95de29c3068751506108f",
+      "size": 924,
+      "mtime": 1794405179.774456
+    },
+    "ufr-metal.status.json": {
+      "sha256": "cbb1bd244916fc636d642dd9ec22995ee797dbed4b05c9fbde653bc121984351",
+      "size": 11530,
+      "mtime": 1794405130.4663053
+    },
+    "ufr-memory.status.json": {
+      "sha256": "35c40a957a97e064c6db85992c27302e4eed32544d4ed6b52ba8edc6910d3c0a",
+      "size": 787,
+      "mtime": 1794405130.4676666
+    },
+    "ufr-render-precision.status.json": {
+      "sha256": "f4fb278f2f38f454b4050ab8944e0e68a333e625b2d5240143e4c2859a4e17ee",
+      "size": 7728,
+      "mtime": 1794404715.7686923
+    },
+    "ufr.log.tail.txt": {
+      "sha256": "9d0fb1e8fa04019b87f3c71eb9422d9dacd294d9feec2a1a0d6fa867b582f748",
+      "size": 249074
+    }
+  },
+  "scope": "real PlayCover Endfield scene with UFR_PC_TEXTURES=0; product session terminal state and display/GPU counters"
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "ufr.ui-shader-admission-evidence.v1",
+  "capturedAt": "2026-11-05T21:26:29+0800",
+  "pid": 82025,
+  "scan": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-ui-alpha-fg-scan-fg-product-82025-g6.json",
+  "device": "Apple M4 Pro",
+  "os": "macOS 27.2",
+  "pairs": [
+    {
+      "vertexHash": "92809403da42207db4e4cd8126f05d7f43322b41377e59940e3f1ccf4f6a41d5",
+      "fragmentHash": "856f9579124bd2b35a9b88262c8fb432e527faddd19b6f46bf975991351d3c58",
+      "vertexPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-72286-92809403da42207db4e4cd8126f05d7f43322b41377e59940e3f1ccf4f6a41d5.metallib",
+      "fragmentPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-72286-856f9579124bd2b35a9b88262c8fb432e527faddd19b6f46bf975991351d3c58.metallib",
+      "vertexBytes": 7224,
+      "fragmentBytes": 5569,
+      "fragmentUsesTextureSampling": true,
+      "fragmentUsesStorageOrAtomicTokens": false,
+      "fragmentUsesFramebufferFetchInstruction": false,
+      "fragmentUsesStorageOrAtomicInstructions": false
+    },
+    {
+      "vertexHash": "7b2ec1f0b426527223262e1cf21b545bf3b21909dfe3aa11003ba809ac80f1a0",
+      "fragmentHash": "1f770451f7d58387289dd4556b9bd5e233b676ff10dd132e2b7aeca1837387e3",
+      "vertexPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-72286-7b2ec1f0b426527223262e1cf21b545bf3b21909dfe3aa11003ba809ac80f1a0.metallib",
+      "fragmentPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-82025-1f770451f7d58387289dd4556b9bd5e233b676ff10dd132e2b7aeca1837387e3.metallib",
+      "vertexBytes": 14493,
+      "fragmentBytes": 12497,
+      "fragmentUsesTextureSampling": true,
+      "fragmentUsesStorageOrAtomicTokens": false,
+      "fragmentUsesFramebufferFetchInstruction": false,
+      "fragmentUsesStorageOrAtomicInstructions": false
+    },
+    {
+      "vertexHash": "2a052c4be08c87b95fd57d8ac3d871faaefe8c72a9db23ab9d6dd1ec071687e7",
+      "fragmentHash": "99e696dcc1abae622fb611f99c60bf7852ed242aea5867647d4831372ae8c43a",
+      "vertexPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-82025-2a052c4be08c87b95fd57d8ac3d871faaefe8c72a9db23ab9d6dd1ec071687e7.metallib",
+      "fragmentPath": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-shader-82025-99e696dcc1abae622fb611f99c60bf7852ed242aea5867647d4831372ae8c43a.metallib",
+      "vertexBytes": 10312,
+      "fragmentBytes": 13169,
+      "fragmentUsesTextureSampling": true,
+      "fragmentUsesStorageOrAtomicTokens": false,
+      "fragmentUsesFramebufferFetchInstruction": false,
+      "fragmentUsesStorageOrAtomicInstructions": false
+    }
+  ],
+  "psoChecks": {
+    "92809403da42207db4e4cd8126f05d7f43322b41377e59940e3f1ccf4f6a41d5+856f9579124bd2b35a9b88262c8fb432e527faddd19b6f46bf975991351d3c58": "PSO_OK",
+    "7b2ec1f0b426527223262e1cf21b545bf3b21909dfe3aa11003ba809ac80f1a0+1f770451f7d58387289dd4556b9bd5e233b676ff10dd132e2b7aeca1837387e3": "PSO_OK",
+    "2a052c4be08c87b95fd57d8ac3d871faaefe8c72a9db23ab9d6dd1ec071687e7+99e696dcc1abae622fb611f99c60bf7852ed242aea5867647d4831372ae8c43a": "PSO_OK"
+  },
+  "limitations": [
+    "AIR compiler framebuffer_fetch_enable metadata is not evidence of an actual framebuffer read; static runtime readback and visual UI quality remain separate acceptance gates.",
+    "The PSO checks use the captured UI vertex layouts and prove compilation only, not visible UI correctness.",
+    "The token scan excludes AIR capacity metadata such as air.max_read_write_textures; it is a bounded lexical check, not a full semantic disassembly.",
+    "The token scan excludes AIR capacity metadata such as air.max_read_write_textures; it is a bounded lexical check, not a full semantic disassembly.",
+    "The token scan excludes AIR capacity metadata such as air.max_read_write_textures; it is a bounded lexical check, not a full semantic disassembly."
+  ]
+}

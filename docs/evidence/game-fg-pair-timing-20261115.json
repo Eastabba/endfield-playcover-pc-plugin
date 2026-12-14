@@ -1,0 +1,9 @@
+{
+  "scope": "CPU-only timing policy; no game, Metal, or container writes",
+  "sourceSHA256": "cae1f592c3f54ab220f25a3267f274ce27479b7e8d2438b38e01f3d2c2506088",
+  "passed": true,
+  "compileExit": 0,
+  "compileOutput": "",
+  "runExit": 0,
+  "runOutput": "pair timing recoverability PASS\n"
+}

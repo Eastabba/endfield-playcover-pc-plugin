@@ -1,0 +1,377 @@
+{
+  "schema": "endfield.pc-frame-generation-static-manifest/v1",
+  "generated_at": "2026-11-15T21:00:17+08:00",
+  "target": {
+    "product": "Arknights Endfield PC package",
+    "source_root": "<ENDFIELD_PC_DIR>",
+    "read_only": true,
+    "binary_execution_performed": false,
+    "gui_used": false
+  },
+  "hash": {
+    "algorithm": "sha256",
+    "offset_basis": "0-based file byte offset"
+  },
+  "inventory": {
+    "source_index": "files.json",
+    "source_index_sha256": "40845af3b827cbd3394839d84181d24e33a906a6b4360dbc9f0ba8451324c3b9",
+    "source_index_entry_count": 247,
+    "extension_counts": {
+      ".dll": 217,
+      ".exe": 7,
+      ".json": 23,
+      ".cfg": 0,
+      ".ini": 0
+    },
+    "direct_relevant_name_matches": [
+      "nvngx_dlssg.dll",
+      "nvngx_dlss.dll",
+      "nvngx_dlssd.dll",
+      "nvngx_deepdvc.dll",
+      "sl.dlss_g.dll",
+      "sl.dlss.dll",
+      "sl.dlss_d.dll",
+      "sl.interposer.dll",
+      "sl.common.dll",
+      "sl.reflex.dll",
+      "sl.deepdvc.dll",
+      "sl.pcl.dll",
+      "NvLowLatencyVk.dll"
+    ],
+    "no_standalone_fsr_or_fidelityfx_dll_observed": true
+  },
+  "candidates": [
+    {
+      "path": "nvngx_dlssg.dll",
+      "size": 7518320,
+      "sha256": "f66510b59cc2407226d2b38eb5c023abf8e43a40f28cb4b4eee0ed3af8645816",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 130,
+        "import_module_count": 4,
+        "export_count": 50
+      },
+      "version_resource": {
+        "CompanyName": "NVIDIA",
+        "FileDescription": "NVIDIA DLSS-G MFGLW - DVS PRODUCTION",
+        "FileVersion": "310,5,2,0",
+        "InternalName": "DLSS-G",
+        "NGXApiVersion": "0x0000013",
+        "NGXAppId": "241534723",
+        "NGXGpuArchitecture": "NVSDK_NGX_GPU_Arch_Ada",
+        "NGXMinimumDriverVersion": "520.00",
+        "OriginalFilename": "CL 37149420",
+        "ProductName": "NVIDIA DLSS-G MFGLW",
+        "ProductVersion": "310,5,2,0"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "NVIDIA DLSS Frame Generation / NGX",
+        "role": "Bundled NGX feature runtime with D3D11, D3D12, Vulkan, and CUDA exports."
+      }
+    },
+    {
+      "path": "sl.dlss_g.dll",
+      "size": 459392,
+      "sha256": "29b1e42a5f5447b0e39687017f7fd70dff09c3b1c9a4e7a592f3faed4a053ae0",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 163,
+        "import_module_count": 15,
+        "export_count": 2,
+        "exports": [
+          "DllMain",
+          "slGetPluginFunction"
+        ]
+      },
+      "version_resource": {
+        "CompanyName": "NVIDIA",
+        "FileDescription": "SL.DLSS_G PLUGIN - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "InternalName": "SL.DLSS_G",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION",
+        "ProductVersion": "2,10,3,0"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "NVIDIA Streamline DLSS-G plugin",
+        "role": "Plugin advertises d3d12 and vk, hooks Present/Present1 and Vulkan present paths, and dynamically resolves nvngx_dlssg.dll."
+      }
+    },
+    {
+      "path": "sl.interposer.dll",
+      "size": 569472,
+      "sha256": "fabb19bb6495d743182c1bc51bcbbdc4481acc3dcaf445403f0b304a31a56ccc",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 249,
+        "import_module_count": 18,
+        "export_count": 262
+      },
+      "version_resource": {
+        "CompanyName": "NVIDIA",
+        "FileDescription": "SL.INTERPOSER MODULE - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "InternalName": "SL.INTERPOSER",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION",
+        "ProductVersion": "2,10,3,0"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "NVIDIA Streamline",
+        "role": "Public Streamline API plus DXGI, D3D, and Vulkan interception/export surface."
+      }
+    },
+    {
+      "path": "sl.common.dll",
+      "size": 674432,
+      "sha256": "eca8c0f1d4af654103a2f8b315e91fcd54ee4437570ac20c90ab78131c791274",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 234,
+        "import_module_count": 18,
+        "export_count": 2
+      },
+      "version_resource": {
+        "FileDescription": "SL.COMMON PLUGIN - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "NVIDIA Streamline",
+        "role": "Required by the sl.dlss_g manifest."
+      }
+    },
+    {
+      "path": "sl.reflex.dll",
+      "size": 198784,
+      "sha256": "2fb1d61aa0b693a2294929ffc91799b70e231b1f22f610bf8b3ff17b911d06a7",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 108,
+        "import_module_count": 11,
+        "export_count": 2
+      },
+      "version_resource": {
+        "FileDescription": "SL.REFLEX PLUGIN - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "NVIDIA Streamline / Reflex",
+        "role": "Required by the sl.dlss_g manifest."
+      }
+    },
+    {
+      "path": "sl.dlss.dll",
+      "size": 240256,
+      "sha256": "164750168cb36a79e7552e7fc74bf5723347f97f69e5d466167aa09623615c03",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 103,
+        "import_module_count": 11,
+        "export_count": 2
+      },
+      "version_resource": {
+        "FileDescription": "SL.DLSS PLUGIN - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION"
+      },
+      "classification": {
+        "level": "inference",
+        "family": "NVIDIA Streamline DLSS",
+        "role": "Existing DLSS plugin; filename and Streamline naming do not by themselves establish active frame generation."
+      }
+    },
+    {
+      "path": "nvngx_dlss.dll",
+      "size": 54779504,
+      "sha256": "a8f23de8116727a160a196f9f43604284cd973d801a62bb68c19c828f78e5f3b",
+      "classification": {
+        "level": "inference",
+        "family": "NVIDIA DLSS",
+        "role": "DLSS upscaling component; not direct frame-generation evidence."
+      }
+    },
+    {
+      "path": "nvngx_dlssd.dll",
+      "size": 28596848,
+      "sha256": "fbf5a6a0a6667e23c1aff783d77cffabc4b6a8951fcac9b861e627125eab7db8",
+      "classification": {
+        "level": "inference",
+        "family": "NVIDIA DLSS-D",
+        "role": "Ray reconstruction component; not direct frame-generation evidence."
+      }
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "size": 35273688,
+      "sha256": "045009e252aae0c79ee8fb4dfa73accfa2c0a8fff0d748a1a20cb359b8009d89",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 529,
+        "import_module_count": 19,
+        "export_count": 1,
+        "exports": [
+          "UnityMain"
+        ],
+        "static_sl_module_imports": []
+      },
+      "version_resource": {
+        "FileDescription": "Unity playback engine",
+        "FileVersion": "2021.3.34.0",
+        "ProductName": "Unity",
+        "ProductVersion": "2021.3.34f5 (0)"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "Unity Player with Streamline and FSR3 code-path labels",
+        "role": "Contains dynamic sl.interposer.dll reference, DLSS-G option/state/timing names, FSR3 upscale/optical-flow/FI pass labels, and UI composition labels."
+      }
+    },
+    {
+      "path": "GameAssembly.dll",
+      "size": 320415624,
+      "sha256": "9ca15bbe89549eeb4efd1b83b02cc65ea9e7987323b8f2cc8877ee75fdd6595b",
+      "pe": {
+        "machine": "0x8664",
+        "import_function_count": 262,
+        "import_module_count": 10,
+        "export_count": 417
+      },
+      "version_resource": {},
+      "classification": {
+        "level": "observation",
+        "family": "Unity IL2CPP runtime",
+        "role": "Native IL2CPP code hosting the game-side feature path; exact call graph not decompiled."
+      }
+    },
+    {
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "size": 74424564,
+      "sha256": "461321d9dca6a832bce3bd2390402efc7c83c145554e97a8058bb68fbec1c8ca",
+      "metadata_header": {
+        "magic": "0xFAB11BAF",
+        "version": 29,
+        "string_literal_offset": 272,
+        "string_literal_size": 419296,
+        "string_literal_data_offset": 419568,
+        "string_literal_data_size": 1666988
+      },
+      "classification": {
+        "level": "observation",
+        "family": "IL2CPP metadata",
+        "role": "Contains visible game-side DLSS-G, FSR3, FI, UI, pacing, and temporary-disable names."
+      }
+    },
+    {
+      "path": "Endfield.exe",
+      "size": 895448,
+      "sha256": "92936635eaed0cad6c3447186adaba994e8a6abb7ece904573ac40707eaed5f0",
+      "version_resource": {
+        "FileVersion": "2021.3.34.0",
+        "ProductVersion": "2021.3.34f5 (0)"
+      },
+      "classification": {
+        "level": "observation",
+        "family": "Unity Windows player executable",
+        "role": "Not executed in this investigation."
+      }
+    },
+    {
+      "path": "EndfieldBase.dll",
+      "size": 39166352,
+      "sha256": "21173dedc75e335c9f39d81cdf34ada9da559a6c0cdf0996ea5be8108b6687f1",
+      "classification": {
+        "level": "observation",
+        "family": "support/native candidate",
+        "role": "Bounded keyword search found no direct DLSS/FSR/FrameInterpolation labels; three case-insensitive FSR byte hits were unrelated contexts."
+      }
+    },
+    {
+      "path": "HGP.dll",
+      "size": 7689176,
+      "sha256": "d20b5ba2c54ca02e1a2c598bd84aa01e35382a759575294517e15c8287e01406",
+      "classification": {
+        "level": "observation",
+        "family": "support/native candidate",
+        "role": "Bounded keyword search found no direct DLSS/FSR/FrameInterpolation labels; one case-insensitive FSR byte hit was unrelated data/code bytes."
+      }
+    },
+    {
+      "path": "NvLowLatencyVk.dll",
+      "size": 57840,
+      "sha256": "2a77dc3e1c724b7eea5755be0ae7423752e79a2459fae72181a9f00e3507e5d6",
+      "classification": {
+        "level": "unknown",
+        "family": "NVIDIA Vulkan low-latency candidate",
+        "role": "Name suggests a low-latency path, but no frame-generation behavior was established."
+      }
+    },
+    {
+      "path": "Endfield_Data/boot_hgjs.json",
+      "size": 1463,
+      "sha256": "277f2f103e86369701c3727f60e859a9bbf388fd4e2ef03a0e701a3e2b153e1e",
+      "classification": {
+        "level": "observation",
+        "family": "runtime boot configuration",
+        "role": "Frame-pacing and hardware frame-generation entries are Android/SOC scoped."
+      }
+    },
+    {
+      "path": "Endfield_Data/ScriptingAssemblies.json",
+      "size": 7320,
+      "sha256": "2f632b5d8cb4cd147b127c318eaea357a51bd8e1bcc5cc70f70d47c8539bff1d",
+      "classification": {
+        "level": "observation",
+        "family": "Unity scripting assembly inventory",
+        "role": "Lists UnityEngine.StreamLineModule.dll; does not prove runtime load."
+      }
+    }
+  ],
+  "overall_static_findings": [
+    {
+      "id": "STATIC-DLSSG-PRESENT",
+      "level": "observation",
+      "statement": "The package contains nvngx_dlssg.dll and a Streamline 2.10.3 DLSS-G plugin."
+    },
+    {
+      "id": "STATIC-DLSSG-INTEGRATION-PATH",
+      "level": "inference",
+      "statement": "UnityPlayer, Streamline, and IL2CPP metadata expose a coherent DLSS-G integration path, but runtime loading and enablement are unknown."
+    },
+    {
+      "id": "STATIC-FSR3-CODE-LABELS",
+      "level": "observation",
+      "statement": "UnityPlayer and IL2CPP metadata contain distinct FSR3 upscaler, optical-flow, and frame-interpolation labels without a standalone FSR/FidelityFX DLL."
+    },
+    {
+      "id": "STATIC-FSR3FI-ENABLEMENT",
+      "level": "unknown",
+      "statement": "No executed evidence establishes whether FSR3 frame interpolation is selectable, enabled, or functional on PC."
+    },
+    {
+      "id": "STATIC-UI-SEPARATION",
+      "level": "inference",
+      "statement": "The integration expects separate world/HUDless/UI inputs with extent validation and post-interpolation UI composition."
+    },
+    {
+      "id": "STATIC-PACING-RESET",
+      "level": "inference",
+      "statement": "Presentation timing, fence management, frame skipping, history clearing, menu gating, and temporary disable are explicit parts of the implementation path."
+    }
+  ],
+  "unknowns": [
+    "Actual PC graphics backend and whether Streamline initializes.",
+    "Whether nvngx_dlssg.dll or sl.dlss_g.dll successfully load at runtime.",
+    "DLSS-G mode, quality, x1/x2/x3 setting, default state, and menu visibility.",
+    "Whether FSR3 upscaling and FSR3 frame interpolation are independently available or enabled.",
+    "Actual UI/HUDless/depth/motion formats, extents, color spaces, validity, and frame coverage.",
+    "Actual drawable/present times, fences, latency, dropped frames, and VRR/VSync behavior.",
+    "Reset and temporary-disable behavior across menus, cutscenes, loading, dynamic resolution, window changes, and device recovery.",
+    "Image quality, artifacts, failure fallback, and persistence of user settings."
+  ]
+}
+

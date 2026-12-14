@@ -1,0 +1,1237 @@
+[
+  {
+    "path": "<ENDFIELD_PC_DIR>/AntiCheatExpert/ACE-Base64.dll",
+    "size": 72736064,
+    "sha256": "bd7190e3564cfdffb5e879042bb34be6729c05f814f050d2f0b3ed1ad11ec3ec"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/AntiCheatExpert/ACE-Service64.exe",
+    "size": 3251672,
+    "sha256": "9b9fbf6a7c66c83b52c14aa891b6dac513aa44c214719faf0d12031865a1bcc5"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/AntiCheatExpert/ACE-Setup64.exe",
+    "size": 904520,
+    "sha256": "7b378c2651ea6b03bef81c9a86153250d85ad853d63f074268926406bc224dad"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-console-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "8f8b79150e850acc92fd6aab614f6e3759bea875134a62087d5dd65581e3001f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-console-l1-2-0.dll",
+    "size": 12256,
+    "sha256": "f5025e74de2c1c6ea74e475b57771ac32205e6f1fa6a0390298bbe1f4049ac5d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-datetime-l1-1-0.dll",
+    "size": 11736,
+    "sha256": "913eaaa7997a6aee53574cffb83f9c9c1700b1d8b46744a5e12d76a1e53376fd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-debug-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "58a8d69df60ecbee776cd9a74b2a32b14bf2b0bd92d527ec5f19502a0d3eb8e9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "46079c0a1b660fc187aafd760707f369d0b60d424d878c57685545a3fce95819"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-file-l1-1-0.dll",
+    "size": 15328,
+    "sha256": "5c9bc70586ad538b0df1fcf5d6f1f3527450ae16935aa34bd7eb494b4f1b2db9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-file-l1-2-0.dll",
+    "size": 11728,
+    "sha256": "629e52ba4e2dca91b10ef7729a1722888e01284eed7dda6030d0a1ec46c94086"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-file-l2-1-0.dll",
+    "size": 11744,
+    "sha256": "dac867476caa42ff8df8f5dfe869ffd56a18dadee17d47889afb69ed6519afbf"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-handle-l1-1-0.dll",
+    "size": 11736,
+    "sha256": "0b3dfb8554ead94d5da7859a12db353942406f9d1dfe3fac3d48663c233ea99d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-heap-l1-1-0.dll",
+    "size": 12256,
+    "sha256": "c43075b1d2386a8a262de628c93a65350e52eae82582b27f879708364b978e29"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-interlocked-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "c23fe8d5c3ca89189d11ec8df983cc144d168cb54d9eab5d9532767bcb2f1fa3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "f320f9c0463de641b396ce7561af995de32211e144407828b117088cf289df91"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-localization-l1-2-0.dll",
+    "size": 14800,
+    "sha256": "8664222823e122fca724620fd8b72187fc5336c737d891d3cef85f4f533b8de2"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-memory-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "5d9767d8cca0fbfd5801bff2e0c2adddd1baaaa8175543625609abce1a9257bd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "8e015cdf2561450ed9a0773be1159463163c19eab2b6976155117d16c36519da"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "058eb7ce88c22d2ff7d3e61e6593ca4e3d6df449f984bf251d9432665e1517d1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-processthreads-l1-1-0.dll",
+    "size": 14288,
+    "sha256": "a5b733e3dce21ab62bd4010f151b3578c6f1246da4a96d51ac60817865648dd3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-processthreads-l1-1-1.dll",
+    "size": 12240,
+    "sha256": "1ef06c600c451e66e744b2ca356b7f4b7b88ba2f52ec7795858d21525848ac8c"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-profile-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "e63550608dd58040304ea85367e9e0722038ba8e7dc7bf9d91c4d84f0ec65887"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "91508ab353b90b30ff2551020e9755d7ab0e860308f16c2f6417dfb2e9a75014"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-string-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "f3a7a9c98ebe915b1b57c16e27fffd4ddf31a82f0f21c06fe292878e48f5883e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-synch-l1-1-0.dll",
+    "size": 13776,
+    "sha256": "d6708d1254ed88a948871771d6d1296945e1aa3aeb7e33e16cc378f396c61045"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-synch-l1-2-0.dll",
+    "size": 12240,
+    "sha256": "72c639d1afda32a65143bcbe016fe5d8b46d17924f5f5190eb04efe954c1199a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "size": 12768,
+    "sha256": "76d8e4ed946deefeefa0d0012c276f0b61f3d1c84af00533f4931546cbb2f99e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-timezone-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "b0eda99eabd32fefecc478fd9fe7439a3f646a864fdab4ec3c1f18574b5f8b34"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-core-util-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "f28a8fe2cd7e8e00b6d2ec273c16db6e6eea9b6b16f7f69887154b6228af981e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-conio-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "e677497c1baefffb33a17d22a99b76b7fa7ae7a0c84e12fda27d9be5c3d104cf"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-convert-l1-1-0.dll",
+    "size": 15824,
+    "sha256": "5cf5bbb861608131b5f560cbf34a3292c80886b7c75357acc779e0bf98e16639"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-environment-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "b7ee468f5b6c650dada7db3ad9e115a0e97135b3df095c3220dfd22ba277b607"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "size": 13776,
+    "sha256": "7102f8d9d0f3f689129d7fe071b234077fba4dd3687071d1e2aeaa137b123f86"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-heap-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "f5183b8d7462c01031992267fe85680ab9c5b279bedc0b25ab219f7c2184766f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-locale-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "2eb96422375f1a7b687115b132a4005d2e7d3d5dc091fb0eb22a6471e712848e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-math-l1-1-0.dll",
+    "size": 20944,
+    "sha256": "a768339f0b03674735404248a039ec8591fcba6ff61a3c6812414537badd23b0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-multibyte-l1-1-0.dll",
+    "size": 19920,
+    "sha256": "7101b3dff525ea47b7a40dd96544c944ae400447df7a6acd07363b6d7968b889"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-private-l1-1-0.dll",
+    "size": 64464,
+    "sha256": "785c49fd9f99c6eb636d78887aa186233e9304921dd835dee8f72e2609ff65c4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-process-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "3af38920e767bd9ebc08f88eaf2d08c748a267c7ec60eab41c49b3f282a4cf65"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-runtime-l1-1-0.dll",
+    "size": 16336,
+    "sha256": "d899c2f061952b3b97ab9cdbca2450290b0f005909ddd243ed0f4c511d32c198"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-stdio-l1-1-0.dll",
+    "size": 17872,
+    "sha256": "f9d3f380023a4c45e74170fe69b32bca506ee1e1fbe670d965d5b50c616da0cb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-string-l1-1-0.dll",
+    "size": 18384,
+    "sha256": "1a916c0db285deb02c0b9df4d08dad5ea95700a6a812ea067bd637a91101a9f6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-time-l1-1-0.dll",
+    "size": 14288,
+    "sha256": "b56bc94e8539603dd2f0fea2f25efd17966315067442507db4bffafcbc2955b0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/api-ms-win-crt-utility-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "dd14133adf5c534539298422f6c4b52739f80aca8c5a85ca8c966dea9964ceb1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/baselib.dll",
+    "size": 269704,
+    "sha256": "9fd145aac44256b055513faf6871dba8a48a8d394c43c91e613f0aa3d17757e7"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-console-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "8f8b79150e850acc92fd6aab614f6e3759bea875134a62087d5dd65581e3001f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-console-l1-2-0.dll",
+    "size": 12256,
+    "sha256": "f5025e74de2c1c6ea74e475b57771ac32205e6f1fa6a0390298bbe1f4049ac5d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-datetime-l1-1-0.dll",
+    "size": 11736,
+    "sha256": "913eaaa7997a6aee53574cffb83f9c9c1700b1d8b46744a5e12d76a1e53376fd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-debug-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "58a8d69df60ecbee776cd9a74b2a32b14bf2b0bd92d527ec5f19502a0d3eb8e9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "46079c0a1b660fc187aafd760707f369d0b60d424d878c57685545a3fce95819"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-file-l1-1-0.dll",
+    "size": 15328,
+    "sha256": "5c9bc70586ad538b0df1fcf5d6f1f3527450ae16935aa34bd7eb494b4f1b2db9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-file-l1-2-0.dll",
+    "size": 11728,
+    "sha256": "629e52ba4e2dca91b10ef7729a1722888e01284eed7dda6030d0a1ec46c94086"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-file-l2-1-0.dll",
+    "size": 11744,
+    "sha256": "dac867476caa42ff8df8f5dfe869ffd56a18dadee17d47889afb69ed6519afbf"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-handle-l1-1-0.dll",
+    "size": 11736,
+    "sha256": "0b3dfb8554ead94d5da7859a12db353942406f9d1dfe3fac3d48663c233ea99d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-heap-l1-1-0.dll",
+    "size": 12256,
+    "sha256": "c43075b1d2386a8a262de628c93a65350e52eae82582b27f879708364b978e29"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-interlocked-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "c23fe8d5c3ca89189d11ec8df983cc144d168cb54d9eab5d9532767bcb2f1fa3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "f320f9c0463de641b396ce7561af995de32211e144407828b117088cf289df91"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-localization-l1-2-0.dll",
+    "size": 14800,
+    "sha256": "8664222823e122fca724620fd8b72187fc5336c737d891d3cef85f4f533b8de2"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-memory-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "5d9767d8cca0fbfd5801bff2e0c2adddd1baaaa8175543625609abce1a9257bd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "8e015cdf2561450ed9a0773be1159463163c19eab2b6976155117d16c36519da"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "058eb7ce88c22d2ff7d3e61e6593ca4e3d6df449f984bf251d9432665e1517d1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-processthreads-l1-1-0.dll",
+    "size": 14288,
+    "sha256": "a5b733e3dce21ab62bd4010f151b3578c6f1246da4a96d51ac60817865648dd3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-processthreads-l1-1-1.dll",
+    "size": 12240,
+    "sha256": "1ef06c600c451e66e744b2ca356b7f4b7b88ba2f52ec7795858d21525848ac8c"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-profile-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "e63550608dd58040304ea85367e9e0722038ba8e7dc7bf9d91c4d84f0ec65887"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "91508ab353b90b30ff2551020e9755d7ab0e860308f16c2f6417dfb2e9a75014"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-string-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "f3a7a9c98ebe915b1b57c16e27fffd4ddf31a82f0f21c06fe292878e48f5883e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-synch-l1-1-0.dll",
+    "size": 13776,
+    "sha256": "d6708d1254ed88a948871771d6d1296945e1aa3aeb7e33e16cc378f396c61045"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-synch-l1-2-0.dll",
+    "size": 12240,
+    "sha256": "72c639d1afda32a65143bcbe016fe5d8b46d17924f5f5190eb04efe954c1199a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "size": 12768,
+    "sha256": "76d8e4ed946deefeefa0d0012c276f0b61f3d1c84af00533f4931546cbb2f99e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-timezone-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "b0eda99eabd32fefecc478fd9fe7439a3f646a864fdab4ec3c1f18574b5f8b34"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-core-util-l1-1-0.dll",
+    "size": 11728,
+    "sha256": "f28a8fe2cd7e8e00b6d2ec273c16db6e6eea9b6b16f7f69887154b6228af981e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-conio-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "e677497c1baefffb33a17d22a99b76b7fa7ae7a0c84e12fda27d9be5c3d104cf"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-convert-l1-1-0.dll",
+    "size": 15824,
+    "sha256": "5cf5bbb861608131b5f560cbf34a3292c80886b7c75357acc779e0bf98e16639"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-environment-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "b7ee468f5b6c650dada7db3ad9e115a0e97135b3df095c3220dfd22ba277b607"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "size": 13776,
+    "sha256": "7102f8d9d0f3f689129d7fe071b234077fba4dd3687071d1e2aeaa137b123f86"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-heap-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "f5183b8d7462c01031992267fe85680ab9c5b279bedc0b25ab219f7c2184766f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-locale-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "2eb96422375f1a7b687115b132a4005d2e7d3d5dc091fb0eb22a6471e712848e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-math-l1-1-0.dll",
+    "size": 20944,
+    "sha256": "a768339f0b03674735404248a039ec8591fcba6ff61a3c6812414537badd23b0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-multibyte-l1-1-0.dll",
+    "size": 19920,
+    "sha256": "7101b3dff525ea47b7a40dd96544c944ae400447df7a6acd07363b6d7968b889"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-private-l1-1-0.dll",
+    "size": 64464,
+    "sha256": "785c49fd9f99c6eb636d78887aa186233e9304921dd835dee8f72e2609ff65c4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-process-l1-1-0.dll",
+    "size": 12752,
+    "sha256": "3af38920e767bd9ebc08f88eaf2d08c748a267c7ec60eab41c49b3f282a4cf65"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-runtime-l1-1-0.dll",
+    "size": 16336,
+    "sha256": "d899c2f061952b3b97ab9cdbca2450290b0f005909ddd243ed0f4c511d32c198"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-stdio-l1-1-0.dll",
+    "size": 17872,
+    "sha256": "f9d3f380023a4c45e74170fe69b32bca506ee1e1fbe670d965d5b50c616da0cb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-string-l1-1-0.dll",
+    "size": 18384,
+    "sha256": "1a916c0db285deb02c0b9df4d08dad5ea95700a6a812ea067bd637a91101a9f6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-time-l1-1-0.dll",
+    "size": 14288,
+    "sha256": "b56bc94e8539603dd2f0fea2f25efd17966315067442507db4bffafcbc2955b0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/api-ms-win-crt-utility-l1-1-0.dll",
+    "size": 12240,
+    "sha256": "dd14133adf5c534539298422f6c4b52739f80aca8c5a85ca8c966dea9964ceb1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/CefViewWing.exe",
+    "size": 664456,
+    "sha256": "cdc49a2ae465df67e8c9afec58a10975e1153a52e68ed10cdc755a4f1f041fc6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/chrome_elf.dll",
+    "size": 1413512,
+    "sha256": "3a34b0744a7604dce307652300acf13c4fd28737daaefb6ec29574f2312f54b2"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/d3dcompiler_47.dll",
+    "size": 4916728,
+    "sha256": "af7b99be1b8770c0e4d18e43b04e81d11bdeb667fa6b07ade7a88f4c5676bf9a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/dxcompiler.dll",
+    "size": 22074248,
+    "sha256": "a2112402841d38b77a97e87cc0f3ee1ffd730a5e52f5f81f19b9079294996b25"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/dxil.dll",
+    "size": 1508360,
+    "sha256": "a5fe1d8d9caa2ff29daffd53f73a9a4e19c250351b2abe4fc7b57e60ce67ac68"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/libcef.dll",
+    "size": 216636808,
+    "sha256": "5d099d099efc5aa11b33070aaba4a6cb11c895034e277df8a287f705408b5f55"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/libEGL.dll",
+    "size": 492936,
+    "sha256": "60bbfd90e3a9ee7e59c51402a358f4ce670b925891699add3075506eb6385786"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/libGLESv2.dll",
+    "size": 8098696,
+    "sha256": "693aedce99a4c761d6253688353728b24f94afaffe01906f87e4f7e599111fb5"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/msvcp140.dll",
+    "size": 566704,
+    "sha256": "9fee6f36547d6f6ea7ca0338655555dba6bb0f798bc60334d29b94d1547da4da"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/msvcp140_1.dll",
+    "size": 23944,
+    "sha256": "8731a93e519c2595c9fd489e6d9ac07e964448c0da1c8ee9ee500a7989482617"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/msvcp140_2.dll",
+    "size": 186800,
+    "sha256": "366af8e071f004da5d95a832a46b2e8821a8e0294340a93f7c95cf48c441067e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/msvcp140_atomic_wait.dll",
+    "size": 57264,
+    "sha256": "c61a28711f8c6e9bfd4879cf5f53b013d653badad308abe3e887c694b223d6f0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/msvcp140_codecvt_ids.dll",
+    "size": 21424,
+    "sha256": "9b45fd069bd0076d8abfeb7c3c30a1f5c5fc8e7124017853a93d831a346c3d21"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vccorlib140.dll",
+    "size": 335792,
+    "sha256": "79284659bf4302162302737d2513b17e09742cdefb9540e80f97d30c93077d7c"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vcruntime140.dll",
+    "size": 98224,
+    "sha256": "9d2b40f0395cc5d1b4d5ea17b84970c29971d448c37104676db577586d4ad1b1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vcruntime140_1.dll",
+    "size": 37256,
+    "sha256": "34048abaa070ecc13b318cea31425f4ca3edd133d350318ac65259e6058c8b32"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vk_swiftshader.dll",
+    "size": 5315976,
+    "sha256": "b5cf0ecfd270c1381fcb23479599482599a7b89aed3f6752c5b393cffdae251a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vk_swiftshader_icd.json",
+    "size": 106,
+    "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/CefView/vulkan-1.dll",
+    "size": 972680,
+    "sha256": "3a80f7bd488abc47351cf46973bcdbbe8c88685ef589cba18cd06e437d2a1f4e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/concrt140.dll",
+    "size": 324208,
+    "sha256": "2405355f0a58067b258f8df33c327e3a3d716eaac5a3a5aebb757842d85bd376"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/d3dcompiler_47.dll",
+    "size": 4524496,
+    "sha256": "21df5696011156fe64f2dff47c8ed5e90817021f91f70b6d9707fd58cd1b0b81"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/deviceextra.dll",
+    "size": 343432,
+    "sha256": "aab1e1de91569c794d4f543572284a52bbab1b8a75cca973c56f5083138b5524"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/devicehelper.dll",
+    "size": 38792,
+    "sha256": "6636004da5b196f3ab940597ae6fdc72e95b202a912ef7b9ede5563ce1d9426e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/discord_partner_sdk.dll",
+    "size": 9620920,
+    "sha256": "3dd047c07e3f703618e3345c96221d05d6a720f05e090a27e46c3525fbfbc54e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield.exe",
+    "size": 895448,
+    "sha256": "92936635eaed0cad6c3447186adaba994e8a6abb7ece904573ac40707eaed5f0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/EndfieldBase.dll",
+    "size": 39166352,
+    "sha256": "21173dedc75e335c9f39d81cdf34ada9da559a6c0cdf0996ea5be8108b6687f1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/boot_hgjs.json",
+    "size": 1463,
+    "sha256": "277f2f103e86369701c3727f60e859a9bbf388fd4e2ef03a0e701a3e2b153e1e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/plugInfo.json",
+    "size": 37,
+    "sha256": "09c37f869eb7a66ee2c4bd1eaf101fa2d931513e1ee0ba6209b190f605c78938"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/ar/resources/plugInfo.json",
+    "size": 386,
+    "sha256": "cd5b78623ed41e1b7251800e1cd46e0b086f51b5fc4fee899a4c43798cec49f7"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/ndr/resources/plugInfo.json",
+    "size": 595,
+    "sha256": "dd9e5b16e24fa44d6f37082486709553702a93b6d49a2875d67d2ec8d44df64a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/plugInfo.json",
+    "size": 56,
+    "sha256": "c285a05d159154e3ae201fa383c61766bc57c58aae6d5a70b7463b49e2dcbb2d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/sdf/resources/plugInfo.json",
+    "size": 1132,
+    "sha256": "89f7eb505110ff18044e5cf004d6c3df5a1039b428c9ff3cdb13f5458470a821"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usd/resources/plugInfo.json",
+    "size": 4998,
+    "sha256": "e17bfa4e6f5d74b9fe5b9e47397d4a396aab825d0905447c3249363506daea95"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdAbc/resources/plugInfo.json",
+    "size": 782,
+    "sha256": "4463ab2e861968643229c51f33ce53f9a9feed15b31a27f1662053dcdfe802b6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdGeom/resources/plugInfo.json",
+    "size": 11978,
+    "sha256": "6c4ec46c0641b3fa71703388752e96dfc532aeaddb383ee664bfcd02684c967d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdHydra/resources/plugInfo.json",
+    "size": 691,
+    "sha256": "e4be9c2df006e60847180245ba32448535ebd36507c7e6f8499c0c74350fac06"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdLux/resources/plugInfo.json",
+    "size": 4886,
+    "sha256": "2df09955b5ad1972a7e72214b334752becbb5d75ea226bcaf1311674cc785b6f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdMedia/resources/plugInfo.json",
+    "size": 826,
+    "sha256": "7bf14f69b80f3eb648cc90eb8a5e310e50b016931cd7881223291fd9540bff6c"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdRender/resources/plugInfo.json",
+    "size": 2377,
+    "sha256": "b5664c51bf1f0b45c316d20abe5cd502e8c24ad4cd7806faea02b13b9128706e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdRi/resources/plugInfo.json",
+    "size": 7593,
+    "sha256": "f0f416414d6ee332a401c2942f75086edd53e8f1608b5955ec3f641c77e479cc"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdShade/resources/plugInfo.json",
+    "size": 5044,
+    "sha256": "8ad1748ab9d63de4ef93f238da99c8bfc200743f7ff302d705a1be9acf0b1b5b"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdSkel/resources/plugInfo.json",
+    "size": 3162,
+    "sha256": "e315c0c5d7bed3df10959b331393ea37aecd5696399cab647835cb7b3f3fe33e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdUI/resources/plugInfo.json",
+    "size": 1532,
+    "sha256": "5d3ff2c31c3e77d1d5ddf92e46e68b9a03b5ab37134cd8657e0e2a1e48ab6f57"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/usd/usdVol/resources/plugInfo.json",
+    "size": 1972,
+    "sha256": "d045cad09096593fa65dc884818d17628425453c3ee4d35f30b0b848e906a910"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/AkSoundEngine.dll",
+    "size": 3587464,
+    "sha256": "dafd53dcc21ab74c30e2a1b628661be0b4e0c688f33051ab86e2a5b3bc9cd956"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Alembic.dll",
+    "size": 1702280,
+    "sha256": "1dda635b66f1897bca50023233bda1704d8ee6c5284a30236ee6b8419917ae97"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/CrashSight64.dll",
+    "size": 5638024,
+    "sha256": "71f4eb66a0d9f63fc76804e036bc6ec45995fe9e21877d42cd6320382d592d3f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/cri_mana_vpx.dll",
+    "size": 2222984,
+    "sha256": "a31b0347f120d36fe48065c61407c22471bfbdbaa0592014b103e30094bb3b71"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/cri_ware_unity.dll",
+    "size": 1751432,
+    "sha256": "a82079a34bfc853aa3ee853de4dd03d7fb6c93bec47096bab238625672ffb75c"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Half.dll",
+    "size": 297352,
+    "sha256": "cb9bbc254f20c613ec26a44bc3d5481f8004a3fe960350ca0a9d12ab2584f980"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Iex-2_2.dll",
+    "size": 97160,
+    "sha256": "0fe3ac1bd662a68a91a66ea24b462efe6b9e84400f0847af119a4dd94219483a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/IexMath-2_2.dll",
+    "size": 38280,
+    "sha256": "4cf7ab1c99c6de3067eaefde82b40c30f0e32059e5841f79e97b39a2a27876eb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/IlmImf-2_2.dll",
+    "size": 2849160,
+    "sha256": "7ed309e20ac07cc643e555cb454c66b22d5d710d8b4141940f5cbf09c1d3e6eb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/IlmThread-2_2.dll",
+    "size": 60808,
+    "sha256": "241c293a17137b12062d4540e45b73a45bdffc87ee1564f86aa7ae3f381b5948"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Imath-2_2.dll",
+    "size": 99720,
+    "sha256": "4f2aff11a660d41149d295daae0ea04495d71f8db22cd1c0f4a66756a341285f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/libScePad.dll",
+    "size": 262536,
+    "sha256": "0780faef855052c4300c9d7c8f2789c8e721692de902b281e34897e3d0653336"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/libvhacd.dll",
+    "size": 463752,
+    "sha256": "b93ea4ff2e75f8a1b49ad0a12feb2e6e9294a21b2e2769e3da9629f377eb6efd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/lib_burst_generated.dll",
+    "size": 4133256,
+    "sha256": "1e4629f0cabb4abb53b0242d991134cb90338b138240d1c0c325f42c03ff6cf8"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/NamedPipeClient.dll",
+    "size": 1733000,
+    "sha256": "dfdec029f482b339e7d54853e63261585c1d8d4d31305bffdca60f0744aa6772"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Rewired_DirectInput.dll",
+    "size": 127880,
+    "sha256": "3c3cb4646e7fa2686230d29fdce3ef12bff8900957ac8abbaf5c6a5dfba62c63"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/Rewired_WindowsGamingInput.dll",
+    "size": 173960,
+    "sha256": "bd8a289f88b0ccb86ca83d93050a74d3956d05a59e89788aa523b104df8119eb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/tbb.dll",
+    "size": 261392,
+    "sha256": "8e0f6b10d288356f1e34bd99dff0a0610eb28f5fd1227790a564bc3a23207184"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/UnityFileSystemApi.dll",
+    "size": 6552968,
+    "sha256": "a26c0e653554588e934f1a86c0f7afecf958a80a84c4b41c1f7842cfedd52f44"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/UsdCs.dll",
+    "size": 6283656,
+    "sha256": "0f459ce325340fae24f42e149743abcb7d1164a322b8fff0c047981f37468cc3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/Plugins/x86_64/usd_ms.dll",
+    "size": 14337416,
+    "sha256": "c2165d39d408819d15595ba08661d744c8c1c433386db5b436707bbd9921f6d9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/RuntimeInitializeOnLoads.json",
+    "size": 13882,
+    "sha256": "e643b95dc8075461feaf9ab1fe7d4d147bccb757815655240e859ac973ce7b26"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/ScriptingAssemblies.json",
+    "size": 7320,
+    "sha256": "2f632b5d8cb4cd147b127c318eaea357a51bd8e1bcc5cc70f70d47c8539bff1d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/StreamingAssets/index_initial.json",
+    "size": 2468,
+    "sha256": "455c1486e727d728d1a986e0b9003c290e82e641de0740ff5b2e2b682351c8d4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Endfield_Data/StreamingAssets/index_main.json",
+    "size": 268924,
+    "sha256": "7f3bb92eb9f2548fb0db7513d624c43a2b1e9657bf606ad7b00ca2ed661c0833"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/GameAssembly.dll",
+    "size": 320415624,
+    "sha256": "9ca15bbe89549eeb4efd1b83b02cc65ea9e7987323b8f2cc8877ee75fdd6595b"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/gfsdk.dll",
+    "size": 3823496,
+    "sha256": "5d8501a3062b54dda1c7ce6ee3c34e022a974ef74a9c96ea19a67f9fa0e78521"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/glextra.dll",
+    "size": 454024,
+    "sha256": "90b8c5b39e7a9807fbe60a4455d9aadaab0ef3c485a2cbfdd65b425be5d80f9e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/glfoundation.dll",
+    "size": 906120,
+    "sha256": "745e0574313cfd04e5dd99fb2ed4fbb018297d2c9d6bebee8b60a4b07cbc667b"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/hgdownloadsdk.dll",
+    "size": 2145160,
+    "sha256": "ddad00c16ae0f90bc726cc934606d1ab74b1a34ef0640009105e0e42a7826b76"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/hgeventlogsdk.dll",
+    "size": 1121160,
+    "sha256": "e112a4d7e48296707d3ac8bd9f4dfe9ae06df4d9a69d12384550ac61dd2550f3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/hgmarqueesdk.dll",
+    "size": 1134984,
+    "sha256": "23277249e6872862caadad12f836aa92362f64829a25dde99a4682c0863fd347"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/HGP.dll",
+    "size": 7689176,
+    "sha256": "d20b5ba2c54ca02e1a2c598bd84aa01e35382a759575294517e15c8287e01406"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/libcrypto-1_1-x64.dll",
+    "size": 3481856,
+    "sha256": "7ebc44cc5b87011072b368a33f933daab90d9f183cc41f415ab6a2a1f7d1be2f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/libcurl.dll",
+    "size": 553728,
+    "sha256": "ee77b790b812329d8e9c6743c10449fed706019fea51dd748e48387c86ded1b8"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/libEGL.dll",
+    "size": 39168,
+    "sha256": "85d43a618cd4ba6191abca8280191b0004df9f672a0e3555f4aedd6535e90c71"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/libGLESv2.dll",
+    "size": 3392256,
+    "sha256": "63fbc2ef1cc6568ee759a919162203f071fd817b066839661eb8f61db43aa61e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/libssl-1_1-x64.dll",
+    "size": 712960,
+    "sha256": "6be95d1338451d9e0313a1ae8d64ac6cbea2fb4cf9bbcb315aea6d19fda9b384"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/msvcp140.dll",
+    "size": 557728,
+    "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/msvcp140_1.dll",
+    "size": 35952,
+    "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/msvcp140_2.dll",
+    "size": 280200,
+    "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/msvcp140_atomic_wait.dll",
+    "size": 50304,
+    "sha256": "640b2aefced484d0368eea5bdd06addd0658a3a70a49256e560d6923b404a479"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/msvcp140_codecvt_ids.dll",
+    "size": 31872,
+    "sha256": "f2069a52880ec885ee7f0511186100eb7fada0411a2b4948fafea7735b878a18"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/nghttp2.dll",
+    "size": 178944,
+    "sha256": "18c4233fc71f7b11073d1b0652aec7cf11c38671190c6d57b915183420969403"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/NvLowLatencyVk.dll",
+    "size": 57840,
+    "sha256": "2a77dc3e1c724b7eea5755be0ae7423752e79a2459fae72181a9f00e3507e5d6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/nvngx_deepdvc.dll",
+    "size": 3144304,
+    "sha256": "48e2ebeb3a93948f14198f3f6c0e74d24f07a9e309fb7c42a470efd615d2d8da"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/nvngx_dlss.dll",
+    "size": 54779504,
+    "sha256": "a8f23de8116727a160a196f9f43604284cd973d801a62bb68c19c828f78e5f3b"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/nvngx_dlssd.dll",
+    "size": 28596848,
+    "sha256": "fbf5a6a0a6667e23c1aff783d77cffabc4b6a8951fcac9b861e627125eab7db8"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/nvngx_dlssg.dll",
+    "size": 7518320,
+    "sha256": "f66510b59cc2407226d2b38eb5c023abf8e43a40f28cb4b4eee0ed3af8645816"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/OneChannelLC.dll",
+    "size": 395144,
+    "sha256": "a2f60a879b37a4a03a96cf237b5dd34850e692c435e39dd63c235547d32872cb"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/PlatformProcess.dll",
+    "size": 655752,
+    "sha256": "31b2ff853561ad6b6e16f72d352ffa3e6b3bc4831b9e95dd2e50c6e10c8db6d9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/PlatformProcess.exe",
+    "size": 276360,
+    "sha256": "52b6c6275db6a0ce611b0d1397865c83eb815812807e79728aaa0187b00fcdca"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/bearer/qgenericbearer.dll",
+    "size": 67328,
+    "sha256": "798a69d138fbdb82b5a229f9ce0f551b074f9f3e7c5335db17436e00398ade13"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/gamepads/sdl2gamepad.dll",
+    "size": 49032,
+    "sha256": "58cdd92f918c3d101f27a9d57882ea762cbbc8469febfdfa555b43206300ecd1"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/iconengines/qsvgicon.dll",
+    "size": 56064,
+    "sha256": "27813089c56e47f5e54701ac604e78f2506c93ffe761cf7abf18b60ea2efdf41"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qgif.dll",
+    "size": 52992,
+    "sha256": "84e056e6d2d98076c416c3d8f1ff31982623e83229800ec34aaac7f50a46ac65"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qicns.dll",
+    "size": 58624,
+    "sha256": "bb8d97ac23cc3375b12387ab21d2576ecebdfffd7f1b9b0cd7c383f23f48dcc4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qico.dll",
+    "size": 52480,
+    "sha256": "88c2f6bb79e99a1d79a114827105839d4bd9f3bb94510f591f0e2a15e183f3c9"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qjpeg.dll",
+    "size": 469248,
+    "sha256": "dd5f30a312d4007c3f309d5a1c2e4e3cfbab907b7c304ccc118209721f3d49a3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qpdf.dll",
+    "size": 46848,
+    "sha256": "c3a1d216e4e2ecd73f2c26bd2cdb7a80d5a7f35ecac9e39808db0a2b329eabb7"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qsvg.dll",
+    "size": 46336,
+    "sha256": "2f1c115ab6bac78f9caf3d1cab451f32daa454847760a85be319e3603886c9e4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qtga.dll",
+    "size": 45824,
+    "sha256": "b5c142d0da1d77c43e2c58260c7974cd4444a386c80fd67ac7ecd1e5154d0a76"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qtiff.dll",
+    "size": 412928,
+    "sha256": "5da7ef61c39726b2be7236f2e728a7583fa26445a3682d6ff62ce1b8acb4f5ad"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qwbmp.dll",
+    "size": 43776,
+    "sha256": "d06e74203526f3d334ab658ea65f0d88dfe08ec254d4c9e3c64ae8068963b186"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/imageformats/qwebp.dll",
+    "size": 525568,
+    "sha256": "b86762a15df7d074de57d0375efde812fe7c35adcd7a95856783760ede0ad799"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/platforms/qwindows.dll",
+    "size": 1417472,
+    "sha256": "cabb5ac98d54b71dab887e379af97a944a9b3de29cd6fff4543a6825e18de70a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/position/qtposition_positionpoll.dll",
+    "size": 64256,
+    "sha256": "b2198cac53ddd84eecdd9d6de7505375f57c0fb7145c5ec458d55c3c988003d0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/position/qtposition_serialnmea.dll",
+    "size": 82176,
+    "sha256": "f892910640007fce9e7bf0ce1fab5df220cfffe1ce8931ec188ac3b413f1001a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/position/qtposition_winrt.dll",
+    "size": 70912,
+    "sha256": "3c276c19f6a6a46b02715f78620488f38706aabfb153c14b73f9aa355d24c152"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/printsupport/windowsprintersupport.dll",
+    "size": 69376,
+    "sha256": "f106f15eae1fe62f6b8f76ef29888b791ddd665780c7116947825c5db6e53acd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/plugins/styles/qwindowsvistastyle.dll",
+    "size": 158464,
+    "sha256": "310d798acba8f60d04b124cfb79a8fee992e0885ada07ef0d8a30e614abe4a7f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/QCefView.dll",
+    "size": 1305480,
+    "sha256": "d18a3dacd1cda6b126f9f8d6e751778bb3d823688b98a684303a26b048010d46"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Core.dll",
+    "size": 6131968,
+    "sha256": "ba332af4dea2abc5bda3a032250d14649cfbb38ef1ea723e00aca9d4fbe75189"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Gamepad.dll",
+    "size": 116616,
+    "sha256": "d0d4d59ad531027ffa66d56da8815d359759ca7aecbe1614cad9d8574542db57"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Gui.dll",
+    "size": 6725376,
+    "sha256": "61ca0f9ba22ecf09d2ff1ffae8ccd7260cf1a08c19c83c6688061279064627d3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Network.dll",
+    "size": 1325824,
+    "sha256": "1d5ba3c9f0b6f7bfc3b0dc8a7931e08bc6fd005d7c15131c62654aaf25de326e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Pdf.dll",
+    "size": 4624128,
+    "sha256": "9358727984dcb15ef280cd32be3154b7b30f590958c7d9d7cae52afdc6f3e187"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Positioning.dll",
+    "size": 332032,
+    "sha256": "8ae3a1a0bf6c144924dc8f219b0bdd29de93f218264e3ded6a4ce9dcf1be16a3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5PrintSupport.dll",
+    "size": 332032,
+    "sha256": "49c858905365b1f6a12ebeff504b866f35fc05d6465f6447ce5e660f2ad80089"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Qml.dll",
+    "size": 3632896,
+    "sha256": "2dbb9638a8b77a2d3d31d64ff6328ee2d2fb9da527f6ffc6b6a5a2f985ca69bd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5QmlModels.dll",
+    "size": 457472,
+    "sha256": "8765b0502eddf68bc4e6961fea1e92485d74d5ee9b23e6c5e55ac4ee0ff2c9c3"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Quick.dll",
+    "size": 4151040,
+    "sha256": "998fc6c92abb8c0f9444a5a950232aac6986cd0ad14b498dc39a7db4bdf079c5"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5QuickWidgets.dll",
+    "size": 96000,
+    "sha256": "1e42b75118718a1b1a7ed998a5a1ef069255f2bc5301b2ac2952c919b0ebff20"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5SerialPort.dll",
+    "size": 89856,
+    "sha256": "a9fbcd4b91f249e9977b1a4373c93b38a81bb4fabfb34fce49aaaefb7fee9312"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Svg.dll",
+    "size": 346880,
+    "sha256": "1cd470782838870f1dfee6085664264fa4beb50a1bffc98b6bdea31b0d87c02a"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5WebChannel.dll",
+    "size": 149248,
+    "sha256": "50e9ae2d5a2be1c05e721876ecf5ec163a56a4bb9e58586aca7aab03360191e4"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5WebEngineCore.dll",
+    "size": 113951488,
+    "sha256": "84e438fe3a516c9d7333a93033b621981576ea4840b155ff9c47c7265adff273"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5WebEngineWidgets.dll",
+    "size": 259328,
+    "sha256": "861e3333defed6204498c619f40ef38351911fcd68fcaad64f42ef1ebb455b59"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5Widgets.dll",
+    "size": 5414656,
+    "sha256": "abff4117760bdb567cf59d2030cd347c30b3e77632dfd1712bc0f55b09759711"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/Qt5WinExtras.dll",
+    "size": 251136,
+    "sha256": "7789c1bb037e6da653df6e9f4687f953ebccdbcf1dde0d14503d12f755c601f5"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/QtUIFrame.dll",
+    "size": 247176,
+    "sha256": "f0659a6baf1fcf7eb0e771ac5ca775f57b1b6de521e9f8e71214eff63c213948"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/QtWebEngineProcess.exe",
+    "size": 666880,
+    "sha256": "a9e51a2a92fee39ede4da7027c33079b8c84579e4ae59da74b2f874283121379"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/SDL2.dll",
+    "size": 1597320,
+    "sha256": "8aeb51464c7408ebf0b88d296c791812f8c4fd21e744156c174efc16f40e8778"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.common.dll",
+    "size": 674432,
+    "sha256": "eca8c0f1d4af654103a2f8b315e91fcd54ee4437570ac20c90ab78131c791274"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.deepdvc.dll",
+    "size": 190592,
+    "sha256": "6faa17387f6aa826a76b9e398530599ffe553fc23668c6d6afea3c9078863548"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.dlss.dll",
+    "size": 240256,
+    "sha256": "164750168cb36a79e7552e7fc74bf5723347f97f69e5d466167aa09623615c03"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.dlss_d.dll",
+    "size": 254080,
+    "sha256": "7a36e3452a28cf56d5656890a5dbeb089d452ed18fbe502c7d5e23209f7dcfce"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.dlss_g.dll",
+    "size": 459392,
+    "sha256": "29b1e42a5f5447b0e39687017f7fd70dff09c3b1c9a4e7a592f3faed4a053ae0"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.interposer.dll",
+    "size": 569472,
+    "sha256": "fabb19bb6495d743182c1bc51bcbbdc4481acc3dcaf445403f0b304a31a56ccc"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.pcl.dll",
+    "size": 176256,
+    "sha256": "14941cd6bbfdfe339574a148998b0c75ce083be6327a3e1725f5d7d1db851dc6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sl.reflex.dll",
+    "size": 198784,
+    "sha256": "2fb1d61aa0b693a2294929ffc91799b70e231b1f22f610bf8b3ff17b911d06a7"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/socialsdk_gf.dll",
+    "size": 587144,
+    "sha256": "b5d902b1bc34d716c96fe444b194c1c3ad3566e4d5ea13f2542fc285df63888e"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/spdlog.dll",
+    "size": 540928,
+    "sha256": "efd3c6d614619410c802314b6f8a3114970db5f254bfeefa2221cf00aca24dc5"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/sqlite3.dll",
+    "size": 3114752,
+    "sha256": "9d73625e079ef8d7839b2c050d0d6bad14cb639a64a48157f82c7b696b7202f6"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/steam_api64.dll",
+    "size": 319128,
+    "sha256": "e6d9bafb9a41e42fba7b21553db49f8719027af3f0deb23ff86cfc44d60e776d"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/U8CoreUI.dll",
+    "size": 3665800,
+    "sha256": "c19ceef33cb3f33737472ac7698f16102d97c86a4a8a30ac5c8faf37eaf9c6b7"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/U8SDK.dll",
+    "size": 773512,
+    "sha256": "6b467c88f32a4f60d63c3386414ad575d2b90c8a2f289b8fb615f44ddc742e53"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/u8_channel.dll",
+    "size": 359816,
+    "sha256": "34cdb66bdc0ecab3e5fbc11f9f0bdf30061d4ec848b1fea2a178b6e51bc357f2"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/ucrtbase.dll",
+    "size": 1035728,
+    "sha256": "6238cbfe9f57c142b75e153c399c478d492252fda8cb40ee539c2dcb0f2eb232"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/UnityCrashHandler64.exe",
+    "size": 938888,
+    "sha256": "7cccc92ada9c7de1b50c33f04eff51d46006e3b0ea51b402081a06fe86cb3abd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/UnityPlayer.dll",
+    "size": 35273688,
+    "sha256": "045009e252aae0c79ee8fb4dfa73accfa2c0a8fff0d748a1a20cb359b8009d89"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/vccorlib140.dll",
+    "size": 352384,
+    "sha256": "19839407c3fdbc824e5bce189bf68ddf8097f12ec28b757797ffa0415c144ddd"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/vcruntime140.dll",
+    "size": 124544,
+    "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/vcruntime140_1.dll",
+    "size": 49792,
+    "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/vcruntime140_threads.dll",
+    "size": 38528,
+    "sha256": "219915cf20822f34d5e7c1fdd4e21ae7f3396881096c51036225fb8f84b47afa"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/webviewsdk.dll",
+    "size": 2511752,
+    "sha256": "6da6498b998d93a9a95f27013af9badcdc4529c80b7166763091b0dfb921bcee"
+  },
+  {
+    "path": "<ENDFIELD_PC_DIR>/zlib.dll",
+    "size": 104704,
+    "sha256": "88479c02d4e5b9b2d95da8467ab25296e1653c49501aa8a9eb45c5f2d2156169"
+  }
+]

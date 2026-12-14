@@ -1,0 +1,406 @@
+{
+  "schema": "ufr.ui-shader-admission-evidence.v2",
+  "pid": 75367,
+  "inspectedAt": "2026-11-10T19:10:25.109850+00:00",
+  "scans": "ufr-ui-alpha-fg-scan-fg-product-75367-g6 through g12; g1/g2/g4 already admitted",
+  "method": "Apple metal-objdump --metallib --disassemble; exact original input SHA-256, instruction and metadata review",
+  "artifactDirectory": "analysis/ui-shader-admission-20261111",
+  "fullInspectionSHA256": "307e3612bdfbb8f69743ac4eb31fa5ac97c3422cb00c3eab718ef565853e1f94",
+  "pairs": [
+    {
+      "vertexHash": "21d4ba283e82a66a155e131003a064a18a8e9df9ba274ccdf3956bbf5dbafd56",
+      "fragmentHash": "28991ff36e0256ea5fe7a499ad75017ef235fbdf6ea4e9b5161c53dc67da4d4f",
+      "descriptor": {
+        "samples": 1,
+        "blend": true,
+        "depthFormat": 260,
+        "sourceAlpha": 1,
+        "stencilFormat": 260,
+        "alphaOperation": 0,
+        "destinationAlpha": 5,
+        "rgbOperation": 0,
+        "writeMask": 15,
+        "format": 80,
+        "sourceRGB": 1,
+        "destinationRGB": 5,
+        "status": "CPU_DESCRIPTOR_COPY",
+        "shaderSemantics": "UNKNOWN"
+      },
+      "stages": [
+        {
+          "stage": "vertex",
+          "bytes": 9320,
+          "sha256": "21d4ba283e82a66a155e131003a064a18a8e9df9ba274ccdf3956bbf5dbafd56",
+          "airSHA256": "1af65614143efcd3bb5184cef38715223d297c3db37129ef94c2a7c21b60a0e1",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.dot.v2f32",
+            "air.dot.v4f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32"
+          ]
+        },
+        {
+          "stage": "fragment",
+          "bytes": 11537,
+          "sha256": "28991ff36e0256ea5fe7a499ad75017ef235fbdf6ea4e9b5161c53dc67da4d4f",
+          "airSHA256": "34e7dbc0208159a6a732f78f22915c83a9a3630a9414bc304d338bba3fc2846f",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.ceil.f16",
+            "air.clamp.v3f16",
+            "air.convert.f.f16.s.i32",
+            "air.convert.f.f16.u.i1",
+            "air.convert.f.f32.s.i32",
+            "air.convert.f.v2f16.f.v2f32",
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.convert.s.i32.f.f32",
+            "air.fast_ceil.v2f32",
+            "air.fast_clamp.f32",
+            "air.fast_clamp.v2f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32",
+            "air.fast_fmod.f32",
+            "air.fast_sin.f32",
+            "air.fmax.f16",
+            "air.fmax.f32",
+            "air.mix.f16",
+            "air.mix.f32",
+            "air.mix.v2f32",
+            "air.mix.v3f16",
+            "air.mix.v4f16",
+            "air.rint.f16",
+            "air.sample_texture_2d.v4f32",
+            "air.sign.f16"
+          ]
+        }
+      ],
+      "psoCheck": {
+        "exitCode": 0,
+        "output": "PSO_OK Apple M4 Pro\n",
+        "vertexLayout": "synthetic float4/float4/float2 at AIR attribute indices 0/1/2 in buffer5; compilation only"
+      }
+    },
+    {
+      "vertexHash": "7f91e64fb167a671dcd785a536a040f3b44c29966928872c50d61183bca4196c",
+      "fragmentHash": "dd7646f3f613d1638f2eb45834db44b93778de3545b5747ce69c5f6f83733000",
+      "descriptor": {
+        "samples": 1,
+        "blend": true,
+        "depthFormat": 260,
+        "sourceAlpha": 1,
+        "stencilFormat": 260,
+        "alphaOperation": 0,
+        "destinationAlpha": 5,
+        "rgbOperation": 0,
+        "writeMask": 15,
+        "format": 80,
+        "sourceRGB": 1,
+        "destinationRGB": 5,
+        "status": "CPU_DESCRIPTOR_COPY",
+        "shaderSemantics": "UNKNOWN"
+      },
+      "stages": [
+        {
+          "stage": "vertex",
+          "bytes": 9560,
+          "sha256": "7f91e64fb167a671dcd785a536a040f3b44c29966928872c50d61183bca4196c",
+          "airSHA256": "cbd7d9c8daaaee14ebaad67719b601ff3b1921799cd32d1a79991397f9c8c8bc",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.dot.v2f32",
+            "air.dot.v4f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32"
+          ]
+        },
+        {
+          "stage": "fragment",
+          "bytes": 12193,
+          "sha256": "dd7646f3f613d1638f2eb45834db44b93778de3545b5747ce69c5f6f83733000",
+          "airSHA256": "486088b93e2372b65df919b5b3658803de61de3a1bd6c3357fe39b61595787cd",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.ceil.f16",
+            "air.clamp.v3f16",
+            "air.convert.f.f16.s.i32",
+            "air.convert.f.f16.u.i1",
+            "air.convert.f.f32.s.i32",
+            "air.convert.f.v2f16.f.v2f32",
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.convert.s.i32.f.f32",
+            "air.fast_ceil.v2f32",
+            "air.fast_clamp.f32",
+            "air.fast_clamp.v2f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32",
+            "air.fast_fmod.f32",
+            "air.fast_sin.f32",
+            "air.fmax.f16",
+            "air.fmax.f32",
+            "air.mix.f16",
+            "air.mix.f32",
+            "air.mix.v2f32",
+            "air.mix.v3f16",
+            "air.mix.v4f16",
+            "air.rint.f16",
+            "air.sample_texture_2d.v4f32",
+            "air.sign.f16"
+          ]
+        }
+      ],
+      "psoCheck": {
+        "exitCode": 0,
+        "output": "PSO_OK Apple M4 Pro\n",
+        "vertexLayout": "synthetic float4/float4/float2 at AIR attribute indices 0/1/2 in buffer5; compilation only"
+      }
+    },
+    {
+      "vertexHash": "4e127b59da33ebbca2a3932163d0518b129f2599b85129404e00de0e03940ef1",
+      "fragmentHash": "b85a489381cb6569501c995b7aacd278713077dc407171bba916cdfd66c0661f",
+      "descriptor": {
+        "samples": 1,
+        "blend": true,
+        "depthFormat": 260,
+        "sourceAlpha": 1,
+        "stencilFormat": 260,
+        "alphaOperation": 0,
+        "destinationAlpha": 5,
+        "rgbOperation": 0,
+        "writeMask": 15,
+        "format": 80,
+        "sourceRGB": 1,
+        "destinationRGB": 5,
+        "status": "CPU_DESCRIPTOR_COPY",
+        "shaderSemantics": "UNKNOWN"
+      },
+      "stages": [
+        {
+          "stage": "vertex",
+          "bytes": 9096,
+          "sha256": "4e127b59da33ebbca2a3932163d0518b129f2599b85129404e00de0e03940ef1",
+          "airSHA256": "c94ed8830b9cc0f18f9909d1ff0fd2a5b8de48ae09315f2c33dd304025320e85",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.dot.v2f32",
+            "air.dot.v4f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32"
+          ]
+        },
+        {
+          "stage": "fragment",
+          "bytes": 9809,
+          "sha256": "b85a489381cb6569501c995b7aacd278713077dc407171bba916cdfd66c0661f",
+          "airSHA256": "d55f394aab0f86d203cb3763da553545b3c1964a75b105a497771f17c89f23c0",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.ceil.f16",
+            "air.clamp.v3f16",
+            "air.convert.f.f16.s.i32",
+            "air.convert.f.f16.u.i1",
+            "air.convert.f.f32.s.i32",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.convert.s.i32.f.f32",
+            "air.fast_ceil.v2f32",
+            "air.fast_clamp.f32",
+            "air.fast_clamp.v2f32",
+            "air.fast_fabs.v2f32",
+            "air.fast_fmod.f32",
+            "air.fast_sin.f32",
+            "air.fmax.f16",
+            "air.fmax.f32",
+            "air.mix.f16",
+            "air.mix.f32",
+            "air.mix.v3f16",
+            "air.mix.v4f16",
+            "air.rint.f16",
+            "air.sample_texture_2d.v4f32",
+            "air.sign.f16"
+          ]
+        }
+      ],
+      "psoCheck": {
+        "exitCode": 0,
+        "output": "PSO_OK Apple M4 Pro\n",
+        "vertexLayout": "synthetic float4/float4/float2 at AIR attribute indices 0/1/2 in buffer5; compilation only"
+      }
+    },
+    {
+      "vertexHash": "bd019df194a92d8fc6dadd3ee4474839d97b74b253d9a509bd7548910a38dc0e",
+      "fragmentHash": "b3a87310a922aaf7a24e7430ab193f2f844527101652ee7f5435dc1dec52419e",
+      "descriptor": {
+        "samples": 1,
+        "blend": true,
+        "depthFormat": 260,
+        "sourceAlpha": 1,
+        "stencilFormat": 260,
+        "alphaOperation": 0,
+        "destinationAlpha": 5,
+        "rgbOperation": 0,
+        "writeMask": 15,
+        "format": 80,
+        "sourceRGB": 1,
+        "destinationRGB": 5,
+        "status": "CPU_DESCRIPTOR_COPY",
+        "shaderSemantics": "UNKNOWN"
+      },
+      "stages": [
+        {
+          "stage": "vertex",
+          "bytes": 9176,
+          "sha256": "bd019df194a92d8fc6dadd3ee4474839d97b74b253d9a509bd7548910a38dc0e",
+          "airSHA256": "0abe6d51694e411ef78c9a2f38c870612f24b5ab1a96346c48ac088e2e8ccb78",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.convert.f.v2f32.f.v2f16",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.dot.v2f32",
+            "air.dot.v4f32",
+            "air.fast_clamp.v4f32",
+            "air.fast_fabs.v2f32"
+          ]
+        },
+        {
+          "stage": "fragment",
+          "bytes": 9969,
+          "sha256": "b3a87310a922aaf7a24e7430ab193f2f844527101652ee7f5435dc1dec52419e",
+          "airSHA256": "856c0bf2aaf33d09d59ee890c3f88c89c89fad9db6d45bdec97ef3d2e771e3fa",
+          "definedEntrypoints": 1,
+          "suspectInstructions": [],
+          "calls": [
+            "air.ceil.f16",
+            "air.clamp.v3f16",
+            "air.convert.f.f16.s.i32",
+            "air.convert.f.f16.u.i1",
+            "air.convert.f.f32.s.i32",
+            "air.convert.f.v3f16.f.v3f32",
+            "air.convert.f.v3f32.f.v3f16",
+            "air.convert.f.v4f16.f.v4f32",
+            "air.convert.f.v4f32.f.v4f16",
+            "air.convert.s.i32.f.f32",
+            "air.fast_ceil.v2f32",
+            "air.fast_clamp.f32",
+            "air.fast_clamp.v2f32",
+            "air.fast_fabs.v2f32",
+            "air.fast_fmod.f32",
+            "air.fast_sin.f32",
+            "air.fmax.f16",
+            "air.fmax.f32",
+            "air.mix.f16",
+            "air.mix.f32",
+            "air.mix.v3f16",
+            "air.mix.v4f16",
+            "air.rint.f16",
+            "air.sample_texture_2d.v4f32",
+            "air.sign.f16"
+          ]
+        }
+      ],
+      "psoCheck": {
+        "exitCode": 0,
+        "output": "PSO_OK Apple M4 Pro\n",
+        "vertexLayout": "synthetic float4/float4/float2 at AIR attribute indices 0/1/2 in buffer5; compilation only"
+      }
+    }
+  ],
+  "preFixTest": {
+    "checkedPipelines": 8,
+    "unadmittedPipelines": 4,
+    "unknownHashWrongEntrypointWrongRoleRejected": true
+  },
+  "limitations": [
+    "Static AIR review and PSO creation do not establish visible runtime UI quality.",
+    "framebuffer_fetch_enable compiler option does not itself demonstrate a framebuffer read.",
+    "PSO checks use AIR attribute locations/types and a synthetic vertex layout; no vertex-buffer capture or visible rendering is claimed.",
+    "Runtime descriptor admission and live UI/orientation/quality checks remain required."
+  ],
+  "postFixTests": [
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g1.json",
+      "exitCode": 0,
+      "output": "real pipelines 5; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g2.json",
+      "exitCode": 0,
+      "output": "real pipelines 4; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g4.json",
+      "exitCode": 0,
+      "output": "real pipelines 5; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g6.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g7.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g8.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g9.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g10.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g11.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    },
+    {
+      "scan": "ufr-ui-alpha-fg-scan-fg-product-75367-g12.json",
+      "exitCode": 0,
+      "output": "real pipelines 8; unknown hash, wrong entrypoint and wrong role rejected; failures 0\n"
+    }
+  ]
+}

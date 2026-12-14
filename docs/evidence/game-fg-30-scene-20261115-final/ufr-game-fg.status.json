@@ -1,0 +1,1448 @@
+{
+  "presentation" : {
+    "actualPresentedHz" : 42.785742455337271,
+    "measurement" : "Only actual layer drawable positive presentedTime callbacks; offscreen IDs never count as display",
+    "failure" : null,
+    "producerAbandonedSourceFrames" : 0,
+    "active" : true,
+    "originalOnlyFallbacks" : 18,
+    "ownAllocatedBytes" : 143130624,
+    "sourceFrames" : 6678,
+    "queuedOriginals" : 0,
+    "maximumActualDrawableWaitMs" : 6.2015000148676336,
+    "maximumSourceBackbufferWaitMs" : 0.012125,
+    "actualIntervalCount" : 9922,
+    "peakOwnAllocatedBytes" : 143130624,
+    "peakBorrowedSlots" : 2,
+    "timingFailures" : 8,
+    "repeatOrMissedVsyncs" : 1392,
+    "peakConsecutiveUnpresented" : 6,
+    "actualWindowSeconds" : 231.89968037500512,
+    "detailedPairRecordCount" : 0,
+    "producerGPUErrorSourceFrames" : 0,
+    "omittedPairRecords" : 6679,
+    "copyCompletionAbandoned" : 0,
+    "pairRecordCount" : 6679,
+    "presentationMetadataAbandoned" : 0,
+    "observations" : [
+
+    ],
+    "presentedCallbacks" : 12522,
+    "pacerGridHz" : 60,
+    "pairs" : [
+
+    ],
+    "generatedDropped" : 807,
+    "pairExpectedIntervalMs" : 16.666666666666668,
+    "ownByteLimit" : 167772160,
+    "everArmed" : true,
+    "skippedOrUnpresented" : 2598,
+    "backend" : "owned-offscreen-backbuffers-ordered-independent-copy-CBs",
+    "validated120Hz" : false,
+    "presentQueueGPUCompleted" : 12532,
+    "acquireFailures" : 0,
+    "producerGPUCompletedSourceFrames" : 6679,
+    "terminalReason" : "stopped",
+    "presentQueueGPUErrors" : 0,
+    "borrowedSlots" : 1,
+    "peakPendingPairs" : 10,
+    "presentedRealFrames" : 5264,
+    "submitting" : false,
+    "acceptedPairs" : 6661,
+    "pacerPresented" : 12532,
+    "actualP95IntervalMs" : 66.666500002611428,
+    "presentRequests" : 12532,
+    "acquireRequests" : 12532,
+    "pendingPairs" : 9,
+    "presentedGeneratedFrames" : 4660,
+    "drawableIdentityFailures" : 0,
+    "duplicateCallbacks" : 0,
+    "recentObservations" : [
+      {
+        "drawableID" : 12847,
+        "actualPresentedHostTime" : 260195.05629270838,
+        "kind" : "generated",
+        "targetHostTime" : 260195.04502878018,
+        "sourceOrdinal" : 7064
+      },
+      {
+        "drawableID" : 12849,
+        "actualPresentedHostTime" : 260195.08962600006,
+        "kind" : "generated",
+        "targetHostTime" : 260195.07836211351,
+        "sourceOrdinal" : 7065
+      },
+      {
+        "drawableID" : 12850,
+        "actualPresentedHostTime" : 260195.10629262505,
+        "kind" : "real",
+        "targetHostTime" : 260195.09502878017,
+        "sourceOrdinal" : 7065
+      },
+      {
+        "drawableID" : 12851,
+        "actualPresentedHostTime" : 260195.12295925006,
+        "kind" : "generated",
+        "targetHostTime" : 260195.11169544683,
+        "sourceOrdinal" : 7066
+      },
+      {
+        "drawableID" : 12853,
+        "actualPresentedHostTime" : 260195.15629254171,
+        "kind" : "generated",
+        "targetHostTime" : 260195.14502878016,
+        "sourceOrdinal" : 7067
+      },
+      {
+        "drawableID" : 12855,
+        "actualPresentedHostTime" : 260195.18962583339,
+        "kind" : "generated",
+        "targetHostTime" : 260195.17836211348,
+        "sourceOrdinal" : 7068
+      },
+      {
+        "drawableID" : 12857,
+        "actualPresentedHostTime" : 260195.22295908339,
+        "kind" : "generated",
+        "targetHostTime" : 260195.21169544681,
+        "sourceOrdinal" : 7069
+      },
+      {
+        "drawableID" : 12858,
+        "actualPresentedHostTime" : 260195.23962575005,
+        "kind" : "real",
+        "targetHostTime" : 260195.22836211347,
+        "sourceOrdinal" : 7069
+      },
+      {
+        "drawableID" : 12859,
+        "actualPresentedHostTime" : 260195.25629237507,
+        "kind" : "generated",
+        "targetHostTime" : 260195.24502878013,
+        "sourceOrdinal" : 7070
+      },
+      {
+        "drawableID" : 12860,
+        "actualPresentedHostTime" : 260195.27295904173,
+        "kind" : "real",
+        "targetHostTime" : 260195.2616954468,
+        "sourceOrdinal" : 7070
+      },
+      {
+        "drawableID" : 12861,
+        "actualPresentedHostTime" : 260195.28962562507,
+        "kind" : "generated",
+        "targetHostTime" : 260195.27836211346,
+        "sourceOrdinal" : 7071
+      },
+      {
+        "drawableID" : 12862,
+        "actualPresentedHostTime" : 260195.30629229173,
+        "kind" : "real",
+        "targetHostTime" : 260195.29502878012,
+        "sourceOrdinal" : 7071
+      },
+      {
+        "drawableID" : 12863,
+        "actualPresentedHostTime" : 260195.32295891672,
+        "kind" : "generated",
+        "targetHostTime" : 260195.31169544678,
+        "sourceOrdinal" : 7072
+      },
+      {
+        "drawableID" : 12865,
+        "actualPresentedHostTime" : 260195.35629225007,
+        "kind" : "generated",
+        "targetHostTime" : 260195.34502878011,
+        "sourceOrdinal" : 7073
+      },
+      {
+        "drawableID" : 12866,
+        "actualPresentedHostTime" : 260195.37295887506,
+        "kind" : "real",
+        "targetHostTime" : 260195.36169544677,
+        "sourceOrdinal" : 7073
+      },
+      {
+        "drawableID" : 12867,
+        "actualPresentedHostTime" : 260195.3896254584,
+        "kind" : "real",
+        "targetHostTime" : 260195.37836211344,
+        "sourceOrdinal" : 7074
+      },
+      {
+        "drawableID" : 12868,
+        "actualPresentedHostTime" : 260195.43962541674,
+        "kind" : "generated",
+        "targetHostTime" : 260195.42836211342,
+        "sourceOrdinal" : 7075
+      },
+      {
+        "drawableID" : 12869,
+        "actualPresentedHostTime" : 260195.45629204172,
+        "kind" : "real",
+        "targetHostTime" : 260195.44502878009,
+        "sourceOrdinal" : 7075
+      },
+      {
+        "drawableID" : 12871,
+        "actualPresentedHostTime" : 260195.4896253334,
+        "kind" : "real",
+        "targetHostTime" : 260195.47836211341,
+        "sourceOrdinal" : 7076
+      },
+      {
+        "drawableID" : 12872,
+        "actualPresentedHostTime" : 260195.50629195839,
+        "kind" : "generated",
+        "targetHostTime" : 260195.49502878007,
+        "sourceOrdinal" : 7077
+      },
+      {
+        "drawableID" : 12873,
+        "actualPresentedHostTime" : 260195.5229585834,
+        "kind" : "real",
+        "targetHostTime" : 260195.51169544674,
+        "sourceOrdinal" : 7077
+      },
+      {
+        "drawableID" : 12874,
+        "actualPresentedHostTime" : 260195.55629187505,
+        "kind" : "real",
+        "targetHostTime" : 260195.54502878006,
+        "sourceOrdinal" : 7078
+      },
+      {
+        "drawableID" : 12875,
+        "actualPresentedHostTime" : 260195.57295850007,
+        "kind" : "generated",
+        "targetHostTime" : 260195.56169544673,
+        "sourceOrdinal" : 7079
+      },
+      {
+        "drawableID" : 12876,
+        "actualPresentedHostTime" : 260195.58962512505,
+        "kind" : "real",
+        "targetHostTime" : 260195.57836211339,
+        "sourceOrdinal" : 7079
+      },
+      {
+        "drawableID" : 12878,
+        "actualPresentedHostTime" : 260195.63962508339,
+        "kind" : "generated",
+        "targetHostTime" : 260195.62836211338,
+        "sourceOrdinal" : 7081
+      },
+      {
+        "drawableID" : 12879,
+        "actualPresentedHostTime" : 260195.65629175006,
+        "kind" : "real",
+        "targetHostTime" : 260195.64502878004,
+        "sourceOrdinal" : 7081
+      },
+      {
+        "drawableID" : 12881,
+        "actualPresentedHostTime" : 260195.7062915834,
+        "kind" : "generated",
+        "targetHostTime" : 260195.69502878003,
+        "sourceOrdinal" : 7083
+      },
+      {
+        "drawableID" : 12882,
+        "actualPresentedHostTime" : 260195.72295833338,
+        "kind" : "real",
+        "targetHostTime" : 260195.71169544669,
+        "sourceOrdinal" : 7083
+      },
+      {
+        "drawableID" : 12884,
+        "actualPresentedHostTime" : 260195.77295816672,
+        "kind" : "real",
+        "targetHostTime" : 260195.76169544668,
+        "sourceOrdinal" : 7085
+      },
+      {
+        "drawableID" : 12887,
+        "actualPresentedHostTime" : 260195.85629137506,
+        "kind" : "real",
+        "targetHostTime" : 260195.84502877999,
+        "sourceOrdinal" : 7087
+      },
+      {
+        "drawableID" : 12888,
+        "actualPresentedHostTime" : 260195.87295800005,
+        "kind" : "real",
+        "targetHostTime" : 260195.86169544666,
+        "sourceOrdinal" : 7088
+      },
+      {
+        "drawableID" : 12889,
+        "actualPresentedHostTime" : 260195.90629129173,
+        "kind" : "real",
+        "targetHostTime" : 260195.89502877998,
+        "sourceOrdinal" : 7089
+      },
+      {
+        "drawableID" : 12891,
+        "actualPresentedHostTime" : 260195.97295783338,
+        "kind" : "real",
+        "targetHostTime" : 260195.96169544663,
+        "sourceOrdinal" : 7091
+      },
+      {
+        "drawableID" : 12892,
+        "actualPresentedHostTime" : 260196.02295775004,
+        "kind" : "generated",
+        "targetHostTime" : 260196.01169544662,
+        "sourceOrdinal" : 7092
+      },
+      {
+        "drawableID" : 12893,
+        "actualPresentedHostTime" : 260196.03962441674,
+        "kind" : "real",
+        "targetHostTime" : 260196.02836211328,
+        "sourceOrdinal" : 7092
+      },
+      {
+        "drawableID" : 12894,
+        "actualPresentedHostTime" : 260196.05629104172,
+        "kind" : "real",
+        "targetHostTime" : 260196.04502877995,
+        "sourceOrdinal" : 7093
+      },
+      {
+        "drawableID" : 12896,
+        "actualPresentedHostTime" : 260196.08962429172,
+        "kind" : "real",
+        "targetHostTime" : 260196.07836211327,
+        "sourceOrdinal" : 7094
+      },
+      {
+        "drawableID" : 12897,
+        "actualPresentedHostTime" : 260196.10629095839,
+        "kind" : "real",
+        "targetHostTime" : 260196.09502877994,
+        "sourceOrdinal" : 7095
+      },
+      {
+        "drawableID" : 12899,
+        "actualPresentedHostTime" : 260196.17295750006,
+        "kind" : "real",
+        "targetHostTime" : 260196.16169544659,
+        "sourceOrdinal" : 7097
+      },
+      {
+        "drawableID" : 12901,
+        "actualPresentedHostTime" : 260196.23962404171,
+        "kind" : "real",
+        "targetHostTime" : 260196.22836211324,
+        "sourceOrdinal" : 7099
+      },
+      {
+        "drawableID" : 12903,
+        "actualPresentedHostTime" : 260196.30629066672,
+        "kind" : "real",
+        "targetHostTime" : 260196.29502877989,
+        "sourceOrdinal" : 7101
+      },
+      {
+        "drawableID" : 12905,
+        "actualPresentedHostTime" : 260196.37295716672,
+        "kind" : "generated",
+        "targetHostTime" : 260196.36169544654,
+        "sourceOrdinal" : 7103
+      },
+      {
+        "drawableID" : 12906,
+        "actualPresentedHostTime" : 260196.38962383338,
+        "kind" : "real",
+        "targetHostTime" : 260196.3783621132,
+        "sourceOrdinal" : 7103
+      },
+      {
+        "drawableID" : 12908,
+        "actualPresentedHostTime" : 260196.4396237084,
+        "kind" : "real",
+        "targetHostTime" : 260196.42836211319,
+        "sourceOrdinal" : 7105
+      },
+      {
+        "drawableID" : 12909,
+        "actualPresentedHostTime" : 260196.48962362506,
+        "kind" : "generated",
+        "targetHostTime" : 260196.47836211318,
+        "sourceOrdinal" : 7106
+      },
+      {
+        "drawableID" : 12910,
+        "actualPresentedHostTime" : 260196.5062903334,
+        "kind" : "real",
+        "targetHostTime" : 260196.49502877984,
+        "sourceOrdinal" : 7106
+      },
+      {
+        "drawableID" : 12911,
+        "actualPresentedHostTime" : 260196.52295695839,
+        "kind" : "generated",
+        "targetHostTime" : 260196.5116954465,
+        "sourceOrdinal" : 7107
+      },
+      {
+        "drawableID" : 12913,
+        "actualPresentedHostTime" : 260196.57295687505,
+        "kind" : "generated",
+        "targetHostTime" : 260196.56169544649,
+        "sourceOrdinal" : 7108
+      },
+      {
+        "drawableID" : 12914,
+        "actualPresentedHostTime" : 260196.58962345839,
+        "kind" : "real",
+        "targetHostTime" : 260196.57836211316,
+        "sourceOrdinal" : 7108
+      },
+      {
+        "drawableID" : 12916,
+        "actualPresentedHostTime" : 260196.62295675007,
+        "kind" : "real",
+        "targetHostTime" : 260196.61169544648,
+        "sourceOrdinal" : 7109
+      },
+      {
+        "drawableID" : 12917,
+        "actualPresentedHostTime" : 260196.63962337506,
+        "kind" : "generated",
+        "targetHostTime" : 260196.62836211314,
+        "sourceOrdinal" : 7110
+      },
+      {
+        "drawableID" : 12918,
+        "actualPresentedHostTime" : 260196.65629004172,
+        "kind" : "real",
+        "targetHostTime" : 260196.64502877981,
+        "sourceOrdinal" : 7110
+      },
+      {
+        "drawableID" : 12920,
+        "actualPresentedHostTime" : 260196.68962329172,
+        "kind" : "real",
+        "targetHostTime" : 260196.67836211313,
+        "sourceOrdinal" : 7111
+      },
+      {
+        "drawableID" : 12921,
+        "actualPresentedHostTime" : 260196.70628995838,
+        "kind" : "generated",
+        "targetHostTime" : 260196.6950287798,
+        "sourceOrdinal" : 7112
+      },
+      {
+        "drawableID" : 12922,
+        "actualPresentedHostTime" : 260196.72295654172,
+        "kind" : "real",
+        "targetHostTime" : 260196.71169544646,
+        "sourceOrdinal" : 7112
+      },
+      {
+        "drawableID" : 12923,
+        "actualPresentedHostTime" : 260196.73962325006,
+        "kind" : "generated",
+        "targetHostTime" : 260196.72836211312,
+        "sourceOrdinal" : 7113
+      },
+      {
+        "drawableID" : 12926,
+        "actualPresentedHostTime" : 260196.78962312505,
+        "kind" : "real",
+        "targetHostTime" : 260196.77836211311,
+        "sourceOrdinal" : 7114
+      },
+      {
+        "drawableID" : 12928,
+        "actualPresentedHostTime" : 260196.8229564584,
+        "kind" : "real",
+        "targetHostTime" : 260196.81169544643,
+        "sourceOrdinal" : 7115
+      },
+      {
+        "drawableID" : 12930,
+        "actualPresentedHostTime" : 260196.8562897084,
+        "kind" : "real",
+        "targetHostTime" : 260196.84502877976,
+        "sourceOrdinal" : 7116
+      },
+      {
+        "drawableID" : 12931,
+        "actualPresentedHostTime" : 260196.87295633339,
+        "kind" : "generated",
+        "targetHostTime" : 260196.86169544642,
+        "sourceOrdinal" : 7117
+      },
+      {
+        "drawableID" : 12932,
+        "actualPresentedHostTime" : 260196.88962295838,
+        "kind" : "real",
+        "targetHostTime" : 260196.87836211309,
+        "sourceOrdinal" : 7117
+      },
+      {
+        "drawableID" : 12933,
+        "actualPresentedHostTime" : 260196.90628962507,
+        "kind" : "generated",
+        "targetHostTime" : 260196.89502877975,
+        "sourceOrdinal" : 7118
+      },
+      {
+        "drawableID" : 12934,
+        "actualPresentedHostTime" : 260196.92295625005,
+        "kind" : "real",
+        "targetHostTime" : 260196.91169544641,
+        "sourceOrdinal" : 7118
+      },
+      {
+        "drawableID" : 12936,
+        "actualPresentedHostTime" : 260196.95628958338,
+        "kind" : "real",
+        "targetHostTime" : 260196.94502877974,
+        "sourceOrdinal" : 7119
+      },
+      {
+        "drawableID" : 12937,
+        "actualPresentedHostTime" : 260196.97295616672,
+        "kind" : "generated",
+        "targetHostTime" : 260196.9616954464,
+        "sourceOrdinal" : 7120
+      },
+      {
+        "drawableID" : 12940,
+        "actualPresentedHostTime" : 260197.02295604174,
+        "kind" : "real",
+        "targetHostTime" : 260197.01169544639,
+        "sourceOrdinal" : 7121
+      },
+      {
+        "drawableID" : 12942,
+        "actualPresentedHostTime" : 260197.05628937506,
+        "kind" : "real",
+        "targetHostTime" : 260197.04502877971,
+        "sourceOrdinal" : 7122
+      },
+      {
+        "drawableID" : 12944,
+        "actualPresentedHostTime" : 260197.08962262506,
+        "kind" : "real",
+        "targetHostTime" : 260197.07836211304,
+        "sourceOrdinal" : 7123
+      },
+      {
+        "drawableID" : 12945,
+        "actualPresentedHostTime" : 260197.10628929173,
+        "kind" : "generated",
+        "targetHostTime" : 260197.0950287797,
+        "sourceOrdinal" : 7124
+      },
+      {
+        "drawableID" : 12946,
+        "actualPresentedHostTime" : 260197.12295591671,
+        "kind" : "real",
+        "targetHostTime" : 260197.11169544637,
+        "sourceOrdinal" : 7124
+      },
+      {
+        "drawableID" : 12948,
+        "actualPresentedHostTime" : 260197.15628920839,
+        "kind" : "real",
+        "targetHostTime" : 260197.14502877969,
+        "sourceOrdinal" : 7125
+      },
+      {
+        "drawableID" : 12949,
+        "actualPresentedHostTime" : 260197.17295579173,
+        "kind" : "generated",
+        "targetHostTime" : 260197.16169544635,
+        "sourceOrdinal" : 7126
+      },
+      {
+        "drawableID" : 12950,
+        "actualPresentedHostTime" : 260197.18962250007,
+        "kind" : "real",
+        "targetHostTime" : 260197.17836211302,
+        "sourceOrdinal" : 7126
+      },
+      {
+        "drawableID" : 12952,
+        "actualPresentedHostTime" : 260197.22295575007,
+        "kind" : "real",
+        "targetHostTime" : 260197.21169544634,
+        "sourceOrdinal" : 7127
+      },
+      {
+        "drawableID" : 12953,
+        "actualPresentedHostTime" : 260197.23962241673,
+        "kind" : "generated",
+        "targetHostTime" : 260197.228362113,
+        "sourceOrdinal" : 7128
+      },
+      {
+        "drawableID" : 12954,
+        "actualPresentedHostTime" : 260197.25628900007,
+        "kind" : "real",
+        "targetHostTime" : 260197.24502877967,
+        "sourceOrdinal" : 7128
+      },
+      {
+        "drawableID" : 12956,
+        "actualPresentedHostTime" : 260197.28962229172,
+        "kind" : "real",
+        "targetHostTime" : 260197.27836211299,
+        "sourceOrdinal" : 7129
+      },
+      {
+        "drawableID" : 12957,
+        "actualPresentedHostTime" : 260197.30628895838,
+        "kind" : "generated",
+        "targetHostTime" : 260197.29502877966,
+        "sourceOrdinal" : 7130
+      },
+      {
+        "drawableID" : 12958,
+        "actualPresentedHostTime" : 260197.3229555834,
+        "kind" : "real",
+        "targetHostTime" : 260197.31169544632,
+        "sourceOrdinal" : 7130
+      },
+      {
+        "drawableID" : 12960,
+        "actualPresentedHostTime" : 260197.35628887505,
+        "kind" : "real",
+        "targetHostTime" : 260197.34502877964,
+        "sourceOrdinal" : 7131
+      },
+      {
+        "drawableID" : 12961,
+        "actualPresentedHostTime" : 260197.37295550006,
+        "kind" : "generated",
+        "targetHostTime" : 260197.36169544631,
+        "sourceOrdinal" : 7132
+      },
+      {
+        "drawableID" : 12962,
+        "actualPresentedHostTime" : 260197.3896220834,
+        "kind" : "real",
+        "targetHostTime" : 260197.37836211297,
+        "sourceOrdinal" : 7132
+      },
+      {
+        "drawableID" : 12964,
+        "actualPresentedHostTime" : 260197.42295537505,
+        "kind" : "real",
+        "targetHostTime" : 260197.4116954463,
+        "sourceOrdinal" : 7133
+      },
+      {
+        "drawableID" : 12965,
+        "actualPresentedHostTime" : 260197.43962208339,
+        "kind" : "generated",
+        "targetHostTime" : 260197.42836211296,
+        "sourceOrdinal" : 7134
+      },
+      {
+        "drawableID" : 12966,
+        "actualPresentedHostTime" : 260197.45628866673,
+        "kind" : "real",
+        "targetHostTime" : 260197.44502877962,
+        "sourceOrdinal" : 7134
+      },
+      {
+        "drawableID" : 12968,
+        "actualPresentedHostTime" : 260197.48962200005,
+        "kind" : "real",
+        "targetHostTime" : 260197.47836211295,
+        "sourceOrdinal" : 7135
+      },
+      {
+        "drawableID" : 12969,
+        "actualPresentedHostTime" : 260197.50628858339,
+        "kind" : "generated",
+        "targetHostTime" : 260197.49502877961,
+        "sourceOrdinal" : 7136
+      },
+      {
+        "drawableID" : 12970,
+        "actualPresentedHostTime" : 260197.52295525005,
+        "kind" : "real",
+        "targetHostTime" : 260197.51169544627,
+        "sourceOrdinal" : 7136
+      },
+      {
+        "drawableID" : 12972,
+        "actualPresentedHostTime" : 260197.57295516672,
+        "kind" : "generated",
+        "targetHostTime" : 260197.56169544626,
+        "sourceOrdinal" : 7138
+      },
+      {
+        "drawableID" : 12973,
+        "actualPresentedHostTime" : 260197.58962183338,
+        "kind" : "real",
+        "targetHostTime" : 260197.57836211292,
+        "sourceOrdinal" : 7138
+      },
+      {
+        "drawableID" : 12975,
+        "actualPresentedHostTime" : 260197.62295508338,
+        "kind" : "real",
+        "targetHostTime" : 260197.61169544625,
+        "sourceOrdinal" : 7139
+      },
+      {
+        "drawableID" : 12976,
+        "actualPresentedHostTime" : 260197.6396217084,
+        "kind" : "generated",
+        "targetHostTime" : 260197.62836211291,
+        "sourceOrdinal" : 7140
+      },
+      {
+        "drawableID" : 12977,
+        "actualPresentedHostTime" : 260197.65628833338,
+        "kind" : "real",
+        "targetHostTime" : 260197.64502877957,
+        "sourceOrdinal" : 7140
+      },
+      {
+        "drawableID" : 12979,
+        "actualPresentedHostTime" : 260197.68962166674,
+        "kind" : "real",
+        "targetHostTime" : 260197.6783621129,
+        "sourceOrdinal" : 7141
+      },
+      {
+        "drawableID" : 12980,
+        "actualPresentedHostTime" : 260197.70628825005,
+        "kind" : "generated",
+        "targetHostTime" : 260197.69502877956,
+        "sourceOrdinal" : 7142
+      },
+      {
+        "drawableID" : 12981,
+        "actualPresentedHostTime" : 260197.72295491671,
+        "kind" : "real",
+        "targetHostTime" : 260197.71169544623,
+        "sourceOrdinal" : 7142
+      },
+      {
+        "drawableID" : 12983,
+        "actualPresentedHostTime" : 260197.75628820839,
+        "kind" : "real",
+        "targetHostTime" : 260197.74502877955,
+        "sourceOrdinal" : 7143
+      },
+      {
+        "drawableID" : 12984,
+        "actualPresentedHostTime" : 260197.77295487505,
+        "kind" : "generated",
+        "targetHostTime" : 260197.76169544621,
+        "sourceOrdinal" : 7144
+      },
+      {
+        "drawableID" : 12985,
+        "actualPresentedHostTime" : 260197.78962145839,
+        "kind" : "real",
+        "targetHostTime" : 260197.77836211288,
+        "sourceOrdinal" : 7144
+      },
+      {
+        "drawableID" : 12987,
+        "actualPresentedHostTime" : 260197.82295479171,
+        "kind" : "real",
+        "targetHostTime" : 260197.8116954462,
+        "sourceOrdinal" : 7145
+      },
+      {
+        "drawableID" : 12988,
+        "actualPresentedHostTime" : 260197.83962137505,
+        "kind" : "generated",
+        "targetHostTime" : 260197.82836211286,
+        "sourceOrdinal" : 7146
+      },
+      {
+        "drawableID" : 12989,
+        "actualPresentedHostTime" : 260197.85628804172,
+        "kind" : "real",
+        "targetHostTime" : 260197.84502877953,
+        "sourceOrdinal" : 7146
+      },
+      {
+        "drawableID" : 12991,
+        "actualPresentedHostTime" : 260197.88962133339,
+        "kind" : "real",
+        "targetHostTime" : 260197.87836211285,
+        "sourceOrdinal" : 7147
+      },
+      {
+        "drawableID" : 12992,
+        "actualPresentedHostTime" : 260197.90628795838,
+        "kind" : "generated",
+        "targetHostTime" : 260197.89502877952,
+        "sourceOrdinal" : 7148
+      },
+      {
+        "drawableID" : 12993,
+        "actualPresentedHostTime" : 260197.9229545834,
+        "kind" : "real",
+        "targetHostTime" : 260197.91169544618,
+        "sourceOrdinal" : 7148
+      },
+      {
+        "drawableID" : 12995,
+        "actualPresentedHostTime" : 260197.9562878334,
+        "kind" : "real",
+        "targetHostTime" : 260197.9450287795,
+        "sourceOrdinal" : 7149
+      },
+      {
+        "drawableID" : 12996,
+        "actualPresentedHostTime" : 260197.97295454174,
+        "kind" : "generated",
+        "targetHostTime" : 260197.96169544617,
+        "sourceOrdinal" : 7150
+      },
+      {
+        "drawableID" : 12997,
+        "actualPresentedHostTime" : 260197.98962116672,
+        "kind" : "real",
+        "targetHostTime" : 260197.97836211283,
+        "sourceOrdinal" : 7150
+      },
+      {
+        "drawableID" : 12999,
+        "actualPresentedHostTime" : 260198.0229544584,
+        "kind" : "real",
+        "targetHostTime" : 260198.01169544616,
+        "sourceOrdinal" : 7151
+      },
+      {
+        "drawableID" : 13000,
+        "actualPresentedHostTime" : 260198.03962104171,
+        "kind" : "generated",
+        "targetHostTime" : 260198.02836211282,
+        "sourceOrdinal" : 7152
+      },
+      {
+        "drawableID" : 13001,
+        "actualPresentedHostTime" : 260198.0562877084,
+        "kind" : "real",
+        "targetHostTime" : 260198.04502877948,
+        "sourceOrdinal" : 7152
+      },
+      {
+        "drawableID" : 13003,
+        "actualPresentedHostTime" : 260198.08962100005,
+        "kind" : "real",
+        "targetHostTime" : 260198.07836211281,
+        "sourceOrdinal" : 7153
+      },
+      {
+        "drawableID" : 13004,
+        "actualPresentedHostTime" : 260198.10628762507,
+        "kind" : "generated",
+        "targetHostTime" : 260198.09502877947,
+        "sourceOrdinal" : 7154
+      },
+      {
+        "drawableID" : 13005,
+        "actualPresentedHostTime" : 260198.1229542084,
+        "kind" : "real",
+        "targetHostTime" : 260198.11169544613,
+        "sourceOrdinal" : 7154
+      },
+      {
+        "drawableID" : 13007,
+        "actualPresentedHostTime" : 260198.15628750005,
+        "kind" : "real",
+        "targetHostTime" : 260198.14502877946,
+        "sourceOrdinal" : 7155
+      },
+      {
+        "drawableID" : 13008,
+        "actualPresentedHostTime" : 260198.17295420839,
+        "kind" : "generated",
+        "targetHostTime" : 260198.16169544612,
+        "sourceOrdinal" : 7156
+      },
+      {
+        "drawableID" : 13009,
+        "actualPresentedHostTime" : 260198.18962083338,
+        "kind" : "real",
+        "targetHostTime" : 260198.17836211278,
+        "sourceOrdinal" : 7156
+      },
+      {
+        "drawableID" : 13011,
+        "actualPresentedHostTime" : 260198.22295404173,
+        "kind" : "real",
+        "targetHostTime" : 260198.21169544611,
+        "sourceOrdinal" : 7157
+      },
+      {
+        "drawableID" : 13012,
+        "actualPresentedHostTime" : 260198.23962075007,
+        "kind" : "generated",
+        "targetHostTime" : 260198.22836211277,
+        "sourceOrdinal" : 7158
+      },
+      {
+        "drawableID" : 13013,
+        "actualPresentedHostTime" : 260198.25628737506,
+        "kind" : "real",
+        "targetHostTime" : 260198.24502877943,
+        "sourceOrdinal" : 7158
+      },
+      {
+        "drawableID" : 13015,
+        "actualPresentedHostTime" : 260198.28962062506,
+        "kind" : "real",
+        "targetHostTime" : 260198.27836211276,
+        "sourceOrdinal" : 7159
+      },
+      {
+        "drawableID" : 13016,
+        "actualPresentedHostTime" : 260198.30628729172,
+        "kind" : "generated",
+        "targetHostTime" : 260198.29502877942,
+        "sourceOrdinal" : 7160
+      },
+      {
+        "drawableID" : 13017,
+        "actualPresentedHostTime" : 260198.32295387506,
+        "kind" : "real",
+        "targetHostTime" : 260198.31169544609,
+        "sourceOrdinal" : 7160
+      },
+      {
+        "drawableID" : 13019,
+        "actualPresentedHostTime" : 260198.35628720839,
+        "kind" : "real",
+        "targetHostTime" : 260198.34502877941,
+        "sourceOrdinal" : 7161
+      },
+      {
+        "drawableID" : 13020,
+        "actualPresentedHostTime" : 260198.3729538334,
+        "kind" : "generated",
+        "targetHostTime" : 260198.36169544607,
+        "sourceOrdinal" : 7162
+      },
+      {
+        "drawableID" : 13021,
+        "actualPresentedHostTime" : 260198.38962045839,
+        "kind" : "real",
+        "targetHostTime" : 260198.37836211274,
+        "sourceOrdinal" : 7162
+      },
+      {
+        "drawableID" : 13023,
+        "actualPresentedHostTime" : 260198.42295375007,
+        "kind" : "real",
+        "targetHostTime" : 260198.41169544606,
+        "sourceOrdinal" : 7163
+      },
+      {
+        "drawableID" : 13024,
+        "actualPresentedHostTime" : 260198.45628708339,
+        "kind" : "generated",
+        "targetHostTime" : 260198.44502877939,
+        "sourceOrdinal" : 7164
+      }
+    ]
+  },
+  "pendingUISlotSkip" : false,
+  "nativeRenderHookGate" : "exact-uuid-unique-icall-tail12",
+  "consecutiveUISlotSkips" : 0,
+  "reportCompleteness" : "complete",
+  "farPlane" : 1000,
+  "lastUISlotSkip" : null,
+  "failure" : null,
+  "projectionGateRejection" : null,
+  "maximumConsecutiveUISlotSkips" : 0,
+  "evidenceAllocatedBytes" : 0,
+  "reportDetail" : "active-aggregate",
+  "maximumGameDrawableWaitMs" : 1.1627500061877072,
+  "requestedReadinessLeadSourceIntervals" : 2,
+  "corePending" : 0,
+  "aspect" : 1.6000000238418579,
+  "coreOwnAllocatedBytes" : 47448064,
+  "uiFullGPUChecks" : true,
+  "status" : "ACTIVE",
+  "completed" : 6679,
+  "cameraID" : 481059136736,
+  "uiSlotSkips" : 0,
+  "sourceBudget" : 1800,
+  "requestedPresentation" : true,
+  "historyResetCount" : 10,
+  "scope" : "Finite current-build experiment; actual presented callbacks and output quality require separate acceptance",
+  "reportEncoding" : "pretty",
+  "selected" : 6679,
+  "requestedPresentationMode" : "offscreen-queue",
+  "nearPlane" : 0.30000001192092896,
+  "sustained120Verified" : false,
+  "lastFinishedOrdinal" : 7166,
+  "pid" : 41546,
+  "producerOverride" : 30,
+  "cameraMatches" : 14330,
+  "freezeRejection" : null,
+  "gameDrawableAcquisitionCount" : 6679,
+  "schema" : "ufr.game-fg.v1",
+  "tag" : "fg-product",
+  "outputReadback" : null,
+  "product" : {
+    "uiReady" : true,
+    "repeatOrMissedVsyncs" : 3994,
+    "historyResets" : 10,
+    "generatedDropped" : 807,
+    "nativeFPS" : 30,
+    "generatedFPS" : 15,
+    "presentedIntervalP50Ms" : 16.666666691889986,
+    "presentedIntervalP95Ms" : 49.999958340777084,
+    "presentedIntervalP99Ms" : 66.66662500356324,
+    "pacerPresented" : 12532,
+    "latencyRealMs" : 76.821541704703122,
+    "transientUIRejects" : 0,
+    "uiRescanCount" : 0,
+    "uiRescanRequested" : false,
+    "producerOverride" : true,
+    "vSyncZero" : true,
+    "state" : "Active",
+    "producerFPS" : 30,
+    "orientationRejects" : 0,
+    "presentFPS" : 43,
+    "warmups" : 12,
+    "fiGPUms" : {
+      "p50" : 8.3087499951943755,
+      "p95" : 9.374000015668571
+    },
+    "fallbackCount" : 0,
+    "cooldownUntil" : 0,
+    "mode" : "on",
+    "displayMaxFPS" : 60,
+    "fallbackReason" : "",
+    "pacerGridHz" : 60
+  },
+  "frames" : [
+
+  ],
+  "slotBusy" : [
+    false,
+    false
+  ],
+  "uiTemplateOwnAllocatedBytes" : 143589632,
+  "fov" : 30,
+  "gameDrawableAcquisitions" : [
+    {
+      "enteredHostTime" : 259966.47542312506,
+      "waitMs" : 0.21670834394171834,
+      "returnedHostTime" : 259966.4756398334,
+      "drawableID" : 9223372036854775809
+    },
+    {
+      "enteredHostTime" : 259966.52546400006,
+      "waitMs" : 0.24545833002775908,
+      "returnedHostTime" : 259966.52570945839,
+      "drawableID" : 9223372036854775810
+    },
+    {
+      "enteredHostTime" : 259966.54423604172,
+      "waitMs" : 0.20166666945442557,
+      "returnedHostTime" : 259966.54443770839,
+      "drawableID" : 9223372036854775811
+    },
+    {
+      "enteredHostTime" : 259966.59219908339,
+      "waitMs" : 0.21491668303497136,
+      "returnedHostTime" : 259966.59241400007,
+      "drawableID" : 9223372036854775812
+    },
+    {
+      "enteredHostTime" : 259966.6086620834,
+      "waitMs" : 0.20687500364147127,
+      "returnedHostTime" : 259966.6088689584,
+      "drawableID" : 9223372036854775813
+    },
+    {
+      "enteredHostTime" : 259966.65881375005,
+      "waitMs" : 0.19566668197512627,
+      "returnedHostTime" : 259966.65900941673,
+      "drawableID" : 9223372036854775814
+    },
+    {
+      "enteredHostTime" : 259966.6758212084,
+      "waitMs" : 0.18775000353343785,
+      "returnedHostTime" : 259966.6760089584,
+      "drawableID" : 9223372036854775815
+    },
+    {
+      "enteredHostTime" : 259966.72544983338,
+      "waitMs" : 0.11045834980905056,
+      "returnedHostTime" : 259966.72556029173,
+      "drawableID" : 9223372036854775816
+    },
+    {
+      "enteredHostTime" : 259966.74213479171,
+      "waitMs" : 0.20483334083110094,
+      "returnedHostTime" : 259966.74233962505,
+      "drawableID" : 9223372036854775817
+    },
+    {
+      "enteredHostTime" : 259966.79206433339,
+      "waitMs" : 0.21216666209511459,
+      "returnedHostTime" : 259966.79227650005,
+      "drawableID" : 9223372036854775818
+    },
+    {
+      "enteredHostTime" : 259966.80874166673,
+      "waitMs" : 0.19812499522231519,
+      "returnedHostTime" : 259966.80893979172,
+      "drawableID" : 9223372036854775819
+    },
+    {
+      "enteredHostTime" : 259966.85897900007,
+      "waitMs" : 0.2390833105891943,
+      "returnedHostTime" : 259966.85921808338,
+      "drawableID" : 9223372036854775820
+    },
+    {
+      "enteredHostTime" : 259966.8753768334,
+      "waitMs" : 0.28291664784774184,
+      "returnedHostTime" : 259966.87565975005,
+      "drawableID" : 9223372036854775821
+    },
+    {
+      "enteredHostTime" : 259966.92550141673,
+      "waitMs" : 0.18366664880886674,
+      "returnedHostTime" : 259966.92568508338,
+      "drawableID" : 9223372036854775822
+    },
+    {
+      "enteredHostTime" : 259966.94214937507,
+      "waitMs" : 0.12983332271687686,
+      "returnedHostTime" : 259966.94227920839,
+      "drawableID" : 9223372036854775823
+    },
+    {
+      "enteredHostTime" : 259966.99204887505,
+      "waitMs" : 0.12766665895469487,
+      "returnedHostTime" : 259966.99217654171,
+      "drawableID" : 9223372036854775824
+    },
+    {
+      "enteredHostTime" : 259967.00878412506,
+      "waitMs" : 0.18091665697284043,
+      "returnedHostTime" : 259967.00896504172,
+      "drawableID" : 9223372036854775825
+    },
+    {
+      "enteredHostTime" : 259967.05907262507,
+      "waitMs" : 0.17891667084768414,
+      "returnedHostTime" : 259967.05925154174,
+      "drawableID" : 9223372036854775826
+    },
+    {
+      "enteredHostTime" : 259967.0755632084,
+      "waitMs" : 0.27525000041350722,
+      "returnedHostTime" : 259967.0758384584,
+      "drawableID" : 9223372036854775827
+    },
+    {
+      "enteredHostTime" : 259967.12547587504,
+      "waitMs" : 0.23279167362488806,
+      "returnedHostTime" : 259967.12570866672,
+      "drawableID" : 9223372036854775828
+    },
+    {
+      "enteredHostTime" : 259967.14212454172,
+      "waitMs" : 0.16975001199170947,
+      "returnedHostTime" : 259967.14229429173,
+      "drawableID" : 9223372036854775829
+    },
+    {
+      "enteredHostTime" : 259967.19341704174,
+      "waitMs" : 0.22516664466820657,
+      "returnedHostTime" : 259967.19364220838,
+      "drawableID" : 9223372036854775830
+    },
+    {
+      "enteredHostTime" : 259967.20883729172,
+      "waitMs" : 0.13125000987201929,
+      "returnedHostTime" : 259967.20896854173,
+      "drawableID" : 9223372036854775831
+    },
+    {
+      "enteredHostTime" : 259967.26445375005,
+      "waitMs" : 0.20145834423601627,
+      "returnedHostTime" : 259967.26465520839,
+      "drawableID" : 9223372036854775832
+    },
+    {
+      "enteredHostTime" : 259967.27625779173,
+      "waitMs" : 0.25037498562596738,
+      "returnedHostTime" : 259967.27650816672,
+      "drawableID" : 9223372036854775833
+    },
+    {
+      "enteredHostTime" : 259967.31701883339,
+      "waitMs" : 0.19991665612906218,
+      "returnedHostTime" : 259967.31721875005,
+      "drawableID" : 9223372036854775834
+    },
+    {
+      "enteredHostTime" : 259967.34248729172,
+      "waitMs" : 0.24537500576116145,
+      "returnedHostTime" : 259967.34273266673,
+      "drawableID" : 9223372036854775835
+    },
+    {
+      "enteredHostTime" : 259967.37549491672,
+      "waitMs" : 0.22691665799356997,
+      "returnedHostTime" : 259967.37572183338,
+      "drawableID" : 9223372036854775836
+    },
+    {
+      "enteredHostTime" : 259967.40949012505,
+      "waitMs" : 0.24245833628810942,
+      "returnedHostTime" : 259967.40973258339,
+      "drawableID" : 9223372036854775837
+    },
+    {
+      "enteredHostTime" : 259967.4424982084,
+      "waitMs" : 0.15879166312515736,
+      "returnedHostTime" : 259967.44265700007,
+      "drawableID" : 9223372036854775838
+    },
+    {
+      "enteredHostTime" : 259967.50063375005,
+      "waitMs" : 0.30870834598317742,
+      "returnedHostTime" : 259967.5009424584,
+      "drawableID" : 9223372036854775839
+    },
+    {
+      "enteredHostTime" : 259967.51266633338,
+      "waitMs" : 0.1791250251699239,
+      "returnedHostTime" : 259967.5128454584,
+      "drawableID" : 9223372036854775840
+    },
+    {
+      "enteredHostTime" : 259967.5509630834,
+      "waitMs" : 0.21962498431093991,
+      "returnedHostTime" : 259967.55118270838,
+      "drawableID" : 9223372036854775841
+    },
+    {
+      "enteredHostTime" : 259967.58466633339,
+      "waitMs" : 0.20445833797566593,
+      "returnedHostTime" : 259967.58487079173,
+      "drawableID" : 9223372036854775842
+    },
+    {
+      "enteredHostTime" : 259967.62227475006,
+      "waitMs" : 0.19491667626425624,
+      "returnedHostTime" : 259967.62246966673,
+      "drawableID" : 9223372036854775843
+    },
+    {
+      "enteredHostTime" : 259967.65068016673,
+      "waitMs" : 0.21420832490548491,
+      "returnedHostTime" : 259967.65089437505,
+      "drawableID" : 9223372036854775844
+    },
+    {
+      "enteredHostTime" : 259967.68465504172,
+      "waitMs" : 0.1370416721329093,
+      "returnedHostTime" : 259967.6847920834,
+      "drawableID" : 9223372036854775845
+    },
+    {
+      "enteredHostTime" : 259967.71777979171,
+      "waitMs" : 0.23212502128444612,
+      "returnedHostTime" : 259967.71801191673,
+      "drawableID" : 9223372036854775846
+    },
+    {
+      "enteredHostTime" : 259967.75069812505,
+      "waitMs" : 0.25195835041813552,
+      "returnedHostTime" : 259967.7509500834,
+      "drawableID" : 9223372036854775847
+    },
+    {
+      "enteredHostTime" : 259967.78378354173,
+      "waitMs" : 0.20658332505263388,
+      "returnedHostTime" : 259967.78399012506,
+      "drawableID" : 9223372036854775848
+    },
+    {
+      "enteredHostTime" : 259967.81986995839,
+      "waitMs" : 0.40566668030805886,
+      "returnedHostTime" : 259967.82027562507,
+      "drawableID" : 9223372036854775849
+    },
+    {
+      "enteredHostTime" : 259967.85237541673,
+      "waitMs" : 0.20979167311452329,
+      "returnedHostTime" : 259967.8525852084,
+      "drawableID" : 9223372036854775850
+    },
+    {
+      "enteredHostTime" : 259967.88514962504,
+      "waitMs" : 0.21229169215075672,
+      "returnedHostTime" : 259967.88536191673,
+      "drawableID" : 9223372036854775851
+    },
+    {
+      "enteredHostTime" : 259967.91867658339,
+      "waitMs" : 0.18783332780003548,
+      "returnedHostTime" : 259967.91886441672,
+      "drawableID" : 9223372036854775852
+    },
+    {
+      "enteredHostTime" : 259967.95354333339,
+      "waitMs" : 0.23491666070185602,
+      "returnedHostTime" : 259967.95377825006,
+      "drawableID" : 9223372036854775853
+    },
+    {
+      "enteredHostTime" : 259968.00074266671,
+      "waitMs" : 0.22829166846349835,
+      "returnedHostTime" : 259968.00097095838,
+      "drawableID" : 9223372036854775854
+    },
+    {
+      "enteredHostTime" : 259968.01224637506,
+      "waitMs" : 0.1887916587293148,
+      "returnedHostTime" : 259968.01243516672,
+      "drawableID" : 9223372036854775855
+    },
+    {
+      "enteredHostTime" : 259968.0506574584,
+      "waitMs" : 0.25924999499693513,
+      "returnedHostTime" : 259968.05091670839,
+      "drawableID" : 9223372036854775856
+    },
+    {
+      "enteredHostTime" : 259968.08394766672,
+      "waitMs" : 0.23183334269560874,
+      "returnedHostTime" : 259968.08417950006,
+      "drawableID" : 9223372036854775857
+    },
+    {
+      "enteredHostTime" : 259968.11721866671,
+      "waitMs" : 0.21245834068395197,
+      "returnedHostTime" : 259968.11743112505,
+      "drawableID" : 9223372036854775858
+    },
+    {
+      "enteredHostTime" : 259968.15053970838,
+      "waitMs" : 0.22350001381710172,
+      "returnedHostTime" : 259968.1507632084,
+      "drawableID" : 9223372036854775859
+    },
+    {
+      "enteredHostTime" : 259968.18371975006,
+      "waitMs" : 0.19662501290440559,
+      "returnedHostTime" : 259968.18391637507,
+      "drawableID" : 9223372036854775860
+    },
+    {
+      "enteredHostTime" : 259968.2171855834,
+      "waitMs" : 0.20187499467283487,
+      "returnedHostTime" : 259968.2173874584,
+      "drawableID" : 9223372036854775861
+    },
+    {
+      "enteredHostTime" : 259968.25250466671,
+      "waitMs" : 0.20637499983422458,
+      "returnedHostTime" : 259968.25271104171,
+      "drawableID" : 9223372036854775862
+    },
+    {
+      "enteredHostTime" : 259968.28637625006,
+      "waitMs" : 0.16083332593552768,
+      "returnedHostTime" : 259968.28653708339,
+      "drawableID" : 9223372036854775863
+    },
+    {
+      "enteredHostTime" : 259968.31733325004,
+      "waitMs" : 0.19091667491011322,
+      "returnedHostTime" : 259968.31752416672,
+      "drawableID" : 9223372036854775864
+    },
+    {
+      "enteredHostTime" : 259968.35320770839,
+      "waitMs" : 0.25320833083242178,
+      "returnedHostTime" : 259968.35346091673,
+      "drawableID" : 9223372036854775865
+    },
+    {
+      "enteredHostTime" : 259968.38511262505,
+      "waitMs" : 0.42300001950934529,
+      "returnedHostTime" : 259968.38553562507,
+      "drawableID" : 9223372036854775866
+    },
+    {
+      "enteredHostTime" : 259968.41722475007,
+      "waitMs" : 0.23224999313242733,
+      "returnedHostTime" : 259968.41745700006,
+      "drawableID" : 9223372036854775867
+    },
+    {
+      "enteredHostTime" : 259968.45060587506,
+      "waitMs" : 0.21399999968707561,
+      "returnedHostTime" : 259968.45081987506,
+      "drawableID" : 9223372036854775868
+    },
+    {
+      "enteredHostTime" : 259968.50899200005,
+      "waitMs" : 0.25995835312642157,
+      "returnedHostTime" : 259968.5092519584,
+      "drawableID" : 9223372036854775869
+    },
+    {
+      "enteredHostTime" : 259968.54217083339,
+      "waitMs" : 0.21883333101868629,
+      "returnedHostTime" : 259968.54238966672,
+      "drawableID" : 9223372036854775870
+    },
+    {
+      "enteredHostTime" : 259968.57591554173,
+      "waitMs" : 0.16187498113140464,
+      "returnedHostTime" : 259968.57607741671,
+      "drawableID" : 9223372036854775871
+    },
+    {
+      "enteredHostTime" : 259968.60959604173,
+      "waitMs" : 0.23029165458865464,
+      "returnedHostTime" : 259968.60982633338,
+      "drawableID" : 9223372036854775872
+    }
+  ],
+  "requestedProducerFPS" : 30,
+  "lastHistoryReset" : {
+    "reason" : "source-time-gap",
+    "currentOrdinal" : 650,
+    "currentTime" : 259978.3944764584,
+    "previousOrdinal" : 649,
+    "path" : 520112860176,
+    "deltaTimeSeconds" : 0.38987770833773538,
+    "previousTime" : 259978.00459875006
+  },
+  "rejected" : 0,
+  "fieldInputSize" : [
+    2268,
+    1418
+  ],
+  "reportByteLimit" : 1048576,
+  "nativeRenderHook" : true,
+  "maximumResetSourceGapSeconds" : 2.4570184166659601,
+  "fieldDimensionsObserved" : true,
+  "qualityAccepted" : false,
+  "targetPresentedFPS" : 120,
+  "gameDrawableCallsWhileCollecting" : 6913
+}

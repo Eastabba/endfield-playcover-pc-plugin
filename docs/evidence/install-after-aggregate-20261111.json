@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-11-11T13:10:57.290180+00:00",
+  "path": "~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UserPlugins/libUnityFPSResolutionUnlocker.dylib",
+  "size": 2014219824,
+  "sha256": "227ad46f91346ce4fbc00741b2fa5e60695a37735c47b765683546d67083173a",
+  "device": 16777231,
+  "inode": 373523799,
+  "nlink": 1,
+  "buildManifest": {
+    "createdAtUTC": "2026-11-11T13:08:29Z",
+    "target": "arm64-apple-ios15.0-macabi",
+    "sdkVersion": "27.2",
+    "sourceSHA256": "8eebfbdb5f6f6b0e02873b17362ce1919f0af3f42d904673f35179143879ddb4",
+    "dylibSHA256": "227ad46f91346ce4fbc00741b2fa5e60695a37735c47b765683546d67083173a"
+  }
+}

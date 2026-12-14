@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-11-10T19:21:55.808295+00:00",
+  "target": "~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UserPlugins/libUnityFPSResolutionUnlocker.dylib",
+  "size": 2014219120,
+  "sha256": "e0bf64a93b38890640e584495ea448df86837249de71171f501c6720da984c53",
+  "device": 16777231,
+  "inode": 371093174,
+  "nlink": 1,
+  "installation": "existing install.sh prepares a new verified signed binary then atomically renames it; VFS is outside the mutation scope"
+}

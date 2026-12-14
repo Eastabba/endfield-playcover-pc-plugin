@@ -1,0 +1,811 @@
+{
+  "schema": "endfield.pc-frame-generation-static-evidence/v1",
+  "generated_at": "2026-11-15T21:00:17+08:00",
+  "source_root": "<ENDFIELD_PC_DIR>",
+  "offset_basis": "0-based file byte offset; not a virtual address",
+  "levels": {
+    "observation": "直接来自文件、PE 表、版本资源或可见原始字节",
+    "inference": "由多个直接事实支持的工程解释，但未观测执行",
+    "unknown": "当前静态证据不能回答"
+  },
+  "rea_evidence_ids": {
+    "nvngx_dlssg_exports": "ev_ab442ee7f416a03dfb27f01189e55cee414cb8d9c834f152ea8d4849e0f8dab5",
+    "nvngx_dlssg_imports": "ev_8bbd1f787a7ee66a6919a2c03ae5c8150f3111a445406e6193e11b4fd567e2ea",
+    "sl_dlss_g_exports": "ev_e6a5447a315c46919b454ebc79c9953564107598325c270e21f70d2fbd2206fd",
+    "sl_dlss_g_imports": "ev_ba3b1ff2dc83b26943542e5089134e2fa600bb6d915394efdab175c21d895688",
+    "sl_interposer_exports": "ev_c4c1c6856a50070feab41b0bc217953d70f9d7af4942a138af0b55a7afd0e70e",
+    "gameassembly_exports": "ev_928e110cf6ef9fd29d19e967b387d884338e792784b3e954d92d3d55bdec56d1",
+    "il2cpp_metadata_failed": "ev_1e9bcde371c0fda038e9520d3e52bfe260887620a9104254fd9637c9ee21b292"
+  },
+  "pe_facts": [
+    {
+      "path": "nvngx_dlssg.dll",
+      "sha256": "f66510b59cc2407226d2b38eb5c023abf8e43a40f28cb4b4eee0ed3af8645816",
+      "machine": "0x8664",
+      "export_count": 50,
+      "export_families": [
+        "NVSDK_NGX_CUDA_*",
+        "NVSDK_NGX_D3D11_*",
+        "NVSDK_NGX_D3D12_*",
+        "NVSDK_NGX_VULKAN_*",
+        "NVSDK_NGX_* common/version/device APIs"
+      ],
+      "import_module_count": 4,
+      "import_modules": [
+        "ADVAPI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VERSION.dll"
+      ],
+      "import_function_count": 130,
+      "version_resource": {
+        "FileDescription": "NVIDIA DLSS-G MFGLW - DVS PRODUCTION",
+        "FileVersion": "310,5,2,0",
+        "NGXGpuArchitecture": "NVSDK_NGX_GPU_Arch_Ada",
+        "ProductName": "NVIDIA DLSS-G MFGLW",
+        "ProductVersion": "310,5,2,0"
+      }
+    },
+    {
+      "path": "sl.dlss_g.dll",
+      "sha256": "29b1e42a5f5447b0e39687017f7fd70dff09c3b1c9a4e7a592f3faed4a053ae0",
+      "machine": "0x8664",
+      "export_count": 2,
+      "exports": [
+        "DllMain",
+        "slGetPluginFunction"
+      ],
+      "import_module_count": 15,
+      "import_function_count": 163,
+      "static_nvngx_dlssg_import": false,
+      "dynamic_loader_imports": [
+        "LoadLibraryExW",
+        "GetProcAddress",
+        "FreeLibrary"
+      ],
+      "version_resource": {
+        "FileDescription": "SL.DLSS_G PLUGIN - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION",
+        "ProductVersion": "2,10,3,0"
+      }
+    },
+    {
+      "path": "sl.interposer.dll",
+      "sha256": "fabb19bb6495d743182c1bc51bcbbdc4481acc3dcaf445403f0b304a31a56ccc",
+      "machine": "0x8664",
+      "export_count": 262,
+      "selected_exports": [
+        "slInit",
+        "slShutdown",
+        "slSetFeatureLoaded",
+        "slIsFeatureLoaded",
+        "slIsFeatureSupported",
+        "slGetFeatureRequirements",
+        "slGetFeatureFunction",
+        "slEvaluateFeature",
+        "slSetTag",
+        "slSetTagForFrame",
+        "CreateDXGIFactory",
+        "CreateDXGIFactory1",
+        "CreateDXGIFactory2",
+        "D3D11CreateDevice",
+        "D3D11CreateDeviceAndSwapChain",
+        "D3D12CreateDevice",
+        "vkCreateInstance",
+        "vkCreateDevice",
+        "vkCreateSwapchainKHR",
+        "vkAcquireNextImageKHR",
+        "vkQueuePresentKHR"
+      ],
+      "import_module_count": 18,
+      "import_function_count": 249,
+      "version_resource": {
+        "FileDescription": "SL.INTERPOSER MODULE - PRODUCTION",
+        "FileVersion": "2,10,3,0",
+        "ProductName": "NVIDIA STREAMLINE PRODUCTION"
+      }
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "sha256": "045009e252aae0c79ee8fb4dfa73accfa2c0a8fff0d748a1a20cb359b8009d89",
+      "machine": "0x8664",
+      "export_count": 1,
+      "exports": [
+        "UnityMain"
+      ],
+      "import_module_count": 19,
+      "import_function_count": 529,
+      "static_sl_module_imports": [],
+      "dynamic_loader_imports": [
+        "LoadLibraryA",
+        "LoadLibraryW",
+        "LoadLibraryExW",
+        "GetProcAddress",
+        "FreeLibrary"
+      ],
+      "version_resource": {
+        "FileDescription": "Unity playback engine",
+        "FileVersion": "2021.3.34.0",
+        "ProductName": "Unity",
+        "ProductVersion": "2021.3.34f5 (0)"
+      }
+    },
+    {
+      "path": "GameAssembly.dll",
+      "sha256": "9ca15bbe89549eeb4efd1b83b02cc65ea9e7987323b8f2cc8877ee75fdd6595b",
+      "machine": "0x8664",
+      "export_count": 417,
+      "selected_export_families": [
+        "UnityPluginLoad",
+        "UnityPluginUnload",
+        "il2cpp_*"
+      ],
+      "import_module_count": 10,
+      "import_function_count": 262,
+      "version_resource": {}
+    }
+  ],
+  "string_evidence": [
+    {
+      "id": "S-DLSSG-001",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4ebf8",
+      "value": "nvngx_dlssg.dll",
+      "fact": "The Streamline DLSS-G plugin contains the NGX DLL module name."
+    },
+    {
+      "id": "S-DLSSG-002",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4d9c8",
+      "value": "Error: missing or failed to load nvngx_dlss-g snippet",
+      "fact": "A visible explicit load-failure/fallback message exists."
+    },
+    {
+      "id": "S-DLSSG-003",
+      "path": "sl.dlss_g.dll",
+      "kind": "embedded_manifest",
+      "offset": "0x5ceec",
+      "value": "\"required_plugins\" : [\"sl.common\", \"sl.reflex\"]",
+      "fact": "The DLSS-G plugin declares common and Reflex as required plugins."
+    },
+    {
+      "id": "S-DLSSG-004",
+      "path": "sl.dlss_g.dll",
+      "kind": "embedded_manifest",
+      "offset": "0x5cf84",
+      "value": "\"incompatible_plugins\" : [\"sl.debug\", \"sl.latewarp\"]",
+      "fact": "The plugin declares incompatible Streamline plugins."
+    },
+    {
+      "id": "S-DLSSG-005",
+      "path": "sl.dlss_g.dll",
+      "kind": "embedded_manifest_context",
+      "offset": "0x5cfbf",
+      "value": "\"rhi\" : [\"d3d12\", \"vk\"]",
+      "fact": "The DLSS-G plugin manifest advertises D3D12 and Vulkan support."
+    },
+    {
+      "id": "S-DLSSG-006",
+      "path": "sl.dlss_g.dll",
+      "kind": "embedded_manifest",
+      "offset": "0x5d89c",
+      "value": "\"replacement\" : \"slHookPresent\"",
+      "fact": "The embedded manifest advertises slHookPresent in the IDXGISwapChain hook block."
+    },
+    {
+      "id": "S-DLSSG-007",
+      "path": "sl.dlss_g.dll",
+      "kind": "embedded_manifest",
+      "offset": "0x5d94c",
+      "value": "\"replacement\" : \"slHookPresent1\"",
+      "fact": "The embedded manifest advertises slHookPresent1 in the IDXGISwapChain hook block."
+    },
+    {
+      "id": "S-UI-001",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4c278",
+      "value": "kBufferTypeHUDLessColor",
+      "fact": "A distinct HUDless color buffer type is visible."
+    },
+    {
+      "id": "S-UI-002",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4c530",
+      "value": "kBufferTypeUIColorAndAlpha",
+      "fact": "A distinct UI color-and-alpha buffer type is visible."
+    },
+    {
+      "id": "S-UI-003",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4d4f0",
+      "value": "UI buffer extent does not match color buffer size (%dx%d) vs (%dx%d) UI buffer will be ignored",
+      "fact": "UI buffer dimensions are validated against color buffer dimensions and mismatched UI input is ignored."
+    },
+    {
+      "id": "S-UI-004",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4d600",
+      "value": "HUD-less buffer extent does not match color buffer size (%dx%d) vs (%dx%d) UI buffer will be ignored",
+      "fact": "HUDless dimensions are validated against color buffer dimensions and mismatched input is ignored."
+    },
+    {
+      "id": "S-UI-005",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4d550",
+      "value": "Warning: DLSS-G disabled due to invalid inputs - please check depth/motion vectors or disable DLSS-G if not rendering game frames",
+      "fact": "The plugin has an invalid-input disable/fallback message tied to depth, motion vectors, and non-game-frame rendering."
+    },
+    {
+      "id": "S-PACE-001",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4ba58",
+      "value": "DLFGPresentFence",
+      "fact": "A dedicated DLFG present fence identifier is visible."
+    },
+    {
+      "id": "S-PACE-002",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4bb70",
+      "value": "CPU pacer is skipping the frame (%llu, %d) because of timeout.",
+      "fact": "The CPU pacer can skip a frame on timeout."
+    },
+    {
+      "id": "S-PACE-003",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4bbe0",
+      "value": "The dlfg thread is on the frame %llu, the app thread is on the frame %llu. Skipping the dlfg frame",
+      "fact": "Thread/frame divergence can cause a DLFG frame to be skipped."
+    },
+    {
+      "id": "S-PACE-004",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4bc70",
+      "value": "Pacer flush has timed out",
+      "fact": "Pacer flush timeout handling is present."
+    },
+    {
+      "id": "S-PACE-005",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4da10",
+      "value": "The pacer thread is on the frame %llu, the dlfg thread is on the frame %llu. Skipping present",
+      "fact": "Pacer/DLFG frame mismatch has a present-skipping path."
+    },
+    {
+      "id": "S-PACE-006",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4db70",
+      "value": "sl.dlssg.present.real",
+      "fact": "A real-present metric name is visible."
+    },
+    {
+      "id": "S-PACE-007",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x4db88",
+      "value": "sl.dlssg.present.interpolated",
+      "fact": "An interpolated-present metric name is visible."
+    },
+    {
+      "id": "S-RESET-001",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x50c88",
+      "value": "DLSSG.NotRenderingGameFrames",
+      "fact": "A non-game-frame state is explicitly named."
+    },
+    {
+      "id": "S-RESET-002",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x50ca8",
+      "value": "DLSSG.MenuDetectionEnabled",
+      "fact": "Menu detection is an explicit DLSS-G option."
+    },
+    {
+      "id": "S-RESET-003",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x50cc8",
+      "value": "DLSSG.Reset",
+      "fact": "A DLSS-G reset option is visible."
+    },
+    {
+      "id": "S-RESET-004",
+      "path": "sl.dlss_g.dll",
+      "kind": "ascii",
+      "offset": "0x50d48",
+      "value": "DLSSG.AutomodeOverrideReset",
+      "fact": "An automatic-mode override reset option is visible."
+    },
+    {
+      "id": "S-UNITY-001",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1a11be8",
+      "value": "sl.interposer.dll",
+      "fact": "UnityPlayer contains the Streamline interposer module name."
+    },
+    {
+      "id": "S-UNITY-002",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b3dd58",
+      "value": "slDLSSGSetOptions",
+      "fact": "UnityPlayer contains a DLSS-G option-setting entry name."
+    },
+    {
+      "id": "S-UNITY-003",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b3dd70",
+      "value": "slDLSSGGetState",
+      "fact": "UnityPlayer contains a DLSS-G state query entry name."
+    },
+    {
+      "id": "S-UNITY-004",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b1b3c8",
+      "value": "IsStreamlineDLSSGSupported",
+      "fact": "UnityPlayer contains a Streamline DLSS-G support query name."
+    },
+    {
+      "id": "S-UNITY-005",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b1b4d0",
+      "value": "GetStreamlineDLSSGFrameTiming",
+      "fact": "UnityPlayer contains a DLSS-G frame timing query name."
+    },
+    {
+      "id": "S-UNITY-006",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b1b420",
+      "value": "IsStreamlineDLSSGVsyncSupported",
+      "fact": "UnityPlayer contains a verified VSync-support query name."
+    },
+    {
+      "id": "S-UNITY-007",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b2c800",
+      "value": "enable-hg-fsr3",
+      "fact": "UnityPlayer contains a live FSR3 enable/init option name."
+    },
+    {
+      "id": "S-FSR-001",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b4eec8",
+      "value": "FSR3 Upscale",
+      "fact": "An FSR3 upscale pass label is visible."
+    },
+    {
+      "id": "S-FSR-002",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b4eed8",
+      "value": "FSR3 ComposeUI Real",
+      "fact": "A real-frame UI composition pass label is visible."
+    },
+    {
+      "id": "S-FSR-003",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b4eef0",
+      "value": "FSR3 Compose UI Interpolate",
+      "fact": "An interpolated-frame UI composition pass label is visible."
+    },
+    {
+      "id": "S-FSR-004",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1ca94b8",
+      "value": "FSR3 FI frame interpolation",
+      "fact": "A named FSR3 frame-interpolation pass is visible."
+    },
+    {
+      "id": "S-FSR-005",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1ca9160",
+      "value": "FSR3 OF Generate Optical Flow Input Pyramid",
+      "fact": "An FSR3 optical-flow pass is visible."
+    },
+    {
+      "id": "S-FSR-006",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b4eda0",
+      "value": "FSR3 clear Prev Luminance",
+      "fact": "A previous-luminance history clear pass is visible."
+    },
+    {
+      "id": "S-FSR-007",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1b4edc0",
+      "value": "FSR3 clear Prev Accumulation",
+      "fact": "A previous-accumulation history clear pass is visible."
+    },
+    {
+      "id": "S-FSR-008",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1ca9310",
+      "value": "FFX_FRAMEINTERPOLATION_OPTION_LOW_RES_MOTION_VECTORS",
+      "fact": "The binary contains an AMD FidelityFX frame-interpolation option label."
+    },
+    {
+      "id": "S-FSR-009",
+      "path": "UnityPlayer.dll",
+      "kind": "ascii",
+      "offset": "0x1ca9128",
+      "value": "FrameInterpolationWorldUIPass",
+      "fact": "A distinct world/UI frame-interpolation pass label is visible."
+    },
+    {
+      "id": "S-META-001",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd33607",
+      "value": "get_dlssGMode",
+      "fact": "A raw metadata string names a DLSS-G mode property."
+    },
+    {
+      "id": "S-META-002",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd33615",
+      "value": "get_dlssGGenFrames",
+      "fact": "A raw metadata string names a DLSS-G generated-frame-count property."
+    },
+    {
+      "id": "S-META-003",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10e75f0",
+      "value": "HGCPPDLSSUtil",
+      "fact": "A raw metadata string names a game-side DLSS utility class."
+    },
+    {
+      "id": "S-META-004",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10e760b",
+      "value": "SetStreamlineDLSSGMode",
+      "fact": "A raw metadata string names a Streamline DLSS-G mode setter."
+    },
+    {
+      "id": "S-META-005",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd34c84",
+      "value": "DLSSG_FEATURE_NAME",
+      "fact": "A raw metadata string identifies a DLSS-G feature name."
+    },
+    {
+      "id": "S-META-006",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd18e53",
+      "value": "get_enableFSR3",
+      "fact": "A raw metadata string names an FSR3 enable property."
+    },
+    {
+      "id": "S-META-007",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd3373d",
+      "value": "get_fsr3FIEnable",
+      "fact": "A raw metadata string names an independent FSR3 frame-interpolation enable property."
+    },
+    {
+      "id": "S-META-008",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd34c97",
+      "value": "FSR3_FEATURE_NAME",
+      "fact": "A raw metadata string identifies an FSR3 feature name."
+    },
+    {
+      "id": "S-META-009",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd34ca9",
+      "value": "FSR3FI_FEATURE_NAME",
+      "fact": "A separate raw metadata string identifies an FSR3FI feature name."
+    },
+    {
+      "id": "S-META-010",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10e6489",
+      "value": "HGFSR3Util",
+      "fact": "A raw metadata string names a game-side FSR3 utility class."
+    },
+    {
+      "id": "S-META-011",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10e7d20",
+      "value": "HGCPPFrameInterpolatorUtil",
+      "fact": "A raw metadata string names a game-side frame interpolator utility class."
+    },
+    {
+      "id": "S-META-012",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd34949",
+      "value": "get_frameInterpolationPause",
+      "fact": "A raw metadata string names a frame-interpolation pause state."
+    },
+    {
+      "id": "S-META-013",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd34980",
+      "value": "get_hasWorldUIAfterFrameInterpolation",
+      "fact": "A raw metadata string links world UI state to post-frame-interpolation handling."
+    },
+    {
+      "id": "S-META-014",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd1897a",
+      "value": "RequestDisableFrameGenTemporarily",
+      "fact": "A raw metadata string names a temporary frame-generation disable request."
+    },
+    {
+      "id": "S-META-015",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd1899c",
+      "value": "ShouldDisableFrameGenTemporarily",
+      "fact": "A raw metadata string names a temporary frame-generation disable predicate."
+    },
+    {
+      "id": "S-META-016",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xd1994a",
+      "value": "m_DisableFrameGenTemporarily",
+      "fact": "A raw metadata string names temporary disable state."
+    },
+    {
+      "id": "S-META-017",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10cf930",
+      "value": "DLSSFrameGenQuality",
+      "fact": "A raw metadata string names a DLSS frame-generation quality setting."
+    },
+    {
+      "id": "S-META-018",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10cfa40",
+      "value": "ShouldShowDLSS",
+      "fact": "A raw metadata string names a DLSS menu visibility predicate."
+    },
+    {
+      "id": "S-META-019",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0x10cfa4f",
+      "value": "ShouldShowFSR3",
+      "fact": "A raw metadata string names an FSR3 menu visibility predicate."
+    },
+    {
+      "id": "S-META-020",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xf26a0c",
+      "value": "SupportsQualcommAFME",
+      "fact": "A raw metadata string names Qualcomm hardware frame-generation support."
+    },
+    {
+      "id": "S-META-021",
+      "path": "Endfield_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "kind": "raw_metadata_string",
+      "offset": "0xf26a21",
+      "value": "SupportsMediaTekMFRC",
+      "fact": "A raw metadata string names MediaTek hardware frame-generation support."
+    }
+  ],
+  "config_evidence": [
+    {
+      "id": "C-ANDROID-001",
+      "path": "Endfield_Data/boot_hgjs.json",
+      "lines": "20-27",
+      "value": "FramePacing_Bugfix",
+      "scope": {
+        "Platform": "Android"
+      },
+      "fact": "This frame-pacing bugfix section is Android scoped."
+    },
+    {
+      "id": "C-ANDROID-002",
+      "path": "Endfield_Data/boot_hgjs.json",
+      "lines": "37-45",
+      "value": "android_framegen_bugfix",
+      "scope": {
+        "Platform": "Android",
+        "SOCModel": "SM8550;SM8735"
+      },
+      "fact": "This frame-generation fix is Android/SOC scoped."
+    },
+    {
+      "id": "C-ANDROID-003",
+      "path": "Endfield_Data/boot_hgjs.json",
+      "lines": "46-54",
+      "value": "android_qualcomm_framegen_enabled",
+      "scope": {
+        "Platform": "Android",
+        "SOCModel": "SM8550;SM8650;SM8750;SM8735;SM8845;SM8850;SM8950;SM8975"
+      },
+      "fact": "Qualcomm AFME initialization is Android/SOC scoped."
+    },
+    {
+      "id": "C-ANDROID-004",
+      "path": "Endfield_Data/boot_hgjs.json",
+      "lines": "55-62",
+      "value": "android_mtk_framegen_enabled",
+      "scope": {
+        "Platform": "Android",
+        "SOCModel": "MT6991;MT6993;MT8799;MT6995"
+      },
+      "fact": "MediaTek MFRC initialization is Android/SOC scoped."
+    },
+    {
+      "id": "C-ASSEMBLY-001",
+      "path": "Endfield_Data/ScriptingAssemblies.json",
+      "character_offset": 1461,
+      "value": "UnityEngine.StreamLineModule.dll",
+      "fact": "Streamline Unity module is listed in the scripting assembly inventory."
+    }
+  ],
+  "derived_facts": [
+    {
+      "id": "F-DLSSG-LOAD",
+      "level": "inference",
+      "statement": "sl.dlss_g.dll dynamically loads nvngx_dlssg.dll rather than statically importing it.",
+      "supporting_evidence": [
+        "S-DLSSG-001",
+        "S-DLSSG-002",
+        "PE sl.dlss_g.dll static_nvngx_dlssg_import=false",
+        "PE sl.dlss_g.dll dynamic loader imports"
+      ]
+    },
+    {
+      "id": "F-DLSSG-UNITY-PATH",
+      "level": "inference",
+      "statement": "UnityPlayer contains a runtime Streamline DLSS-G integration path because it dynamically references sl.interposer.dll and carries DLSS-G option/state/timing names while having no static sl module import.",
+      "supporting_evidence": [
+        "S-UNITY-001",
+        "S-UNITY-002",
+        "S-UNITY-003",
+        "S-UNITY-004",
+        "S-UNITY-005",
+        "PE UnityPlayer.dll static_sl_module_imports=[]"
+      ]
+    },
+    {
+      "id": "F-FSR3-EMBEDDED",
+      "level": "inference",
+      "statement": "FSR3-related code paths are embedded in UnityPlayer rather than supplied by a standalone FSR/FidelityFX DLL.",
+      "supporting_evidence": [
+        "S-UNITY-007",
+        "S-FSR-001",
+        "S-FSR-004",
+        "S-FSR-005",
+        "S-FSR-008",
+        "inventory no standalone fsr/fidelityfx dll"
+      ]
+    },
+    {
+      "id": "F-UI-LAYERING",
+      "level": "inference",
+      "statement": "The implementation path separates world/HUDless content from UI and validates matching dimensions before composition.",
+      "supporting_evidence": [
+        "S-UI-001",
+        "S-UI-002",
+        "S-UI-003",
+        "S-UI-004",
+        "S-FSR-002",
+        "S-FSR-003",
+        "S-FSR-009",
+        "S-META-013"
+      ]
+    },
+    {
+      "id": "F-PACING",
+      "level": "inference",
+      "statement": "Frame generation pacing uses real presented time/count infrastructure, fences, worker/thread frame checks, timeouts, and skip paths.",
+      "supporting_evidence": [
+        "S-PACE-001",
+        "S-PACE-002",
+        "S-PACE-003",
+        "S-PACE-004",
+        "S-PACE-005",
+        "S-PACE-006",
+        "S-PACE-007"
+      ]
+    },
+    {
+      "id": "F-RESET-FALLBACK",
+      "level": "inference",
+      "statement": "Menu/non-game-frame gating, explicit reset options, history clearing, and temporary frame-generation disable paths are present in the implementation surface.",
+      "supporting_evidence": [
+        "S-RESET-001",
+        "S-RESET-002",
+        "S-RESET-003",
+        "S-RESET-004",
+        "S-FSR-006",
+        "S-FSR-007",
+        "S-META-012",
+        "S-META-014",
+        "S-META-015",
+        "S-META-016"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "U-RUNTIME-LOAD",
+      "question": "Were sl.interposer.dll, sl.common.dll, sl.reflex.dll, sl.dlss_g.dll, or nvngx_dlssg.dll loaded successfully in the analyzed install?",
+      "why_static_insufficient": "File presence, imports, exports, and strings do not prove execution or successful initialization."
+    },
+    {
+      "id": "U-BACKEND",
+      "question": "Did the game use D3D11, D3D12, or Vulkan for the relevant session?",
+      "why_static_insufficient": "Multiple backends are represented in binaries; runtime selection is not recorded here."
+    },
+    {
+      "id": "U-DLSSG-STATE",
+      "question": "Was DLSS-G disabled, automatic, or explicitly enabled, and at which generated-frame count and quality?",
+      "why_static_insufficient": "Settings names and UI predicates are not persisted runtime values."
+    },
+    {
+      "id": "U-FSR3FI-STATE",
+      "question": "Were FSR3 upscaling and FSR3 frame interpolation independently available or enabled?",
+      "why_static_insufficient": "Static pass labels do not establish reachability, support checks, menu visibility, or user state."
+    },
+    {
+      "id": "U-INPUTS",
+      "question": "Which world color, HUDless, UI color/alpha, depth, motion, and distortion resources were valid for each generated frame?",
+      "why_static_insufficient": "No frame capture or runtime instrumentation was authorized or performed."
+    },
+    {
+      "id": "U-PACING",
+      "question": "What were the actual presented times, fences, drops, latency, and VRR/VSync behavior?",
+      "why_static_insufficient": "Static strings expose metrics and safeguards, not measured values."
+    },
+    {
+      "id": "U-RESET-BEHAVIOR",
+      "question": "Which menu, cutscene, loading, resolution, camera, or device-loss events actually trigger reset/disable?",
+      "why_static_insufficient": "Strings and names do not prove control-flow reachability or event coverage."
+    },
+    {
+      "id": "U-QUALITY",
+      "question": "How does the final image and UI hold up under motion, transparency, disocclusion, camera cuts, and rapid UI changes?",
+      "why_static_insufficient": "Quality requires rendered frames and preferably instrumented comparisons."
+    }
+  ]
+}
+

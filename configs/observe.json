@@ -1,0 +1,12 @@
+{
+  "UFR_OBSERVE_ONLY": 1,
+  "UFR_EFFECTS": 0,
+  "UFR_RT_FORCE": 0,
+  "UFR_RT_TRACE": 1,
+  "UFR_MTL": 1,
+  "UFR_DEV": 1,
+  "UFR_CAPTURE": 1,
+  "UFR_CAPTURE_SECONDS": 1,
+  "UFR_SAMPLE_SECONDS": 20,
+  "UFR_SSR": 0
+}

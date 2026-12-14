@@ -1,0 +1,37 @@
+{
+  "schema": "ufr.fg-timegap-regression.v1",
+  "bridgeSHA256": "a39ebf9e1281c2b49dcfebad94f9ae7981447f265b5f224d8a0e4fd75616856b",
+  "scope": "Actual production pre-freeze control flow plus actual FI CPU Policy; no Metal device/GPU/display result claimed.",
+  "passed": true,
+  "runs": [
+    {
+      "name": "O0",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "O2",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "asan-ubsan",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "Catalyst",
+      "compileExit": 0,
+      "compilerOutput": ""
+    }
+  ]
+}

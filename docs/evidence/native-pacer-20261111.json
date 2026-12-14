@@ -1,0 +1,7213 @@
+{
+  "generated" : 599,
+  "requestedSourceFrames" : 600,
+  "actualIntervalP50Ms" : 8.3332916692597792,
+  "generatedDropped" : 0,
+  "enqueued" : 600,
+  "actualIntervalP99Ms" : 8.3335833332967013,
+  "qualityAccepted" : false,
+  "actualWindowSeconds" : 9.9833015000040177,
+  "zeroPresented" : 2,
+  "sustained120Verified" : false,
+  "emptyGridPoints" : 4,
+  "actualIntervalP95Ms" : 8.3334583468968049,
+  "scope" : "production CPU pacer and atTime clamping on native private drawables; synthetic always-ready pairs, no FI or gameplay",
+  "schema" : "ufr.native-production-pacer-gpu.v1",
+  "actualPresentedHz" : 119.90021537459509,
+  "observations" : [
+    {
+      "generated" : true,
+      "actual" : 78974.412035125017,
+      "target" : 78974.396674125004,
+      "sourceOrdinal" : 2
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.420368416686,
+      "target" : 78974.405007458336,
+      "sourceOrdinal" : 2
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.428701666679,
+      "target" : 78974.413340791667,
+      "sourceOrdinal" : 3
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.437035000024,
+      "target" : 78974.421674124998,
+      "sourceOrdinal" : 3
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.445368250017,
+      "target" : 78974.43000745833,
+      "sourceOrdinal" : 4
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.453701541686,
+      "target" : 78974.438340791661,
+      "sourceOrdinal" : 4
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.462034875018,
+      "target" : 78974.446674124993,
+      "sourceOrdinal" : 5
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.470368208349,
+      "target" : 78974.455007458324,
+      "sourceOrdinal" : 5
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.478701583357,
+      "target" : 78974.463340791655,
+      "sourceOrdinal" : 6
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.487034958351,
+      "target" : 78974.471674124987,
+      "sourceOrdinal" : 6
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.495368166681,
+      "target" : 78974.480007458318,
+      "sourceOrdinal" : 7
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.503701500013,
+      "target" : 78974.48834079165,
+      "sourceOrdinal" : 7
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.512034708358,
+      "target" : 78974.496674124981,
+      "sourceOrdinal" : 8
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.520368125013,
+      "target" : 78974.505007458312,
+      "sourceOrdinal" : 8
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.528701416682,
+      "target" : 78974.513340791644,
+      "sourceOrdinal" : 9
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.537034583351,
+      "target" : 78974.521674124975,
+      "sourceOrdinal" : 9
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.545367916682,
+      "target" : 78974.530007458306,
+      "sourceOrdinal" : 10
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.553701333352,
+      "target" : 78974.538340791638,
+      "sourceOrdinal" : 10
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.562034541683,
+      "target" : 78974.546674124969,
+      "sourceOrdinal" : 11
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.570367875014,
+      "target" : 78974.555007458301,
+      "sourceOrdinal" : 11
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.578701125021,
+      "target" : 78974.563340791632,
+      "sourceOrdinal" : 12
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.587034458353,
+      "target" : 78974.571674124963,
+      "sourceOrdinal" : 12
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.595367750022,
+      "target" : 78974.580007458295,
+      "sourceOrdinal" : 13
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.603701041691,
+      "target" : 78974.588340791626,
+      "sourceOrdinal" : 13
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.612034458347,
+      "target" : 78974.596674124958,
+      "sourceOrdinal" : 14
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.620367708354,
+      "target" : 78974.605007458289,
+      "sourceOrdinal" : 14
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.628701041685,
+      "target" : 78974.61334079162,
+      "sourceOrdinal" : 15
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.637034416679,
+      "target" : 78974.621674124952,
+      "sourceOrdinal" : 15
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.645367583347,
+      "target" : 78974.630007458283,
+      "sourceOrdinal" : 16
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.653700875017,
+      "target" : 78974.638340791615,
+      "sourceOrdinal" : 16
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.662034291687,
+      "target" : 78974.646674124946,
+      "sourceOrdinal" : 17
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.670367583356,
+      "target" : 78974.655007458277,
+      "sourceOrdinal" : 17
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.678700875011,
+      "target" : 78974.663340791609,
+      "sourceOrdinal" : 18
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.687034333358,
+      "target" : 78974.67167412494,
+      "sourceOrdinal" : 18
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.695367458349,
+      "target" : 78974.680007458272,
+      "sourceOrdinal" : 19
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.703700875019,
+      "target" : 78974.688340791603,
+      "sourceOrdinal" : 19
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.712034208351,
+      "target" : 78974.696674124934,
+      "sourceOrdinal" : 20
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.720367416681,
+      "target" : 78974.705007458266,
+      "sourceOrdinal" : 20
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.728700750013,
+      "target" : 78974.713340791597,
+      "sourceOrdinal" : 21
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.737034166683,
+      "target" : 78974.721674124929,
+      "sourceOrdinal" : 21
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.745367458352,
+      "target" : 78974.73000745826,
+      "sourceOrdinal" : 22
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.753700708345,
+      "target" : 78974.738340791591,
+      "sourceOrdinal" : 22
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.762034000014,
+      "target" : 78974.746674124923,
+      "sourceOrdinal" : 23
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.770367333345,
+      "target" : 78974.755007458254,
+      "sourceOrdinal" : 23
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.778700625015,
+      "target" : 78974.763340791586,
+      "sourceOrdinal" : 24
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.787034041685,
+      "target" : 78974.771674124917,
+      "sourceOrdinal" : 24
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.795367416678,
+      "target" : 78974.780007458248,
+      "sourceOrdinal" : 25
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.803700541685,
+      "target" : 78974.78834079158,
+      "sourceOrdinal" : 25
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.812034000017,
+      "target" : 78974.796674124911,
+      "sourceOrdinal" : 26
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.820367041684,
+      "target" : 78974.805007458242,
+      "sourceOrdinal" : 26
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.828700333353,
+      "target" : 78974.813340791574,
+      "sourceOrdinal" : 27
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.837033625023,
+      "target" : 78974.821674124905,
+      "sourceOrdinal" : 27
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.845367250018,
+      "target" : 78974.830007458237,
+      "sourceOrdinal" : 28
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.853700208347,
+      "target" : 78974.838340791568,
+      "sourceOrdinal" : 28
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.862033583355,
+      "target" : 78974.846674124899,
+      "sourceOrdinal" : 29
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.870366833347,
+      "target" : 78974.855007458231,
+      "sourceOrdinal" : 29
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.878700416681,
+      "target" : 78974.863340791562,
+      "sourceOrdinal" : 30
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.887033625011,
+      "target" : 78974.871674124894,
+      "sourceOrdinal" : 30
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.895366958357,
+      "target" : 78974.880007458225,
+      "sourceOrdinal" : 31
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.903700083349,
+      "target" : 78974.888340791556,
+      "sourceOrdinal" : 31
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.912033583358,
+      "target" : 78974.896674124888,
+      "sourceOrdinal" : 32
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.920367000013,
+      "target" : 78974.905007458219,
+      "sourceOrdinal" : 32
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.928700333345,
+      "target" : 78974.913340791551,
+      "sourceOrdinal" : 33
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.937033458351,
+      "target" : 78974.921674124882,
+      "sourceOrdinal" : 33
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.945366625019,
+      "target" : 78974.930007458213,
+      "sourceOrdinal" : 34
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.953699958351,
+      "target" : 78974.938340791545,
+      "sourceOrdinal" : 34
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.962033375021,
+      "target" : 78974.946674124876,
+      "sourceOrdinal" : 35
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.970366708352,
+      "target" : 78974.955007458208,
+      "sourceOrdinal" : 35
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.978699833344,
+      "target" : 78974.963340791539,
+      "sourceOrdinal" : 36
+    },
+    {
+      "generated" : false,
+      "actual" : 78974.987033208352,
+      "target" : 78974.97167412487,
+      "sourceOrdinal" : 36
+    },
+    {
+      "generated" : true,
+      "actual" : 78974.995366500021,
+      "target" : 78974.980007458202,
+      "sourceOrdinal" : 37
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.003699916677,
+      "target" : 78974.988340791533,
+      "sourceOrdinal" : 37
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.012033416686,
+      "target" : 78974.996674124865,
+      "sourceOrdinal" : 38
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.020366708355,
+      "target" : 78975.005007458196,
+      "sourceOrdinal" : 38
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.028699791685,
+      "target" : 78975.013340791527,
+      "sourceOrdinal" : 39
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.037033041677,
+      "target" : 78975.021674124859,
+      "sourceOrdinal" : 39
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.045366291684,
+      "target" : 78975.03000745819,
+      "sourceOrdinal" : 40
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.053699625016,
+      "target" : 78975.038340791521,
+      "sourceOrdinal" : 40
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.062032958347,
+      "target" : 78975.046674124853,
+      "sourceOrdinal" : 41
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.070366250016,
+      "target" : 78975.055007458184,
+      "sourceOrdinal" : 41
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.078699541686,
+      "target" : 78975.063340791516,
+      "sourceOrdinal" : 42
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.087032875017,
+      "target" : 78975.071674124847,
+      "sourceOrdinal" : 42
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.095366208348,
+      "target" : 78975.080007458178,
+      "sourceOrdinal" : 43
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.103699458356,
+      "target" : 78975.08834079151,
+      "sourceOrdinal" : 43
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.112032875011,
+      "target" : 78975.096674124841,
+      "sourceOrdinal" : 44
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.120366125018,
+      "target" : 78975.105007458173,
+      "sourceOrdinal" : 44
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.128699416688,
+      "target" : 78975.113340791504,
+      "sourceOrdinal" : 45
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.13703266668,
+      "target" : 78975.121674124835,
+      "sourceOrdinal" : 45
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.145366000012,
+      "target" : 78975.130007458167,
+      "sourceOrdinal" : 46
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.153699291681,
+      "target" : 78975.138340791498,
+      "sourceOrdinal" : 46
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.162032625012,
+      "target" : 78975.14667412483,
+      "sourceOrdinal" : 47
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.170365958344,
+      "target" : 78975.155007458161,
+      "sourceOrdinal" : 47
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.178699166689,
+      "target" : 78975.163340791492,
+      "sourceOrdinal" : 48
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.18703250002,
+      "target" : 78975.171674124824,
+      "sourceOrdinal" : 48
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.195365833351,
+      "target" : 78975.180007458155,
+      "sourceOrdinal" : 49
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.203699166683,
+      "target" : 78975.188340791487,
+      "sourceOrdinal" : 49
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.212032458352,
+      "target" : 78975.196674124818,
+      "sourceOrdinal" : 50
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.220365833346,
+      "target" : 78975.205007458149,
+      "sourceOrdinal" : 50
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.228699125015,
+      "target" : 78975.213340791481,
+      "sourceOrdinal" : 51
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.237032458346,
+      "target" : 78975.221674124812,
+      "sourceOrdinal" : 51
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.245365666691,
+      "target" : 78975.230007458144,
+      "sourceOrdinal" : 52
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.253699083347,
+      "target" : 78975.238340791475,
+      "sourceOrdinal" : 52
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.262032375016,
+      "target" : 78975.246674124806,
+      "sourceOrdinal" : 53
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.270365750024,
+      "target" : 78975.255007458138,
+      "sourceOrdinal" : 53
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.278699125018,
+      "target" : 78975.263340791469,
+      "sourceOrdinal" : 54
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.287032333348,
+      "target" : 78975.2716741248,
+      "sourceOrdinal" : 54
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.29536566668,
+      "target" : 78975.280007458132,
+      "sourceOrdinal" : 55
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.303698875025,
+      "target" : 78975.288340791463,
+      "sourceOrdinal" : 55
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.312032250018,
+      "target" : 78975.296674124795,
+      "sourceOrdinal" : 56
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.320365458349,
+      "target" : 78975.305007458126,
+      "sourceOrdinal" : 56
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.328698875019,
+      "target" : 78975.313340791457,
+      "sourceOrdinal" : 57
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.337032166688,
+      "target" : 78975.321674124789,
+      "sourceOrdinal" : 57
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.345365458357,
+      "target" : 78975.33000745812,
+      "sourceOrdinal" : 58
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.353698791689,
+      "target" : 78975.338340791452,
+      "sourceOrdinal" : 58
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.362032083358,
+      "target" : 78975.346674124783,
+      "sourceOrdinal" : 59
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.37036533335,
+      "target" : 78975.355007458114,
+      "sourceOrdinal" : 59
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.37869862502,
+      "target" : 78975.363340791446,
+      "sourceOrdinal" : 60
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.387031875012,
+      "target" : 78975.371674124777,
+      "sourceOrdinal" : 60
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.395365208344,
+      "target" : 78975.380007458109,
+      "sourceOrdinal" : 61
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.40369854169,
+      "target" : 78975.38834079144,
+      "sourceOrdinal" : 61
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.412031958345,
+      "target" : 78975.396674124771,
+      "sourceOrdinal" : 62
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.420365125014,
+      "target" : 78975.405007458103,
+      "sourceOrdinal" : 62
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.428698500022,
+      "target" : 78975.413340791434,
+      "sourceOrdinal" : 63
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.437031875015,
+      "target" : 78975.421674124766,
+      "sourceOrdinal" : 63
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.445365041684,
+      "target" : 78975.430007458097,
+      "sourceOrdinal" : 64
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.453698416677,
+      "target" : 78975.438340791428,
+      "sourceOrdinal" : 64
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.462031916686,
+      "target" : 78975.44667412476,
+      "sourceOrdinal" : 65
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.470365083354,
+      "target" : 78975.455007458091,
+      "sourceOrdinal" : 65
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.478698333347,
+      "target" : 78975.463340791423,
+      "sourceOrdinal" : 66
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.487031750017,
+      "target" : 78975.471674124754,
+      "sourceOrdinal" : 66
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.495365041686,
+      "target" : 78975.480007458085,
+      "sourceOrdinal" : 67
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.503698291679,
+      "target" : 78975.488340791417,
+      "sourceOrdinal" : 67
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.512031583348,
+      "target" : 78975.496674124748,
+      "sourceOrdinal" : 68
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.520365041681,
+      "target" : 78975.505007458079,
+      "sourceOrdinal" : 68
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.528698291688,
+      "target" : 78975.513340791411,
+      "sourceOrdinal" : 69
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.53703154168,
+      "target" : 78975.521674124742,
+      "sourceOrdinal" : 69
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.54536483335,
+      "target" : 78975.530007458074,
+      "sourceOrdinal" : 70
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.553698083357,
+      "target" : 78975.538340791405,
+      "sourceOrdinal" : 70
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.56203145835,
+      "target" : 78975.546674124736,
+      "sourceOrdinal" : 71
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.57036487502,
+      "target" : 78975.555007458068,
+      "sourceOrdinal" : 71
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.578698083351,
+      "target" : 78975.563340791399,
+      "sourceOrdinal" : 72
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.587031541683,
+      "target" : 78975.571674124731,
+      "sourceOrdinal" : 72
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.595364666689,
+      "target" : 78975.580007458062,
+      "sourceOrdinal" : 73
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.60369787502,
+      "target" : 78975.588340791393,
+      "sourceOrdinal" : 73
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.61203129169,
+      "target" : 78975.596674124725,
+      "sourceOrdinal" : 74
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.620364458344,
+      "target" : 78975.605007458056,
+      "sourceOrdinal" : 74
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.628697875014,
+      "target" : 78975.613340791388,
+      "sourceOrdinal" : 75
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.637031166683,
+      "target" : 78975.621674124719,
+      "sourceOrdinal" : 75
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.64536441669,
+      "target" : 78975.63000745805,
+      "sourceOrdinal" : 76
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.653697708345,
+      "target" : 78975.638340791382,
+      "sourceOrdinal" : 76
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.662031000014,
+      "target" : 78975.646674124713,
+      "sourceOrdinal" : 77
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.670364291684,
+      "target" : 78975.655007458045,
+      "sourceOrdinal" : 77
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.678697625015,
+      "target" : 78975.663340791376,
+      "sourceOrdinal" : 78
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.687030958346,
+      "target" : 78975.671674124707,
+      "sourceOrdinal" : 78
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.695364333355,
+      "target" : 78975.680007458039,
+      "sourceOrdinal" : 79
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.703697666686,
+      "target" : 78975.68834079137,
+      "sourceOrdinal" : 79
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.712030875016,
+      "target" : 78975.696674124702,
+      "sourceOrdinal" : 80
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.720364250024,
+      "target" : 78975.705007458033,
+      "sourceOrdinal" : 80
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.728697583356,
+      "target" : 78975.713340791364,
+      "sourceOrdinal" : 81
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.737030916687,
+      "target" : 78975.721674124696,
+      "sourceOrdinal" : 81
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.745364125018,
+      "target" : 78975.730007458027,
+      "sourceOrdinal" : 82
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.753697500011,
+      "target" : 78975.738340791358,
+      "sourceOrdinal" : 82
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.762030708356,
+      "target" : 78975.74667412469,
+      "sourceOrdinal" : 83
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.770364125012,
+      "target" : 78975.755007458021,
+      "sourceOrdinal" : 83
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.778697541682,
+      "target" : 78975.763340791353,
+      "sourceOrdinal" : 84
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.78703091669,
+      "target" : 78975.771674124684,
+      "sourceOrdinal" : 84
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.795364208345,
+      "target" : 78975.780007458015,
+      "sourceOrdinal" : 85
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.803697291689,
+      "target" : 78975.788340791347,
+      "sourceOrdinal" : 85
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.812030666682,
+      "target" : 78975.796674124678,
+      "sourceOrdinal" : 86
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.820363958352,
+      "target" : 78975.80500745801,
+      "sourceOrdinal" : 86
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.828697250021,
+      "target" : 78975.813340791341,
+      "sourceOrdinal" : 87
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.837030750015,
+      "target" : 78975.821674124672,
+      "sourceOrdinal" : 87
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.845363958346,
+      "target" : 78975.830007458004,
+      "sourceOrdinal" : 88
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.853697166691,
+      "target" : 78975.838340791335,
+      "sourceOrdinal" : 88
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.862030541684,
+      "target" : 78975.846674124667,
+      "sourceOrdinal" : 89
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.870363708353,
+      "target" : 78975.855007457998,
+      "sourceOrdinal" : 89
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.878696958345,
+      "target" : 78975.863340791329,
+      "sourceOrdinal" : 90
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.887030291691,
+      "target" : 78975.871674124661,
+      "sourceOrdinal" : 90
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.895363666685,
+      "target" : 78975.880007457992,
+      "sourceOrdinal" : 91
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.903696958354,
+      "target" : 78975.888340791324,
+      "sourceOrdinal" : 91
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.912030208347,
+      "target" : 78975.896674124655,
+      "sourceOrdinal" : 92
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.920363541678,
+      "target" : 78975.905007457986,
+      "sourceOrdinal" : 92
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.928696833347,
+      "target" : 78975.913340791318,
+      "sourceOrdinal" : 93
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.937030166679,
+      "target" : 78975.921674124649,
+      "sourceOrdinal" : 93
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.945363500025,
+      "target" : 78975.930007457981,
+      "sourceOrdinal" : 94
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.953696750017,
+      "target" : 78975.938340791312,
+      "sourceOrdinal" : 94
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.962030166687,
+      "target" : 78975.946674124643,
+      "sourceOrdinal" : 95
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.970363375018,
+      "target" : 78975.955007457975,
+      "sourceOrdinal" : 95
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.978696750011,
+      "target" : 78975.963340791306,
+      "sourceOrdinal" : 96
+    },
+    {
+      "generated" : false,
+      "actual" : 78975.987030000018,
+      "target" : 78975.971674124638,
+      "sourceOrdinal" : 96
+    },
+    {
+      "generated" : true,
+      "actual" : 78975.995363291688,
+      "target" : 78975.980007457969,
+      "sourceOrdinal" : 97
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.003696583357,
+      "target" : 78975.9883407913,
+      "sourceOrdinal" : 97
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.01202995835,
+      "target" : 78975.996674124632,
+      "sourceOrdinal" : 98
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.020363291682,
+      "target" : 78976.005007457963,
+      "sourceOrdinal" : 98
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.028696625013,
+      "target" : 78976.013340791294,
+      "sourceOrdinal" : 99
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.037029916683,
+      "target" : 78976.021674124626,
+      "sourceOrdinal" : 99
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.045363208352,
+      "target" : 78976.030007457957,
+      "sourceOrdinal" : 100
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.05369637502,
+      "target" : 78976.038340791289,
+      "sourceOrdinal" : 100
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.06202979169,
+      "target" : 78976.04667412462,
+      "sourceOrdinal" : 101
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.070363333347,
+      "target" : 78976.055007457951,
+      "sourceOrdinal" : 101
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.078696625016,
+      "target" : 78976.063340791283,
+      "sourceOrdinal" : 102
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.087029916685,
+      "target" : 78976.071674124614,
+      "sourceOrdinal" : 102
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.095363291679,
+      "target" : 78976.080007457946,
+      "sourceOrdinal" : 103
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.103696583348,
+      "target" : 78976.088340791277,
+      "sourceOrdinal" : 103
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.112029875017,
+      "target" : 78976.096674124608,
+      "sourceOrdinal" : 104
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.120363250011,
+      "target" : 78976.10500745794,
+      "sourceOrdinal" : 104
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.128696291678,
+      "target" : 78976.113340791271,
+      "sourceOrdinal" : 105
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.13702983335,
+      "target" : 78976.121674124603,
+      "sourceOrdinal" : 105
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.145363125019,
+      "target" : 78976.130007457934,
+      "sourceOrdinal" : 106
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.153696416688,
+      "target" : 78976.138340791265,
+      "sourceOrdinal" : 106
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.162029500018,
+      "target" : 78976.146674124597,
+      "sourceOrdinal" : 107
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.170363125013,
+      "target" : 78976.155007457928,
+      "sourceOrdinal" : 107
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.178696333343,
+      "target" : 78976.16334079126,
+      "sourceOrdinal" : 108
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.187029666689,
+      "target" : 78976.171674124591,
+      "sourceOrdinal" : 108
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.195362958344,
+      "target" : 78976.180007457922,
+      "sourceOrdinal" : 109
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.203696208351,
+      "target" : 78976.188340791254,
+      "sourceOrdinal" : 109
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.212029375019,
+      "target" : 78976.196674124585,
+      "sourceOrdinal" : 110
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.220362833352,
+      "target" : 78976.205007457917,
+      "sourceOrdinal" : 110
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.228696125021,
+      "target" : 78976.213340791248,
+      "sourceOrdinal" : 111
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.237029458352,
+      "target" : 78976.221674124579,
+      "sourceOrdinal" : 111
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.245362583344,
+      "target" : 78976.230007457911,
+      "sourceOrdinal" : 112
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.253695791689,
+      "target" : 78976.238340791242,
+      "sourceOrdinal" : 112
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.26202912502,
+      "target" : 78976.246674124573,
+      "sourceOrdinal" : 113
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.27036241669,
+      "target" : 78976.255007457905,
+      "sourceOrdinal" : 113
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.278695875022,
+      "target" : 78976.263340791236,
+      "sourceOrdinal" : 114
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.287029083353,
+      "target" : 78976.271674124568,
+      "sourceOrdinal" : 114
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.295362333345,
+      "target" : 78976.280007457899,
+      "sourceOrdinal" : 115
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.303695666691,
+      "target" : 78976.28834079123,
+      "sourceOrdinal" : 115
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.312028958346,
+      "target" : 78976.296674124562,
+      "sourceOrdinal" : 116
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.320362375016,
+      "target" : 78976.305007457893,
+      "sourceOrdinal" : 116
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.328695583346,
+      "target" : 78976.313340791225,
+      "sourceOrdinal" : 117
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.337028833354,
+      "target" : 78976.321674124556,
+      "sourceOrdinal" : 117
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.345362166685,
+      "target" : 78976.330007457887,
+      "sourceOrdinal" : 118
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.353695500016,
+      "target" : 78976.338340791219,
+      "sourceOrdinal" : 118
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.362028833348,
+      "target" : 78976.34667412455,
+      "sourceOrdinal" : 119
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.370362125017,
+      "target" : 78976.355007457882,
+      "sourceOrdinal" : 119
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.378695375024,
+      "target" : 78976.363340791213,
+      "sourceOrdinal" : 120
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.387028750018,
+      "target" : 78976.371674124544,
+      "sourceOrdinal" : 120
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.395362375013,
+      "target" : 78976.380007457876,
+      "sourceOrdinal" : 121
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.403695333356,
+      "target" : 78976.388340791207,
+      "sourceOrdinal" : 121
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.412028625011,
+      "target" : 78976.396674124539,
+      "sourceOrdinal" : 122
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.42869533335,
+      "target" : 78976.40500745787,
+      "sourceOrdinal" : 122
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.437028541681,
+      "target" : 78976.413340791201,
+      "sourceOrdinal" : 123
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.445361958351,
+      "target" : 78976.421674124533,
+      "sourceOrdinal" : 123
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.453695166681,
+      "target" : 78976.430007457864,
+      "sourceOrdinal" : 124
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.462028500013,
+      "target" : 78976.438340791196,
+      "sourceOrdinal" : 124
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.470361791682,
+      "target" : 78976.446674124527,
+      "sourceOrdinal" : 125
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.478695041689,
+      "target" : 78976.455007457858,
+      "sourceOrdinal" : 125
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.487028500022,
+      "target" : 78976.46334079119,
+      "sourceOrdinal" : 126
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.495361875015,
+      "target" : 78976.471674124521,
+      "sourceOrdinal" : 126
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.503695125022,
+      "target" : 78976.480007457852,
+      "sourceOrdinal" : 127
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.512028458354,
+      "target" : 78976.488340791184,
+      "sourceOrdinal" : 127
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.520361708346,
+      "target" : 78976.496674124515,
+      "sourceOrdinal" : 128
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.528695000015,
+      "target" : 78976.505007457847,
+      "sourceOrdinal" : 128
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.537028291685,
+      "target" : 78976.513340791178,
+      "sourceOrdinal" : 129
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.545361500015,
+      "target" : 78976.521674124509,
+      "sourceOrdinal" : 129
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.553694958347,
+      "target" : 78976.530007457841,
+      "sourceOrdinal" : 130
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.562028291679,
+      "target" : 78976.538340791172,
+      "sourceOrdinal" : 130
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.570361541686,
+      "target" : 78976.546674124504,
+      "sourceOrdinal" : 131
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.578694875017,
+      "target" : 78976.555007457835,
+      "sourceOrdinal" : 131
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.587028208349,
+      "target" : 78976.563340791166,
+      "sourceOrdinal" : 132
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.595361500018,
+      "target" : 78976.571674124498,
+      "sourceOrdinal" : 132
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.603694791687,
+      "target" : 78976.580007457829,
+      "sourceOrdinal" : 133
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.612028125019,
+      "target" : 78976.588340791161,
+      "sourceOrdinal" : 133
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.620361291687,
+      "target" : 78976.596674124492,
+      "sourceOrdinal" : 134
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.628694625018,
+      "target" : 78976.605007457823,
+      "sourceOrdinal" : 134
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.637028000012,
+      "target" : 78976.613340791155,
+      "sourceOrdinal" : 135
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.645361291681,
+      "target" : 78976.621674124486,
+      "sourceOrdinal" : 135
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.653694625013,
+      "target" : 78976.630007457818,
+      "sourceOrdinal" : 136
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.662027916682,
+      "target" : 78976.638340791149,
+      "sourceOrdinal" : 136
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.670361250013,
+      "target" : 78976.64667412448,
+      "sourceOrdinal" : 137
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.678694625021,
+      "target" : 78976.655007457812,
+      "sourceOrdinal" : 137
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.687028041677,
+      "target" : 78976.663340791143,
+      "sourceOrdinal" : 138
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.695361333346,
+      "target" : 78976.671674124475,
+      "sourceOrdinal" : 138
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.703694708354,
+      "target" : 78976.680007457806,
+      "sourceOrdinal" : 139
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.712027791684,
+      "target" : 78976.688340791137,
+      "sourceOrdinal" : 139
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.720361000014,
+      "target" : 78976.696674124469,
+      "sourceOrdinal" : 140
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.728694541685,
+      "target" : 78976.7050074578,
+      "sourceOrdinal" : 140
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.737027750016,
+      "target" : 78976.713340791131,
+      "sourceOrdinal" : 141
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.745361041685,
+      "target" : 78976.721674124463,
+      "sourceOrdinal" : 141
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.753694583356,
+      "target" : 78976.730007457794,
+      "sourceOrdinal" : 142
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.762027833349,
+      "target" : 78976.738340791126,
+      "sourceOrdinal" : 142
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.770360916678,
+      "target" : 78976.746674124457,
+      "sourceOrdinal" : 143
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.778694416687,
+      "target" : 78976.755007457788,
+      "sourceOrdinal" : 143
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.787027541679,
+      "target" : 78976.76334079112,
+      "sourceOrdinal" : 144
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.795360750024,
+      "target" : 78976.771674124451,
+      "sourceOrdinal" : 144
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.803694125018,
+      "target" : 78976.780007457783,
+      "sourceOrdinal" : 145
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.812027458349,
+      "target" : 78976.788340791114,
+      "sourceOrdinal" : 145
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.820360666679,
+      "target" : 78976.796674124445,
+      "sourceOrdinal" : 146
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.828693958349,
+      "target" : 78976.805007457777,
+      "sourceOrdinal" : 146
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.83702729168,
+      "target" : 78976.813340791108,
+      "sourceOrdinal" : 147
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.845360583349,
+      "target" : 78976.82167412444,
+      "sourceOrdinal" : 147
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.853693958357,
+      "target" : 78976.830007457771,
+      "sourceOrdinal" : 148
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.862027458352,
+      "target" : 78976.838340791102,
+      "sourceOrdinal" : 148
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.87036062502,
+      "target" : 78976.846674124434,
+      "sourceOrdinal" : 149
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.878693958352,
+      "target" : 78976.855007457765,
+      "sourceOrdinal" : 149
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.88702712502,
+      "target" : 78976.863340791097,
+      "sourceOrdinal" : 150
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.895360500013,
+      "target" : 78976.871674124428,
+      "sourceOrdinal" : 150
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.903693791683,
+      "target" : 78976.880007457759,
+      "sourceOrdinal" : 151
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.912027333354,
+      "target" : 78976.888340791091,
+      "sourceOrdinal" : 151
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.920360458345,
+      "target" : 78976.896674124422,
+      "sourceOrdinal" : 152
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.928693750015,
+      "target" : 78976.905007457754,
+      "sourceOrdinal" : 152
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.937027083346,
+      "target" : 78976.913340791085,
+      "sourceOrdinal" : 153
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.945360375015,
+      "target" : 78976.921674124416,
+      "sourceOrdinal" : 153
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.953693750023,
+      "target" : 78976.930007457748,
+      "sourceOrdinal" : 154
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.962027208356,
+      "target" : 78976.938340791079,
+      "sourceOrdinal" : 154
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.970360291685,
+      "target" : 78976.94667412441,
+      "sourceOrdinal" : 155
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.978693750018,
+      "target" : 78976.955007457742,
+      "sourceOrdinal" : 155
+    },
+    {
+      "generated" : true,
+      "actual" : 78976.987026916686,
+      "target" : 78976.963340791073,
+      "sourceOrdinal" : 156
+    },
+    {
+      "generated" : false,
+      "actual" : 78976.995360291679,
+      "target" : 78976.971674124405,
+      "sourceOrdinal" : 156
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.00369370835,
+      "target" : 78976.980007457736,
+      "sourceOrdinal" : 157
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.012026833356,
+      "target" : 78976.988340791067,
+      "sourceOrdinal" : 157
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.02036012501,
+      "target" : 78976.996674124399,
+      "sourceOrdinal" : 158
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.028693375018,
+      "target" : 78977.00500745773,
+      "sourceOrdinal" : 158
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.037026750011,
+      "target" : 78977.013340791062,
+      "sourceOrdinal" : 159
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.04536004168,
+      "target" : 78977.021674124393,
+      "sourceOrdinal" : 159
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.053693541689,
+      "target" : 78977.030007457724,
+      "sourceOrdinal" : 160
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.062026666681,
+      "target" : 78977.038340791056,
+      "sourceOrdinal" : 160
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.070360000012,
+      "target" : 78977.046674124387,
+      "sourceOrdinal" : 161
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.078693333344,
+      "target" : 78977.055007457719,
+      "sourceOrdinal" : 161
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.087026625013,
+      "target" : 78977.06334079105,
+      "sourceOrdinal" : 162
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.095360083345,
+      "target" : 78977.071674124381,
+      "sourceOrdinal" : 162
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.103693166689,
+      "target" : 78977.080007457713,
+      "sourceOrdinal" : 163
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.112026541683,
+      "target" : 78977.088340791044,
+      "sourceOrdinal" : 163
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.120360000015,
+      "target" : 78977.096674124376,
+      "sourceOrdinal" : 164
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.128693125022,
+      "target" : 78977.105007457707,
+      "sourceOrdinal" : 164
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.137026416691,
+      "target" : 78977.113340791038,
+      "sourceOrdinal" : 165
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.145359583345,
+      "target" : 78977.12167412437,
+      "sourceOrdinal" : 165
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.153693041677,
+      "target" : 78977.130007457701,
+      "sourceOrdinal" : 166
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.162026375023,
+      "target" : 78977.138340791033,
+      "sourceOrdinal" : 166
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.170359583353,
+      "target" : 78977.146674124364,
+      "sourceOrdinal" : 167
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.178692916685,
+      "target" : 78977.155007457695,
+      "sourceOrdinal" : 167
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.187026166677,
+      "target" : 78977.163340791027,
+      "sourceOrdinal" : 168
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.195359500023,
+      "target" : 78977.171674124358,
+      "sourceOrdinal" : 168
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.203692791678,
+      "target" : 78977.180007457689,
+      "sourceOrdinal" : 169
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.212026083347,
+      "target" : 78977.188340791021,
+      "sourceOrdinal" : 169
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.220359375016,
+      "target" : 78977.196674124352,
+      "sourceOrdinal" : 170
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.228692666686,
+      "target" : 78977.205007457684,
+      "sourceOrdinal" : 170
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.237026083356,
+      "target" : 78977.213340791015,
+      "sourceOrdinal" : 171
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.245359333348,
+      "target" : 78977.221674124346,
+      "sourceOrdinal" : 171
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.253692708357,
+      "target" : 78977.230007457678,
+      "sourceOrdinal" : 172
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.262025916687,
+      "target" : 78977.238340791009,
+      "sourceOrdinal" : 172
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.270359208356,
+      "target" : 78977.246674124341,
+      "sourceOrdinal" : 173
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.278692541688,
+      "target" : 78977.255007457672,
+      "sourceOrdinal" : 173
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.287025875019,
+      "target" : 78977.263340791003,
+      "sourceOrdinal" : 174
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.295359166688,
+      "target" : 78977.271674124335,
+      "sourceOrdinal" : 174
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.30369250002,
+      "target" : 78977.280007457666,
+      "sourceOrdinal" : 175
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.312025791689,
+      "target" : 78977.288340790998,
+      "sourceOrdinal" : 175
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.32035912502,
+      "target" : 78977.296674124329,
+      "sourceOrdinal" : 176
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.32869241669,
+      "target" : 78977.30500745766,
+      "sourceOrdinal" : 176
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.337025708344,
+      "target" : 78977.313340790992,
+      "sourceOrdinal" : 177
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.345359000014,
+      "target" : 78977.321674124323,
+      "sourceOrdinal" : 177
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.353692375022,
+      "target" : 78977.330007457655,
+      "sourceOrdinal" : 178
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.362025666691,
+      "target" : 78977.338340790986,
+      "sourceOrdinal" : 178
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.370359000022,
+      "target" : 78977.346674124317,
+      "sourceOrdinal" : 179
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.378692291677,
+      "target" : 78977.355007457649,
+      "sourceOrdinal" : 179
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.387025541684,
+      "target" : 78977.36334079098,
+      "sourceOrdinal" : 180
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.395358916678,
+      "target" : 78977.371674124312,
+      "sourceOrdinal" : 180
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.403692291686,
+      "target" : 78977.380007457643,
+      "sourceOrdinal" : 181
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.412025541678,
+      "target" : 78977.388340790974,
+      "sourceOrdinal" : 181
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.420358833348,
+      "target" : 78977.396674124306,
+      "sourceOrdinal" : 182
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.428692000016,
+      "target" : 78977.405007457637,
+      "sourceOrdinal" : 182
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.437025458348,
+      "target" : 78977.413340790969,
+      "sourceOrdinal" : 183
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.445358666679,
+      "target" : 78977.4216741243,
+      "sourceOrdinal" : 183
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.453692000025,
+      "target" : 78977.430007457631,
+      "sourceOrdinal" : 184
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.462025291679,
+      "target" : 78977.438340790963,
+      "sourceOrdinal" : 184
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.470358541686,
+      "target" : 78977.446674124294,
+      "sourceOrdinal" : 185
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.478692000019,
+      "target" : 78977.455007457625,
+      "sourceOrdinal" : 185
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.487025291688,
+      "target" : 78977.463340790957,
+      "sourceOrdinal" : 186
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.495358666682,
+      "target" : 78977.471674124288,
+      "sourceOrdinal" : 186
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.503691958351,
+      "target" : 78977.48000745762,
+      "sourceOrdinal" : 187
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.512025083357,
+      "target" : 78977.488340790951,
+      "sourceOrdinal" : 187
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.520358541689,
+      "target" : 78977.496674124282,
+      "sourceOrdinal" : 188
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.528691833344,
+      "target" : 78977.505007457614,
+      "sourceOrdinal" : 188
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.53702516669,
+      "target" : 78977.513340790945,
+      "sourceOrdinal" : 189
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.545358458345,
+      "target" : 78977.521674124277,
+      "sourceOrdinal" : 189
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.553691875015,
+      "target" : 78977.530007457608,
+      "sourceOrdinal" : 190
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.562025125022,
+      "target" : 78977.538340790939,
+      "sourceOrdinal" : 190
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.570358416677,
+      "target" : 78977.546674124271,
+      "sourceOrdinal" : 191
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.578691708346,
+      "target" : 78977.555007457602,
+      "sourceOrdinal" : 191
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.587025000015,
+      "target" : 78977.563340790934,
+      "sourceOrdinal" : 192
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.595358333347,
+      "target" : 78977.571674124265,
+      "sourceOrdinal" : 192
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.603691750017,
+      "target" : 78977.580007457596,
+      "sourceOrdinal" : 193
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.612024958347,
+      "target" : 78977.588340790928,
+      "sourceOrdinal" : 193
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.620358250017,
+      "target" : 78977.596674124259,
+      "sourceOrdinal" : 194
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.628691750011,
+      "target" : 78977.605007457591,
+      "sourceOrdinal" : 194
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.637024833355,
+      "target" : 78977.613340790922,
+      "sourceOrdinal" : 195
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.645358208349,
+      "target" : 78977.621674124253,
+      "sourceOrdinal" : 195
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.653691500018,
+      "target" : 78977.630007457585,
+      "sourceOrdinal" : 196
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.662024791687,
+      "target" : 78977.638340790916,
+      "sourceOrdinal" : 196
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.670358208357,
+      "target" : 78977.646674124248,
+      "sourceOrdinal" : 197
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.678691333349,
+      "target" : 78977.655007457579,
+      "sourceOrdinal" : 197
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.687024916682,
+      "target" : 78977.66334079091,
+      "sourceOrdinal" : 198
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.695358000012,
+      "target" : 78977.671674124242,
+      "sourceOrdinal" : 198
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.703691291681,
+      "target" : 78977.680007457573,
+      "sourceOrdinal" : 199
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.712024625012,
+      "target" : 78977.688340790904,
+      "sourceOrdinal" : 199
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.720357958344,
+      "target" : 78977.696674124236,
+      "sourceOrdinal" : 200
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.728691125012,
+      "target" : 78977.705007457567,
+      "sourceOrdinal" : 200
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.737024541682,
+      "target" : 78977.713340790899,
+      "sourceOrdinal" : 201
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.745357833352,
+      "target" : 78977.72167412423,
+      "sourceOrdinal" : 201
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.753691125021,
+      "target" : 78977.730007457561,
+      "sourceOrdinal" : 202
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.762024666677,
+      "target" : 78977.738340790893,
+      "sourceOrdinal" : 202
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.770357750022,
+      "target" : 78977.746674124224,
+      "sourceOrdinal" : 203
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.778691041691,
+      "target" : 78977.755007457556,
+      "sourceOrdinal" : 203
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.787024416684,
+      "target" : 78977.763340790887,
+      "sourceOrdinal" : 204
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.795357583353,
+      "target" : 78977.771674124218,
+      "sourceOrdinal" : 204
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.803690875022,
+      "target" : 78977.78000745755,
+      "sourceOrdinal" : 205
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.812024250015,
+      "target" : 78977.788340790881,
+      "sourceOrdinal" : 205
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.820357625023,
+      "target" : 78977.796674124213,
+      "sourceOrdinal" : 206
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.828690958355,
+      "target" : 78977.805007457544,
+      "sourceOrdinal" : 206
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.837024125023,
+      "target" : 78977.813340790875,
+      "sourceOrdinal" : 207
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.845357375016,
+      "target" : 78977.821674124207,
+      "sourceOrdinal" : 207
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.853690750024,
+      "target" : 78977.830007457538,
+      "sourceOrdinal" : 208
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.862024000016,
+      "target" : 78977.83834079087,
+      "sourceOrdinal" : 208
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.870357375024,
+      "target" : 78977.846674124201,
+      "sourceOrdinal" : 209
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.878690625017,
+      "target" : 78977.855007457532,
+      "sourceOrdinal" : 209
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.887024000011,
+      "target" : 78977.863340790864,
+      "sourceOrdinal" : 210
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.895357250018,
+      "target" : 78977.871674124195,
+      "sourceOrdinal" : 210
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.90369050001,
+      "target" : 78977.880007457527,
+      "sourceOrdinal" : 211
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.912023875018,
+      "target" : 78977.888340790858,
+      "sourceOrdinal" : 211
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.920357125011,
+      "target" : 78977.896674124189,
+      "sourceOrdinal" : 212
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.928690500019,
+      "target" : 78977.905007457521,
+      "sourceOrdinal" : 212
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.93702383335,
+      "target" : 78977.913340790852,
+      "sourceOrdinal" : 213
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.945357083358,
+      "target" : 78977.921674124183,
+      "sourceOrdinal" : 213
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.953690458351,
+      "target" : 78977.930007457515,
+      "sourceOrdinal" : 214
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.962023708344,
+      "target" : 78977.938340790846,
+      "sourceOrdinal" : 214
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.970357000013,
+      "target" : 78977.946674124178,
+      "sourceOrdinal" : 215
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.978690291682,
+      "target" : 78977.955007457509,
+      "sourceOrdinal" : 215
+    },
+    {
+      "generated" : true,
+      "actual" : 78977.987023708352,
+      "target" : 78977.96334079084,
+      "sourceOrdinal" : 216
+    },
+    {
+      "generated" : false,
+      "actual" : 78977.995356958345,
+      "target" : 78977.971674124172,
+      "sourceOrdinal" : 216
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.003690250014,
+      "target" : 78977.980007457503,
+      "sourceOrdinal" : 217
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.012023583346,
+      "target" : 78977.988340790835,
+      "sourceOrdinal" : 217
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.020356875015,
+      "target" : 78977.996674124166,
+      "sourceOrdinal" : 218
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.028690166684,
+      "target" : 78978.005007457497,
+      "sourceOrdinal" : 218
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.037023458353,
+      "target" : 78978.013340790829,
+      "sourceOrdinal" : 219
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.045356750023,
+      "target" : 78978.02167412416,
+      "sourceOrdinal" : 219
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.053690041677,
+      "target" : 78978.030007457492,
+      "sourceOrdinal" : 220
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.062023416685,
+      "target" : 78978.038340790823,
+      "sourceOrdinal" : 220
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.070356708355,
+      "target" : 78978.046674124154,
+      "sourceOrdinal" : 221
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.078690000024,
+      "target" : 78978.055007457486,
+      "sourceOrdinal" : 221
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.087023291679,
+      "target" : 78978.063340790817,
+      "sourceOrdinal" : 222
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.095356750011,
+      "target" : 78978.071674124149,
+      "sourceOrdinal" : 222
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.103690208358,
+      "target" : 78978.08000745748,
+      "sourceOrdinal" : 223
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.112023333349,
+      "target" : 78978.088340790811,
+      "sourceOrdinal" : 223
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.120356666681,
+      "target" : 78978.096674124143,
+      "sourceOrdinal" : 224
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.128689916688,
+      "target" : 78978.105007457474,
+      "sourceOrdinal" : 224
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.137023166681,
+      "target" : 78978.113340790806,
+      "sourceOrdinal" : 225
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.145356500012,
+      "target" : 78978.121674124137,
+      "sourceOrdinal" : 225
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.153689833358,
+      "target" : 78978.130007457468,
+      "sourceOrdinal" : 226
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.162023166689,
+      "target" : 78978.1383407908,
+      "sourceOrdinal" : 226
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.170356458344,
+      "target" : 78978.146674124131,
+      "sourceOrdinal" : 227
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.17868979169,
+      "target" : 78978.155007457462,
+      "sourceOrdinal" : 227
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.187023125021,
+      "target" : 78978.163340790794,
+      "sourceOrdinal" : 228
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.195356416691,
+      "target" : 78978.171674124125,
+      "sourceOrdinal" : 228
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.203689916685,
+      "target" : 78978.180007457457,
+      "sourceOrdinal" : 229
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.212023208354,
+      "target" : 78978.188340790788,
+      "sourceOrdinal" : 229
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.220356333346,
+      "target" : 78978.196674124119,
+      "sourceOrdinal" : 230
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.228689666677,
+      "target" : 78978.205007457451,
+      "sourceOrdinal" : 230
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.237023125024,
+      "target" : 78978.213340790782,
+      "sourceOrdinal" : 231
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.245356250016,
+      "target" : 78978.221674124114,
+      "sourceOrdinal" : 231
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.253689583347,
+      "target" : 78978.230007457445,
+      "sourceOrdinal" : 232
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.262022875017,
+      "target" : 78978.238340790776,
+      "sourceOrdinal" : 232
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.270356083347,
+      "target" : 78978.246674124108,
+      "sourceOrdinal" : 233
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.278689625018,
+      "target" : 78978.255007457439,
+      "sourceOrdinal" : 233
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.287022833349,
+      "target" : 78978.263340790771,
+      "sourceOrdinal" : 234
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.295356125018,
+      "target" : 78978.271674124102,
+      "sourceOrdinal" : 234
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.30368937501,
+      "target" : 78978.280007457433,
+      "sourceOrdinal" : 235
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.312022708356,
+      "target" : 78978.288340790765,
+      "sourceOrdinal" : 235
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.320356000011,
+      "target" : 78978.296674124096,
+      "sourceOrdinal" : 236
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.328689333357,
+      "target" : 78978.305007457428,
+      "sourceOrdinal" : 236
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.337022625012,
+      "target" : 78978.313340790759,
+      "sourceOrdinal" : 237
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.345355916681,
+      "target" : 78978.32167412409,
+      "sourceOrdinal" : 237
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.35368920835,
+      "target" : 78978.330007457422,
+      "sourceOrdinal" : 238
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.362022583344,
+      "target" : 78978.338340790753,
+      "sourceOrdinal" : 238
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.370355833351,
+      "target" : 78978.346674124085,
+      "sourceOrdinal" : 239
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.378689083343,
+      "target" : 78978.355007457416,
+      "sourceOrdinal" : 239
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.387022458352,
+      "target" : 78978.363340790747,
+      "sourceOrdinal" : 240
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.395355750021,
+      "target" : 78978.371674124079,
+      "sourceOrdinal" : 240
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.40368904169,
+      "target" : 78978.38000745741,
+      "sourceOrdinal" : 241
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.412022416684,
+      "target" : 78978.388340790741,
+      "sourceOrdinal" : 241
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.420355750015,
+      "target" : 78978.396674124073,
+      "sourceOrdinal" : 242
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.428689041684,
+      "target" : 78978.405007457404,
+      "sourceOrdinal" : 242
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.437022250015,
+      "target" : 78978.413340790736,
+      "sourceOrdinal" : 243
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.445355500022,
+      "target" : 78978.421674124067,
+      "sourceOrdinal" : 243
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.453688916677,
+      "target" : 78978.430007457398,
+      "sourceOrdinal" : 244
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.462022291686,
+      "target" : 78978.43834079073,
+      "sourceOrdinal" : 244
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.470355458354,
+      "target" : 78978.446674124061,
+      "sourceOrdinal" : 245
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.478688708346,
+      "target" : 78978.455007457393,
+      "sourceOrdinal" : 245
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.487022166679,
+      "target" : 78978.463340790724,
+      "sourceOrdinal" : 246
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.49535550001,
+      "target" : 78978.471674124055,
+      "sourceOrdinal" : 246
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.503688708355,
+      "target" : 78978.480007457387,
+      "sourceOrdinal" : 247
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.512022000024,
+      "target" : 78978.488340790718,
+      "sourceOrdinal" : 247
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.520355291679,
+      "target" : 78978.49667412405,
+      "sourceOrdinal" : 248
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.528688541686,
+      "target" : 78978.505007457381,
+      "sourceOrdinal" : 248
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.53702191668,
+      "target" : 78978.513340790712,
+      "sourceOrdinal" : 249
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.545355250011,
+      "target" : 78978.521674124044,
+      "sourceOrdinal" : 249
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.55368854168,
+      "target" : 78978.530007457375,
+      "sourceOrdinal" : 250
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.562021875012,
+      "target" : 78978.538340790707,
+      "sourceOrdinal" : 250
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.570355125019,
+      "target" : 78978.546674124038,
+      "sourceOrdinal" : 251
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.57868845835,
+      "target" : 78978.555007457369,
+      "sourceOrdinal" : 251
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.587021833344,
+      "target" : 78978.563340790701,
+      "sourceOrdinal" : 252
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.595355125013,
+      "target" : 78978.571674124032,
+      "sourceOrdinal" : 252
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.60368837502,
+      "target" : 78978.580007457364,
+      "sourceOrdinal" : 253
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.612021750014,
+      "target" : 78978.588340790695,
+      "sourceOrdinal" : 253
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.620355000021,
+      "target" : 78978.596674124026,
+      "sourceOrdinal" : 254
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.628688375014,
+      "target" : 78978.605007457358,
+      "sourceOrdinal" : 254
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.637021666684,
+      "target" : 78978.613340790689,
+      "sourceOrdinal" : 255
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.645354958353,
+      "target" : 78978.621674124021,
+      "sourceOrdinal" : 255
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.653688291684,
+      "target" : 78978.630007457352,
+      "sourceOrdinal" : 256
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.662021625016,
+      "target" : 78978.638340790683,
+      "sourceOrdinal" : 256
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.670354916685,
+      "target" : 78978.646674124015,
+      "sourceOrdinal" : 257
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.678688375017,
+      "target" : 78978.655007457346,
+      "sourceOrdinal" : 257
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.687021750011,
+      "target" : 78978.663340790677,
+      "sourceOrdinal" : 258
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.695354833355,
+      "target" : 78978.671674124009,
+      "sourceOrdinal" : 258
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.703688166686,
+      "target" : 78978.68000745734,
+      "sourceOrdinal" : 259
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.712021666681,
+      "target" : 78978.688340790672,
+      "sourceOrdinal" : 259
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.72035475001,
+      "target" : 78978.696674124003,
+      "sourceOrdinal" : 260
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.72868804168,
+      "target" : 78978.705007457334,
+      "sourceOrdinal" : 260
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.737021500012,
+      "target" : 78978.713340790666,
+      "sourceOrdinal" : 261
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.74535466668,
+      "target" : 78978.721674123997,
+      "sourceOrdinal" : 261
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.753688000012,
+      "target" : 78978.730007457329,
+      "sourceOrdinal" : 262
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.762021250019,
+      "target" : 78978.73834079066,
+      "sourceOrdinal" : 262
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.77035458335,
+      "target" : 78978.746674123991,
+      "sourceOrdinal" : 263
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.778688041682,
+      "target" : 78978.755007457323,
+      "sourceOrdinal" : 263
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.787021208351,
+      "target" : 78978.763340790654,
+      "sourceOrdinal" : 264
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.795354708345,
+      "target" : 78978.771674123986,
+      "sourceOrdinal" : 264
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.803687791689,
+      "target" : 78978.780007457317,
+      "sourceOrdinal" : 265
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.812021333346,
+      "target" : 78978.788340790648,
+      "sourceOrdinal" : 265
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.82035441669,
+      "target" : 78978.79667412398,
+      "sourceOrdinal" : 266
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.828687750021,
+      "target" : 78978.805007457311,
+      "sourceOrdinal" : 266
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.837021041691,
+      "target" : 78978.813340790643,
+      "sourceOrdinal" : 267
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.845354375022,
+      "target" : 78978.821674123974,
+      "sourceOrdinal" : 267
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.853687625015,
+      "target" : 78978.830007457305,
+      "sourceOrdinal" : 268
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.862020958346,
+      "target" : 78978.838340790637,
+      "sourceOrdinal" : 268
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.870354291677,
+      "target" : 78978.846674123968,
+      "sourceOrdinal" : 269
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.878687583347,
+      "target" : 78978.8550074573,
+      "sourceOrdinal" : 269
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.887021041679,
+      "target" : 78978.863340790631,
+      "sourceOrdinal" : 270
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.895354416687,
+      "target" : 78978.871674123962,
+      "sourceOrdinal" : 270
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.903687500017,
+      "target" : 78978.880007457294,
+      "sourceOrdinal" : 271
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.912020833348,
+      "target" : 78978.888340790625,
+      "sourceOrdinal" : 271
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.920354166679,
+      "target" : 78978.896674123956,
+      "sourceOrdinal" : 272
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.928687333348,
+      "target" : 78978.905007457288,
+      "sourceOrdinal" : 272
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.937020625017,
+      "target" : 78978.913340790619,
+      "sourceOrdinal" : 273
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.945353916686,
+      "target" : 78978.921674123951,
+      "sourceOrdinal" : 273
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.953687333356,
+      "target" : 78978.930007457282,
+      "sourceOrdinal" : 274
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.962020583349,
+      "target" : 78978.938340790613,
+      "sourceOrdinal" : 274
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.970353958357,
+      "target" : 78978.946674123945,
+      "sourceOrdinal" : 275
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.97868720835,
+      "target" : 78978.955007457276,
+      "sourceOrdinal" : 275
+    },
+    {
+      "generated" : true,
+      "actual" : 78978.987020541681,
+      "target" : 78978.963340790608,
+      "sourceOrdinal" : 276
+    },
+    {
+      "generated" : false,
+      "actual" : 78978.995353875012,
+      "target" : 78978.971674123939,
+      "sourceOrdinal" : 276
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.003687166682,
+      "target" : 78978.98000745727,
+      "sourceOrdinal" : 277
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.012020458351,
+      "target" : 78978.988340790602,
+      "sourceOrdinal" : 277
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.020353708343,
+      "target" : 78978.996674123933,
+      "sourceOrdinal" : 278
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.028687083352,
+      "target" : 78979.005007457265,
+      "sourceOrdinal" : 278
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.037020416683,
+      "target" : 78979.013340790596,
+      "sourceOrdinal" : 279
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.045353625013,
+      "target" : 78979.021674123927,
+      "sourceOrdinal" : 279
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.053687000021,
+      "target" : 78979.030007457259,
+      "sourceOrdinal" : 280
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.062020375015,
+      "target" : 78979.03834079059,
+      "sourceOrdinal" : 280
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.070353708346,
+      "target" : 78979.046674123922,
+      "sourceOrdinal" : 281
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.078686875015,
+      "target" : 78979.055007457253,
+      "sourceOrdinal" : 281
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.087020166684,
+      "target" : 78979.063340790584,
+      "sourceOrdinal" : 282
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.095353458353,
+      "target" : 78979.071674123916,
+      "sourceOrdinal" : 282
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.103686750022,
+      "target" : 78979.080007457247,
+      "sourceOrdinal" : 283
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.112020083354,
+      "target" : 78979.088340790579,
+      "sourceOrdinal" : 283
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.120353416685,
+      "target" : 78979.09667412391,
+      "sourceOrdinal" : 284
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.128686708355,
+      "target" : 78979.105007457241,
+      "sourceOrdinal" : 284
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.137019958347,
+      "target" : 78979.113340790573,
+      "sourceOrdinal" : 285
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.145353333355,
+      "target" : 78979.121674123904,
+      "sourceOrdinal" : 285
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.153686875012,
+      "target" : 78979.130007457235,
+      "sourceOrdinal" : 286
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.162020083357,
+      "target" : 78979.138340790567,
+      "sourceOrdinal" : 286
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.170353375011,
+      "target" : 78979.146674123898,
+      "sourceOrdinal" : 287
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.178686500018,
+      "target" : 78979.15500745723,
+      "sourceOrdinal" : 287
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.187019833349,
+      "target" : 78979.163340790561,
+      "sourceOrdinal" : 288
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.195353333344,
+      "target" : 78979.171674123892,
+      "sourceOrdinal" : 288
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.20368645835,
+      "target" : 78979.180007457224,
+      "sourceOrdinal" : 289
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.212019750019,
+      "target" : 78979.188340790555,
+      "sourceOrdinal" : 289
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.220353041688,
+      "target" : 78979.196674123887,
+      "sourceOrdinal" : 290
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.228686333357,
+      "target" : 78979.205007457218,
+      "sourceOrdinal" : 290
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.237019708351,
+      "target" : 78979.213340790549,
+      "sourceOrdinal" : 291
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.24535300002,
+      "target" : 78979.221674123881,
+      "sourceOrdinal" : 291
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.253686250013,
+      "target" : 78979.230007457212,
+      "sourceOrdinal" : 292
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.262019583344,
+      "target" : 78979.238340790544,
+      "sourceOrdinal" : 292
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.270352875013,
+      "target" : 78979.246674123875,
+      "sourceOrdinal" : 293
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.278686208345,
+      "target" : 78979.255007457206,
+      "sourceOrdinal" : 293
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.287019625015,
+      "target" : 78979.263340790538,
+      "sourceOrdinal" : 294
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.295352833346,
+      "target" : 78979.271674123869,
+      "sourceOrdinal" : 294
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.303686125015,
+      "target" : 78979.280007457201,
+      "sourceOrdinal" : 295
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.312019458346,
+      "target" : 78979.288340790532,
+      "sourceOrdinal" : 295
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.320352750015,
+      "target" : 78979.296674123863,
+      "sourceOrdinal" : 296
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.328686041685,
+      "target" : 78979.305007457195,
+      "sourceOrdinal" : 296
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.337019333354,
+      "target" : 78979.313340790526,
+      "sourceOrdinal" : 297
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.345352625023,
+      "target" : 78979.321674123858,
+      "sourceOrdinal" : 297
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.353685958355,
+      "target" : 78979.330007457189,
+      "sourceOrdinal" : 298
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.362019333348,
+      "target" : 78979.33834079052,
+      "sourceOrdinal" : 298
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.370352625017,
+      "target" : 78979.346674123852,
+      "sourceOrdinal" : 299
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.378685916687,
+      "target" : 78979.355007457183,
+      "sourceOrdinal" : 299
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.387019208356,
+      "target" : 78979.363340790514,
+      "sourceOrdinal" : 300
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.395352583349,
+      "target" : 78979.371674123846,
+      "sourceOrdinal" : 300
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.40368579168,
+      "target" : 78979.380007457177,
+      "sourceOrdinal" : 301
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.412019125011,
+      "target" : 78979.388340790509,
+      "sourceOrdinal" : 301
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.420352541681,
+      "target" : 78979.39667412384,
+      "sourceOrdinal" : 302
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.428685750012,
+      "target" : 78979.405007457171,
+      "sourceOrdinal" : 302
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.437019208344,
+      "target" : 78979.413340790503,
+      "sourceOrdinal" : 303
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.445352375013,
+      "target" : 78979.421674123834,
+      "sourceOrdinal" : 303
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.453685666682,
+      "target" : 78979.430007457166,
+      "sourceOrdinal" : 304
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.462019000013,
+      "target" : 78979.438340790497,
+      "sourceOrdinal" : 304
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.470352375021,
+      "target" : 78979.446674123828,
+      "sourceOrdinal" : 305
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.478685583352,
+      "target" : 78979.45500745716,
+      "sourceOrdinal" : 305
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.487018916683,
+      "target" : 78979.463340790491,
+      "sourceOrdinal" : 306
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.49535216669,
+      "target" : 78979.471674123823,
+      "sourceOrdinal" : 306
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.503685458345,
+      "target" : 78979.480007457154,
+      "sourceOrdinal" : 307
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.512018875015,
+      "target" : 78979.488340790485,
+      "sourceOrdinal" : 307
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.520352083346,
+      "target" : 78979.496674123817,
+      "sourceOrdinal" : 308
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.528685375015,
+      "target" : 78979.505007457148,
+      "sourceOrdinal" : 308
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.537018708346,
+      "target" : 78979.51334079048,
+      "sourceOrdinal" : 309
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.545352000016,
+      "target" : 78979.521674123811,
+      "sourceOrdinal" : 309
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.553685333347,
+      "target" : 78979.530007457142,
+      "sourceOrdinal" : 310
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.562018625016,
+      "target" : 78979.538340790474,
+      "sourceOrdinal" : 310
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.570352125011,
+      "target" : 78979.546674123805,
+      "sourceOrdinal" : 311
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.578685541681,
+      "target" : 78979.555007457137,
+      "sourceOrdinal" : 311
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.587018666687,
+      "target" : 78979.563340790468,
+      "sourceOrdinal" : 312
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.595351958356,
+      "target" : 78979.571674123799,
+      "sourceOrdinal" : 312
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.603685208349,
+      "target" : 78979.580007457131,
+      "sourceOrdinal" : 313
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.612018458356,
+      "target" : 78979.588340790462,
+      "sourceOrdinal" : 313
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.62035183335,
+      "target" : 78979.596674123793,
+      "sourceOrdinal" : 314
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.628685083357,
+      "target" : 78979.605007457125,
+      "sourceOrdinal" : 314
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.637018416688,
+      "target" : 78979.613340790456,
+      "sourceOrdinal" : 315
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.645351833344,
+      "target" : 78979.621674123788,
+      "sourceOrdinal" : 315
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.65368495835,
+      "target" : 78979.630007457119,
+      "sourceOrdinal" : 316
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.662018333343,
+      "target" : 78979.63834079045,
+      "sourceOrdinal" : 316
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.670351708352,
+      "target" : 78979.646674123782,
+      "sourceOrdinal" : 317
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.67868487502,
+      "target" : 78979.655007457113,
+      "sourceOrdinal" : 317
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.68701829169,
+      "target" : 78979.663340790445,
+      "sourceOrdinal" : 318
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.695351666684,
+      "target" : 78979.671674123776,
+      "sourceOrdinal" : 318
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.703685000015,
+      "target" : 78979.680007457107,
+      "sourceOrdinal" : 319
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.712018166683,
+      "target" : 78979.688340790439,
+      "sourceOrdinal" : 319
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.720351541677,
+      "target" : 78979.69667412377,
+      "sourceOrdinal" : 320
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.728684875023,
+      "target" : 78979.705007457102,
+      "sourceOrdinal" : 320
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.737018250016,
+      "target" : 78979.713340790433,
+      "sourceOrdinal" : 321
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.745351541686,
+      "target" : 78979.721674123764,
+      "sourceOrdinal" : 321
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.753684708354,
+      "target" : 78979.730007457096,
+      "sourceOrdinal" : 322
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.762018125024,
+      "target" : 78979.738340790427,
+      "sourceOrdinal" : 322
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.770351458355,
+      "target" : 78979.746674123759,
+      "sourceOrdinal" : 323
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.77868475001,
+      "target" : 78979.75500745709,
+      "sourceOrdinal" : 323
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.787018083356,
+      "target" : 78979.763340790421,
+      "sourceOrdinal" : 324
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.795351333349,
+      "target" : 78979.771674123753,
+      "sourceOrdinal" : 324
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.803684583356,
+      "target" : 78979.780007457084,
+      "sourceOrdinal" : 325
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.81201787501,
+      "target" : 78979.788340790416,
+      "sourceOrdinal" : 325
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.82035116668,
+      "target" : 78979.796674123747,
+      "sourceOrdinal" : 326
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.828684458349,
+      "target" : 78979.805007457078,
+      "sourceOrdinal" : 326
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.837017750018,
+      "target" : 78979.81334079041,
+      "sourceOrdinal" : 327
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.845351041688,
+      "target" : 78979.821674123741,
+      "sourceOrdinal" : 327
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.853684375019,
+      "target" : 78979.830007457072,
+      "sourceOrdinal" : 328
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.862017666688,
+      "target" : 78979.838340790404,
+      "sourceOrdinal" : 328
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.870351041682,
+      "target" : 78979.846674123735,
+      "sourceOrdinal" : 329
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.878684291689,
+      "target" : 78979.855007457067,
+      "sourceOrdinal" : 329
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.88701762502,
+      "target" : 78979.863340790398,
+      "sourceOrdinal" : 330
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.895350875013,
+      "target" : 78979.871674123729,
+      "sourceOrdinal" : 330
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.903684291683,
+      "target" : 78979.880007457061,
+      "sourceOrdinal" : 331
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.912017666691,
+      "target" : 78979.888340790392,
+      "sourceOrdinal" : 331
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.920351125023,
+      "target" : 78979.896674123724,
+      "sourceOrdinal" : 332
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.928684291677,
+      "target" : 78979.905007457055,
+      "sourceOrdinal" : 332
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.937017583346,
+      "target" : 78979.913340790386,
+      "sourceOrdinal" : 333
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.945350791677,
+      "target" : 78979.921674123718,
+      "sourceOrdinal" : 333
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.953684166685,
+      "target" : 78979.930007457049,
+      "sourceOrdinal" : 334
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.962017375015,
+      "target" : 78979.938340790381,
+      "sourceOrdinal" : 334
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.970350708347,
+      "target" : 78979.946674123712,
+      "sourceOrdinal" : 335
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.978684125017,
+      "target" : 78979.955007457043,
+      "sourceOrdinal" : 335
+    },
+    {
+      "generated" : true,
+      "actual" : 78979.987017416686,
+      "target" : 78979.963340790375,
+      "sourceOrdinal" : 336
+    },
+    {
+      "generated" : false,
+      "actual" : 78979.995350625017,
+      "target" : 78979.971674123706,
+      "sourceOrdinal" : 336
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.003683916686,
+      "target" : 78979.980007457038,
+      "sourceOrdinal" : 337
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.01201729168,
+      "target" : 78979.988340790369,
+      "sourceOrdinal" : 337
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.020350541687,
+      "target" : 78979.9966741237,
+      "sourceOrdinal" : 338
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.02868391668,
+      "target" : 78980.005007457032,
+      "sourceOrdinal" : 338
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.037017250012,
+      "target" : 78980.013340790363,
+      "sourceOrdinal" : 339
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.045350791683,
+      "target" : 78980.021674123695,
+      "sourceOrdinal" : 339
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.053683875012,
+      "target" : 78980.030007457026,
+      "sourceOrdinal" : 340
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.062017166681,
+      "target" : 78980.038340790357,
+      "sourceOrdinal" : 340
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.070350375012,
+      "target" : 78980.046674123689,
+      "sourceOrdinal" : 341
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.07868375002,
+      "target" : 78980.05500745702,
+      "sourceOrdinal" : 341
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.087017083351,
+      "target" : 78980.063340790352,
+      "sourceOrdinal" : 342
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.095350416683,
+      "target" : 78980.071674123683,
+      "sourceOrdinal" : 342
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.103683708352,
+      "target" : 78980.080007457014,
+      "sourceOrdinal" : 343
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.11201687502,
+      "target" : 78980.088340790346,
+      "sourceOrdinal" : 343
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.120350291691,
+      "target" : 78980.096674123677,
+      "sourceOrdinal" : 344
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.128683833347,
+      "target" : 78980.105007457008,
+      "sourceOrdinal" : 344
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.137016958353,
+      "target" : 78980.11334079034,
+      "sourceOrdinal" : 345
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.145350208346,
+      "target" : 78980.121674123671,
+      "sourceOrdinal" : 345
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.153683500015,
+      "target" : 78980.130007457003,
+      "sourceOrdinal" : 346
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.162016750022,
+      "target" : 78980.138340790334,
+      "sourceOrdinal" : 346
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.170350166678,
+      "target" : 78980.146674123665,
+      "sourceOrdinal" : 347
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.178683416685,
+      "target" : 78980.155007456997,
+      "sourceOrdinal" : 347
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.187016666678,
+      "target" : 78980.163340790328,
+      "sourceOrdinal" : 348
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.195350083348,
+      "target" : 78980.17167412366,
+      "sourceOrdinal" : 348
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.203683375017,
+      "target" : 78980.180007456991,
+      "sourceOrdinal" : 349
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.212016708349,
+      "target" : 78980.188340790322,
+      "sourceOrdinal" : 349
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.220349875017,
+      "target" : 78980.196674123654,
+      "sourceOrdinal" : 350
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.228683291687,
+      "target" : 78980.205007456985,
+      "sourceOrdinal" : 350
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.237016500017,
+      "target" : 78980.213340790317,
+      "sourceOrdinal" : 351
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.245349791687,
+      "target" : 78980.221674123648,
+      "sourceOrdinal" : 351
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.253683250019,
+      "target" : 78980.230007456979,
+      "sourceOrdinal" : 352
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.262016541688,
+      "target" : 78980.238340790311,
+      "sourceOrdinal" : 352
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.270349833358,
+      "target" : 78980.246674123642,
+      "sourceOrdinal" : 353
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.278683125012,
+      "target" : 78980.255007456974,
+      "sourceOrdinal" : 353
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.287016333357,
+      "target" : 78980.263340790305,
+      "sourceOrdinal" : 354
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.295349708351,
+      "target" : 78980.271674123636,
+      "sourceOrdinal" : 354
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.303683083344,
+      "target" : 78980.280007456968,
+      "sourceOrdinal" : 355
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.312016375014,
+      "target" : 78980.288340790299,
+      "sourceOrdinal" : 355
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.320349833346,
+      "target" : 78980.296674123631,
+      "sourceOrdinal" : 356
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.328683125015,
+      "target" : 78980.305007456962,
+      "sourceOrdinal" : 356
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.337016291684,
+      "target" : 78980.313340790293,
+      "sourceOrdinal" : 357
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.345349583353,
+      "target" : 78980.321674123625,
+      "sourceOrdinal" : 357
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.353682875022,
+      "target" : 78980.330007456956,
+      "sourceOrdinal" : 358
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.362016291678,
+      "target" : 78980.338340790287,
+      "sourceOrdinal" : 358
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.370349458346,
+      "target" : 78980.346674123619,
+      "sourceOrdinal" : 359
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.378682833354,
+      "target" : 78980.35500745695,
+      "sourceOrdinal" : 359
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.387016291686,
+      "target" : 78980.363340790282,
+      "sourceOrdinal" : 360
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.395349416678,
+      "target" : 78980.371674123613,
+      "sourceOrdinal" : 360
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.403682750024,
+      "target" : 78980.380007456944,
+      "sourceOrdinal" : 361
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.412016125018,
+      "target" : 78980.388340790276,
+      "sourceOrdinal" : 361
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.42034937501,
+      "target" : 78980.396674123607,
+      "sourceOrdinal" : 362
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.428682666679,
+      "target" : 78980.405007456939,
+      "sourceOrdinal" : 362
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.437015958349,
+      "target" : 78980.41334079027,
+      "sourceOrdinal" : 363
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.445349166679,
+      "target" : 78980.421674123601,
+      "sourceOrdinal" : 363
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.453682625011,
+      "target" : 78980.430007456933,
+      "sourceOrdinal" : 364
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.462015833356,
+      "target" : 78980.438340790264,
+      "sourceOrdinal" : 364
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.470349125011,
+      "target" : 78980.446674123596,
+      "sourceOrdinal" : 365
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.47868241668,
+      "target" : 78980.455007456927,
+      "sourceOrdinal" : 365
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.48701570835,
+      "target" : 78980.463340790258,
+      "sourceOrdinal" : 366
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.495349083358,
+      "target" : 78980.47167412359,
+      "sourceOrdinal" : 366
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.50368233335,
+      "target" : 78980.480007456921,
+      "sourceOrdinal" : 367
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.512015666682,
+      "target" : 78980.488340790253,
+      "sourceOrdinal" : 367
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.520348916689,
+      "target" : 78980.496674123584,
+      "sourceOrdinal" : 368
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.52868225002,
+      "target" : 78980.505007456915,
+      "sourceOrdinal" : 368
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.537015541689,
+      "target" : 78980.513340790247,
+      "sourceOrdinal" : 369
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.545348875021,
+      "target" : 78980.521674123578,
+      "sourceOrdinal" : 369
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.553682208352,
+      "target" : 78980.53000745691,
+      "sourceOrdinal" : 370
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.562015458345,
+      "target" : 78980.538340790241,
+      "sourceOrdinal" : 370
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.570348750014,
+      "target" : 78980.546674123572,
+      "sourceOrdinal" : 371
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.578682125022,
+      "target" : 78980.555007456904,
+      "sourceOrdinal" : 371
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.587015583355,
+      "target" : 78980.563340790235,
+      "sourceOrdinal" : 372
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.595348833347,
+      "target" : 78980.571674123566,
+      "sourceOrdinal" : 372
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.603682083354,
+      "target" : 78980.580007456898,
+      "sourceOrdinal" : 373
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.612015333347,
+      "target" : 78980.588340790229,
+      "sourceOrdinal" : 373
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.620348791679,
+      "target" : 78980.596674123561,
+      "sourceOrdinal" : 374
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.628682041686,
+      "target" : 78980.605007456892,
+      "sourceOrdinal" : 374
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.637015250017,
+      "target" : 78980.613340790223,
+      "sourceOrdinal" : 375
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.64534862501,
+      "target" : 78980.621674123555,
+      "sourceOrdinal" : 375
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.653681958356,
+      "target" : 78980.630007456886,
+      "sourceOrdinal" : 376
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.662015208349,
+      "target" : 78980.638340790218,
+      "sourceOrdinal" : 376
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.670348458356,
+      "target" : 78980.646674123549,
+      "sourceOrdinal" : 377
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.678681916688,
+      "target" : 78980.65500745688,
+      "sourceOrdinal" : 377
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.68701504168,
+      "target" : 78980.663340790212,
+      "sourceOrdinal" : 378
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.695348500012,
+      "target" : 78980.671674123543,
+      "sourceOrdinal" : 378
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.703681791681,
+      "target" : 78980.680007456875,
+      "sourceOrdinal" : 379
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.712015125013,
+      "target" : 78980.688340790206,
+      "sourceOrdinal" : 379
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.72034837502,
+      "target" : 78980.696674123537,
+      "sourceOrdinal" : 380
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.728681833352,
+      "target" : 78980.705007456869,
+      "sourceOrdinal" : 380
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.737015000021,
+      "target" : 78980.7133407902,
+      "sourceOrdinal" : 381
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.745348375014,
+      "target" : 78980.721674123532,
+      "sourceOrdinal" : 381
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.753681708346,
+      "target" : 78980.730007456863,
+      "sourceOrdinal" : 382
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.762015208355,
+      "target" : 78980.738340790194,
+      "sourceOrdinal" : 382
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.770348083344,
+      "target" : 78980.746674123526,
+      "sourceOrdinal" : 383
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.778681541691,
+      "target" : 78980.755007456857,
+      "sourceOrdinal" : 383
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.787014750022,
+      "target" : 78980.763340790189,
+      "sourceOrdinal" : 384
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.795348375017,
+      "target" : 78980.77167412352,
+      "sourceOrdinal" : 384
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.803681625024,
+      "target" : 78980.780007456851,
+      "sourceOrdinal" : 385
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.812014750016,
+      "target" : 78980.788340790183,
+      "sourceOrdinal" : 385
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.820348041685,
+      "target" : 78980.796674123514,
+      "sourceOrdinal" : 386
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.82868154168,
+      "target" : 78980.805007456845,
+      "sourceOrdinal" : 386
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.837014708348,
+      "target" : 78980.813340790177,
+      "sourceOrdinal" : 387
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.845347875016,
+      "target" : 78980.821674123508,
+      "sourceOrdinal" : 387
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.853681166685,
+      "target" : 78980.83000745684,
+      "sourceOrdinal" : 388
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.862014541679,
+      "target" : 78980.838340790171,
+      "sourceOrdinal" : 388
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.87034787501,
+      "target" : 78980.846674123502,
+      "sourceOrdinal" : 389
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.878681125017,
+      "target" : 78980.855007456834,
+      "sourceOrdinal" : 389
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.887014500011,
+      "target" : 78980.863340790165,
+      "sourceOrdinal" : 390
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.895347708356,
+      "target" : 78980.871674123497,
+      "sourceOrdinal" : 390
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.903681333351,
+      "target" : 78980.880007456828,
+      "sourceOrdinal" : 391
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.91201450002,
+      "target" : 78980.888340790159,
+      "sourceOrdinal" : 391
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.92034770835,
+      "target" : 78980.896674123491,
+      "sourceOrdinal" : 392
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.928681000019,
+      "target" : 78980.905007456822,
+      "sourceOrdinal" : 392
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.937014375013,
+      "target" : 78980.913340790154,
+      "sourceOrdinal" : 393
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.945347875022,
+      "target" : 78980.921674123485,
+      "sourceOrdinal" : 393
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.953681000014,
+      "target" : 78980.930007456816,
+      "sourceOrdinal" : 394
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.962014208344,
+      "target" : 78980.938340790148,
+      "sourceOrdinal" : 394
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.970347583352,
+      "target" : 78980.946674123479,
+      "sourceOrdinal" : 395
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.97868075002,
+      "target" : 78980.955007456811,
+      "sourceOrdinal" : 395
+    },
+    {
+      "generated" : true,
+      "actual" : 78980.987014166691,
+      "target" : 78980.963340790142,
+      "sourceOrdinal" : 396
+    },
+    {
+      "generated" : false,
+      "actual" : 78980.995347583346,
+      "target" : 78980.971674123473,
+      "sourceOrdinal" : 396
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.003680791677,
+      "target" : 78980.980007456805,
+      "sourceOrdinal" : 397
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.012014041684,
+      "target" : 78980.988340790136,
+      "sourceOrdinal" : 397
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.020347333353,
+      "target" : 78980.996674123468,
+      "sourceOrdinal" : 398
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.028680666685,
+      "target" : 78981.005007456799,
+      "sourceOrdinal" : 398
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.037014000016,
+      "target" : 78981.01334079013,
+      "sourceOrdinal" : 399
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.045347250023,
+      "target" : 78981.021674123462,
+      "sourceOrdinal" : 399
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.053680541678,
+      "target" : 78981.030007456793,
+      "sourceOrdinal" : 400
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.062013875024,
+      "target" : 78981.038340790124,
+      "sourceOrdinal" : 400
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.070347208355,
+      "target" : 78981.046674123456,
+      "sourceOrdinal" : 401
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.078680458348,
+      "target" : 78981.055007456787,
+      "sourceOrdinal" : 401
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.087013791679,
+      "target" : 78981.063340790119,
+      "sourceOrdinal" : 402
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.09534712501,
+      "target" : 78981.07167412345,
+      "sourceOrdinal" : 402
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.103680375018,
+      "target" : 78981.080007456781,
+      "sourceOrdinal" : 403
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.112013791688,
+      "target" : 78981.088340790113,
+      "sourceOrdinal" : 403
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.120347083357,
+      "target" : 78981.096674123444,
+      "sourceOrdinal" : 404
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.12868033335,
+      "target" : 78981.105007456776,
+      "sourceOrdinal" : 404
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.137013666681,
+      "target" : 78981.113340790107,
+      "sourceOrdinal" : 405
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.145347000012,
+      "target" : 78981.121674123438,
+      "sourceOrdinal" : 405
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.153680333344,
+      "target" : 78981.13000745677,
+      "sourceOrdinal" : 406
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.162013625013,
+      "target" : 78981.138340790101,
+      "sourceOrdinal" : 406
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.170346916682,
+      "target" : 78981.146674123433,
+      "sourceOrdinal" : 407
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.178680208352,
+      "target" : 78981.155007456764,
+      "sourceOrdinal" : 407
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.187013541683,
+      "target" : 78981.163340790095,
+      "sourceOrdinal" : 408
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.195346833352,
+      "target" : 78981.171674123427,
+      "sourceOrdinal" : 408
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.203680083345,
+      "target" : 78981.180007456758,
+      "sourceOrdinal" : 409
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.212013416691,
+      "target" : 78981.18834079009,
+      "sourceOrdinal" : 409
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.220346708345,
+      "target" : 78981.196674123421,
+      "sourceOrdinal" : 410
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.228680041677,
+      "target" : 78981.205007456752,
+      "sourceOrdinal" : 410
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.237013375023,
+      "target" : 78981.213340790084,
+      "sourceOrdinal" : 411
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.245346625015,
+      "target" : 78981.221674123415,
+      "sourceOrdinal" : 411
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.253679958347,
+      "target" : 78981.230007456747,
+      "sourceOrdinal" : 412
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.262013333355,
+      "target" : 78981.238340790078,
+      "sourceOrdinal" : 412
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.270346541685,
+      "target" : 78981.246674123409,
+      "sourceOrdinal" : 413
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.278679916679,
+      "target" : 78981.255007456741,
+      "sourceOrdinal" : 413
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.287013333349,
+      "target" : 78981.263340790072,
+      "sourceOrdinal" : 414
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.295346625018,
+      "target" : 78981.271674123403,
+      "sourceOrdinal" : 414
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.303679875011,
+      "target" : 78981.280007456735,
+      "sourceOrdinal" : 415
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.312013208357,
+      "target" : 78981.288340790066,
+      "sourceOrdinal" : 415
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.320346416687,
+      "target" : 78981.296674123398,
+      "sourceOrdinal" : 416
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.328679791681,
+      "target" : 78981.305007456729,
+      "sourceOrdinal" : 416
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.337013375014,
+      "target" : 78981.31334079006,
+      "sourceOrdinal" : 417
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.345346333357,
+      "target" : 78981.321674123392,
+      "sourceOrdinal" : 417
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.353679750013,
+      "target" : 78981.330007456723,
+      "sourceOrdinal" : 418
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.362013041682,
+      "target" : 78981.338340790055,
+      "sourceOrdinal" : 418
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.370346333351,
+      "target" : 78981.346674123386,
+      "sourceOrdinal" : 419
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.378679666683,
+      "target" : 78981.355007456717,
+      "sourceOrdinal" : 419
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.387013083353,
+      "target" : 78981.363340790049,
+      "sourceOrdinal" : 420
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.39534612502,
+      "target" : 78981.37167412338,
+      "sourceOrdinal" : 420
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.403679708354,
+      "target" : 78981.380007456712,
+      "sourceOrdinal" : 421
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.412012875022,
+      "target" : 78981.388340790043,
+      "sourceOrdinal" : 421
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.420346291678,
+      "target" : 78981.396674123374,
+      "sourceOrdinal" : 422
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.428679625024,
+      "target" : 78981.405007456706,
+      "sourceOrdinal" : 422
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.437012791677,
+      "target" : 78981.413340790037,
+      "sourceOrdinal" : 423
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.445346083347,
+      "target" : 78981.421674123369,
+      "sourceOrdinal" : 423
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.453679375016,
+      "target" : 78981.4300074567,
+      "sourceOrdinal" : 424
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.46201287501,
+      "target" : 78981.438340790031,
+      "sourceOrdinal" : 424
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.47034616668,
+      "target" : 78981.446674123363,
+      "sourceOrdinal" : 425
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.478679333348,
+      "target" : 78981.455007456694,
+      "sourceOrdinal" : 425
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.487012833357,
+      "target" : 78981.463340790026,
+      "sourceOrdinal" : 426
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.495345958348,
+      "target" : 78981.471674123357,
+      "sourceOrdinal" : 426
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.503679208356,
+      "target" : 78981.480007456688,
+      "sourceOrdinal" : 427
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.512012750012,
+      "target" : 78981.48834079002,
+      "sourceOrdinal" : 427
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.520345875018,
+      "target" : 78981.496674123351,
+      "sourceOrdinal" : 428
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.528679291689,
+      "target" : 78981.505007456683,
+      "sourceOrdinal" : 428
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.537012500019,
+      "target" : 78981.513340790014,
+      "sourceOrdinal" : 429
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.545346000014,
+      "target" : 78981.521674123345,
+      "sourceOrdinal" : 429
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.55367912502,
+      "target" : 78981.530007456677,
+      "sourceOrdinal" : 430
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.562012416689,
+      "target" : 78981.538340790008,
+      "sourceOrdinal" : 430
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.570345708344,
+      "target" : 78981.546674123339,
+      "sourceOrdinal" : 431
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.57867904169,
+      "target" : 78981.555007456671,
+      "sourceOrdinal" : 431
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.587012291682,
+      "target" : 78981.563340790002,
+      "sourceOrdinal" : 432
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.595345625014,
+      "target" : 78981.571674123334,
+      "sourceOrdinal" : 432
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.603679125023,
+      "target" : 78981.580007456665,
+      "sourceOrdinal" : 433
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.612012208352,
+      "target" : 78981.588340789996,
+      "sourceOrdinal" : 433
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.620345583346,
+      "target" : 78981.596674123328,
+      "sourceOrdinal" : 434
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.628678958354,
+      "target" : 78981.605007456659,
+      "sourceOrdinal" : 434
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.637012166684,
+      "target" : 78981.613340789991,
+      "sourceOrdinal" : 435
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.645345333352,
+      "target" : 78981.621674123322,
+      "sourceOrdinal" : 435
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.653678750023,
+      "target" : 78981.630007456653,
+      "sourceOrdinal" : 436
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.662012125016,
+      "target" : 78981.638340789985,
+      "sourceOrdinal" : 436
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.670345250022,
+      "target" : 78981.646674123316,
+      "sourceOrdinal" : 437
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.678678708355,
+      "target" : 78981.655007456648,
+      "sourceOrdinal" : 437
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.687011875023,
+      "target" : 78981.663340789979,
+      "sourceOrdinal" : 438
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.695345291679,
+      "target" : 78981.67167412331,
+      "sourceOrdinal" : 438
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.703678875012,
+      "target" : 78981.680007456642,
+      "sourceOrdinal" : 439
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.712012083357,
+      "target" : 78981.688340789973,
+      "sourceOrdinal" : 439
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.720345250011,
+      "target" : 78981.696674123305,
+      "sourceOrdinal" : 440
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.72867854168,
+      "target" : 78981.705007456636,
+      "sourceOrdinal" : 440
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.737011875011,
+      "target" : 78981.713340789967,
+      "sourceOrdinal" : 441
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.745345166681,
+      "target" : 78981.721674123299,
+      "sourceOrdinal" : 441
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.753678500012,
+      "target" : 78981.73000745663,
+      "sourceOrdinal" : 442
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.762011791681,
+      "target" : 78981.738340789962,
+      "sourceOrdinal" : 442
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.770345083351,
+      "target" : 78981.746674123293,
+      "sourceOrdinal" : 443
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.77867837502,
+      "target" : 78981.755007456624,
+      "sourceOrdinal" : 443
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.787011708351,
+      "target" : 78981.763340789956,
+      "sourceOrdinal" : 444
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.79534487502,
+      "target" : 78981.771674123287,
+      "sourceOrdinal" : 444
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.803678333352,
+      "target" : 78981.780007456618,
+      "sourceOrdinal" : 445
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.812011625021,
+      "target" : 78981.78834078995,
+      "sourceOrdinal" : 445
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.82034491669,
+      "target" : 78981.796674123281,
+      "sourceOrdinal" : 446
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.828678208345,
+      "target" : 78981.805007456613,
+      "sourceOrdinal" : 446
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.837011833355,
+      "target" : 78981.813340789944,
+      "sourceOrdinal" : 447
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.845344833346,
+      "target" : 78981.821674123275,
+      "sourceOrdinal" : 447
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.853678291678,
+      "target" : 78981.830007456607,
+      "sourceOrdinal" : 448
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.862011333345,
+      "target" : 78981.838340789938,
+      "sourceOrdinal" : 448
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.870344750016,
+      "target" : 78981.84667412327,
+      "sourceOrdinal" : 449
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.878678083347,
+      "target" : 78981.855007456601,
+      "sourceOrdinal" : 449
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.887011375016,
+      "target" : 78981.863340789932,
+      "sourceOrdinal" : 450
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.895344833349,
+      "target" : 78981.871674123264,
+      "sourceOrdinal" : 450
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.903677833354,
+      "target" : 78981.880007456595,
+      "sourceOrdinal" : 451
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.912011500011,
+      "target" : 78981.888340789927,
+      "sourceOrdinal" : 451
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.920344500017,
+      "target" : 78981.896674123258,
+      "sourceOrdinal" : 452
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.928677916687,
+      "target" : 78981.905007456589,
+      "sourceOrdinal" : 452
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.937011208356,
+      "target" : 78981.913340789921,
+      "sourceOrdinal" : 453
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.945344500011,
+      "target" : 78981.921674123252,
+      "sourceOrdinal" : 453
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.95367779168,
+      "target" : 78981.930007456584,
+      "sourceOrdinal" : 454
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.962011375013,
+      "target" : 78981.938340789915,
+      "sourceOrdinal" : 454
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.970344458357,
+      "target" : 78981.946674123246,
+      "sourceOrdinal" : 455
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.978677750012,
+      "target" : 78981.955007456578,
+      "sourceOrdinal" : 455
+    },
+    {
+      "generated" : true,
+      "actual" : 78981.987011083344,
+      "target" : 78981.963340789909,
+      "sourceOrdinal" : 456
+    },
+    {
+      "generated" : false,
+      "actual" : 78981.995344375013,
+      "target" : 78981.971674123241,
+      "sourceOrdinal" : 456
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.003677750021,
+      "target" : 78981.980007456572,
+      "sourceOrdinal" : 457
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.012011000013,
+      "target" : 78981.988340789903,
+      "sourceOrdinal" : 457
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.020344250021,
+      "target" : 78981.996674123235,
+      "sourceOrdinal" : 458
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.028677583352,
+      "target" : 78982.005007456566,
+      "sourceOrdinal" : 458
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.037010958345,
+      "target" : 78982.013340789897,
+      "sourceOrdinal" : 459
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.045344250015,
+      "target" : 78982.021674123229,
+      "sourceOrdinal" : 459
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.053677500022,
+      "target" : 78982.03000745656,
+      "sourceOrdinal" : 460
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.062010833353,
+      "target" : 78982.038340789892,
+      "sourceOrdinal" : 460
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.070344083346,
+      "target" : 78982.046674123223,
+      "sourceOrdinal" : 461
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.078677375015,
+      "target" : 78982.055007456554,
+      "sourceOrdinal" : 461
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.087010958348,
+      "target" : 78982.063340789886,
+      "sourceOrdinal" : 462
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.095344041678,
+      "target" : 78982.071674123217,
+      "sourceOrdinal" : 462
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.103677291685,
+      "target" : 78982.080007456549,
+      "sourceOrdinal" : 463
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.112010666679,
+      "target" : 78982.08834078988,
+      "sourceOrdinal" : 463
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.120343916686,
+      "target" : 78982.096674123211,
+      "sourceOrdinal" : 464
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.128677208355,
+      "target" : 78982.105007456543,
+      "sourceOrdinal" : 464
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.137010750012,
+      "target" : 78982.113340789874,
+      "sourceOrdinal" : 465
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.145343875018,
+      "target" : 78982.121674123206,
+      "sourceOrdinal" : 465
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.153677166687,
+      "target" : 78982.130007456537,
+      "sourceOrdinal" : 466
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.162010625019,
+      "target" : 78982.138340789868,
+      "sourceOrdinal" : 466
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.17034383335,
+      "target" : 78982.1466741232,
+      "sourceOrdinal" : 467
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.178677375021,
+      "target" : 78982.155007456531,
+      "sourceOrdinal" : 467
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.187010375012,
+      "target" : 78982.163340789863,
+      "sourceOrdinal" : 468
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.195343708358,
+      "target" : 78982.171674123194,
+      "sourceOrdinal" : 468
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.203676916688,
+      "target" : 78982.180007456525,
+      "sourceOrdinal" : 469
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.21201037502,
+      "target" : 78982.188340789857,
+      "sourceOrdinal" : 469
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.220343625013,
+      "target" : 78982.196674123188,
+      "sourceOrdinal" : 470
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.228676916682,
+      "target" : 78982.20500745652,
+      "sourceOrdinal" : 470
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.237010375015,
+      "target" : 78982.213340789851,
+      "sourceOrdinal" : 471
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.245343583345,
+      "target" : 78982.221674123182,
+      "sourceOrdinal" : 471
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.253676875014,
+      "target" : 78982.230007456514,
+      "sourceOrdinal" : 472
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.262010375023,
+      "target" : 78982.238340789845,
+      "sourceOrdinal" : 472
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.270343458353,
+      "target" : 78982.246674123176,
+      "sourceOrdinal" : 473
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.278676791684,
+      "target" : 78982.255007456508,
+      "sourceOrdinal" : 473
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.287010250016,
+      "target" : 78982.263340789839,
+      "sourceOrdinal" : 474
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.295343416685,
+      "target" : 78982.271674123171,
+      "sourceOrdinal" : 474
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.303676708354,
+      "target" : 78982.280007456502,
+      "sourceOrdinal" : 475
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.312010000023,
+      "target" : 78982.288340789833,
+      "sourceOrdinal" : 475
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.320343291678,
+      "target" : 78982.296674123165,
+      "sourceOrdinal" : 476
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.328676625024,
+      "target" : 78982.305007456496,
+      "sourceOrdinal" : 476
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.337009958355,
+      "target" : 78982.313340789828,
+      "sourceOrdinal" : 477
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.345343250025,
+      "target" : 78982.321674123159,
+      "sourceOrdinal" : 477
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.353676541679,
+      "target" : 78982.33000745649,
+      "sourceOrdinal" : 478
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.362009875011,
+      "target" : 78982.338340789822,
+      "sourceOrdinal" : 478
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.370343250019,
+      "target" : 78982.346674123153,
+      "sourceOrdinal" : 479
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.378676500011,
+      "target" : 78982.355007456485,
+      "sourceOrdinal" : 479
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.387010041683,
+      "target" : 78982.363340789816,
+      "sourceOrdinal" : 480
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.395343125012,
+      "target" : 78982.371674123147,
+      "sourceOrdinal" : 480
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.403676416681,
+      "target" : 78982.380007456479,
+      "sourceOrdinal" : 481
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.412009625012,
+      "target" : 78982.38834078981,
+      "sourceOrdinal" : 481
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.420342958358,
+      "target" : 78982.396674123142,
+      "sourceOrdinal" : 482
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.428676250012,
+      "target" : 78982.405007456473,
+      "sourceOrdinal" : 482
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.437009500019,
+      "target" : 78982.413340789804,
+      "sourceOrdinal" : 483
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.445342875013,
+      "target" : 78982.421674123136,
+      "sourceOrdinal" : 483
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.45367612502,
+      "target" : 78982.430007456467,
+      "sourceOrdinal" : 484
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.462009500014,
+      "target" : 78982.438340789799,
+      "sourceOrdinal" : 484
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.470342791683,
+      "target" : 78982.44667412313,
+      "sourceOrdinal" : 485
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.47867604169,
+      "target" : 78982.455007456461,
+      "sourceOrdinal" : 485
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.487009375021,
+      "target" : 78982.463340789793,
+      "sourceOrdinal" : 486
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.495342666691,
+      "target" : 78982.471674123124,
+      "sourceOrdinal" : 486
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.503675958345,
+      "target" : 78982.480007456455,
+      "sourceOrdinal" : 487
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.512009291677,
+      "target" : 78982.488340789787,
+      "sourceOrdinal" : 487
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.520342583346,
+      "target" : 78982.496674123118,
+      "sourceOrdinal" : 488
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.528676166679,
+      "target" : 78982.50500745645,
+      "sourceOrdinal" : 488
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.537009375024,
+      "target" : 78982.513340789781,
+      "sourceOrdinal" : 489
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.545342541678,
+      "target" : 78982.521674123112,
+      "sourceOrdinal" : 489
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.553675916686,
+      "target" : 78982.530007456444,
+      "sourceOrdinal" : 490
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.562009125017,
+      "target" : 78982.538340789775,
+      "sourceOrdinal" : 490
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.570342541687,
+      "target" : 78982.546674123107,
+      "sourceOrdinal" : 491
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.578675875018,
+      "target" : 78982.555007456438,
+      "sourceOrdinal" : 491
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.58700920835,
+      "target" : 78982.563340789769,
+      "sourceOrdinal" : 492
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.595342666682,
+      "target" : 78982.571674123101,
+      "sourceOrdinal" : 492
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.603675791688,
+      "target" : 78982.580007456432,
+      "sourceOrdinal" : 493
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.612009041681,
+      "target" : 78982.588340789764,
+      "sourceOrdinal" : 493
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.62034233335,
+      "target" : 78982.596674123095,
+      "sourceOrdinal" : 494
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.628675625019,
+      "target" : 78982.605007456426,
+      "sourceOrdinal" : 494
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.637008958351,
+      "target" : 78982.613340789758,
+      "sourceOrdinal" : 495
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.64534225002,
+      "target" : 78982.621674123089,
+      "sourceOrdinal" : 495
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.653675625013,
+      "target" : 78982.630007456421,
+      "sourceOrdinal" : 496
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.662009125022,
+      "target" : 78982.638340789752,
+      "sourceOrdinal" : 496
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.670342208352,
+      "target" : 78982.646674123083,
+      "sourceOrdinal" : 497
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.678675500021,
+      "target" : 78982.655007456415,
+      "sourceOrdinal" : 497
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.687008833353,
+      "target" : 78982.663340789746,
+      "sourceOrdinal" : 498
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.695342041683,
+      "target" : 78982.671674123078,
+      "sourceOrdinal" : 498
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.703675333352,
+      "target" : 78982.680007456409,
+      "sourceOrdinal" : 499
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.712008666684,
+      "target" : 78982.68834078974,
+      "sourceOrdinal" : 499
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.720341916691,
+      "target" : 78982.696674123072,
+      "sourceOrdinal" : 500
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.728675208346,
+      "target" : 78982.705007456403,
+      "sourceOrdinal" : 500
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.737008625016,
+      "target" : 78982.713340789735,
+      "sourceOrdinal" : 501
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.745341916685,
+      "target" : 78982.721674123066,
+      "sourceOrdinal" : 501
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.753675291679,
+      "target" : 78982.730007456397,
+      "sourceOrdinal" : 502
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.762008458347,
+      "target" : 78982.738340789729,
+      "sourceOrdinal" : 502
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.770341750016,
+      "target" : 78982.74667412306,
+      "sourceOrdinal" : 503
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.778675250011,
+      "target" : 78982.755007456391,
+      "sourceOrdinal" : 503
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.78700875002,
+      "target" : 78982.763340789723,
+      "sourceOrdinal" : 504
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.795341875011,
+      "target" : 78982.771674123054,
+      "sourceOrdinal" : 504
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.803675000017,
+      "target" : 78982.780007456386,
+      "sourceOrdinal" : 505
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.812008291687,
+      "target" : 78982.788340789717,
+      "sourceOrdinal" : 505
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.820341625018,
+      "target" : 78982.796674123048,
+      "sourceOrdinal" : 506
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.82867508335,
+      "target" : 78982.80500745638,
+      "sourceOrdinal" : 506
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.837008458344,
+      "target" : 78982.813340789711,
+      "sourceOrdinal" : 507
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.845341750013,
+      "target" : 78982.821674123043,
+      "sourceOrdinal" : 507
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.853675083345,
+      "target" : 78982.830007456374,
+      "sourceOrdinal" : 508
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.862008416691,
+      "target" : 78982.838340789705,
+      "sourceOrdinal" : 508
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.870341833346,
+      "target" : 78982.846674123037,
+      "sourceOrdinal" : 509
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.878675041691,
+      "target" : 78982.855007456368,
+      "sourceOrdinal" : 509
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.887008083344,
+      "target" : 78982.8633407897,
+      "sourceOrdinal" : 510
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.895341500014,
+      "target" : 78982.871674123031,
+      "sourceOrdinal" : 510
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.903674708345,
+      "target" : 78982.880007456362,
+      "sourceOrdinal" : 511
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.912008041691,
+      "target" : 78982.888340789694,
+      "sourceOrdinal" : 511
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.920341333345,
+      "target" : 78982.896674123025,
+      "sourceOrdinal" : 512
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.928674625015,
+      "target" : 78982.905007456357,
+      "sourceOrdinal" : 512
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.937007958346,
+      "target" : 78982.913340789688,
+      "sourceOrdinal" : 513
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.945341250015,
+      "target" : 78982.921674123019,
+      "sourceOrdinal" : 513
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.953674541684,
+      "target" : 78982.930007456351,
+      "sourceOrdinal" : 514
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.962007875016,
+      "target" : 78982.938340789682,
+      "sourceOrdinal" : 514
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.970341166685,
+      "target" : 78982.946674123014,
+      "sourceOrdinal" : 515
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.978674500016,
+      "target" : 78982.955007456345,
+      "sourceOrdinal" : 515
+    },
+    {
+      "generated" : true,
+      "actual" : 78982.987007791686,
+      "target" : 78982.963340789676,
+      "sourceOrdinal" : 516
+    },
+    {
+      "generated" : false,
+      "actual" : 78982.995341125017,
+      "target" : 78982.971674123008,
+      "sourceOrdinal" : 516
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.003674458349,
+      "target" : 78982.980007456339,
+      "sourceOrdinal" : 517
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.012007708356,
+      "target" : 78982.98834078967,
+      "sourceOrdinal" : 517
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.020341041687,
+      "target" : 78982.996674123002,
+      "sourceOrdinal" : 518
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.028674375018,
+      "target" : 78983.005007456333,
+      "sourceOrdinal" : 518
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.037007666688,
+      "target" : 78983.013340789665,
+      "sourceOrdinal" : 519
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.04534091668,
+      "target" : 78983.021674122996,
+      "sourceOrdinal" : 519
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.053674250012,
+      "target" : 78983.030007456327,
+      "sourceOrdinal" : 520
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.062007583358,
+      "target" : 78983.038340789659,
+      "sourceOrdinal" : 520
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.070340875012,
+      "target" : 78983.04667412299,
+      "sourceOrdinal" : 521
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.078674166682,
+      "target" : 78983.055007456322,
+      "sourceOrdinal" : 521
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.087007500013,
+      "target" : 78983.063340789653,
+      "sourceOrdinal" : 522
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.095340791682,
+      "target" : 78983.071674122984,
+      "sourceOrdinal" : 522
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.103674083352,
+      "target" : 78983.080007456316,
+      "sourceOrdinal" : 523
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.112007375021,
+      "target" : 78983.088340789647,
+      "sourceOrdinal" : 523
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.12034066669,
+      "target" : 78983.096674122979,
+      "sourceOrdinal" : 524
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.128673958345,
+      "target" : 78983.10500745631,
+      "sourceOrdinal" : 524
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.137007291691,
+      "target" : 78983.113340789641,
+      "sourceOrdinal" : 525
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.145340666684,
+      "target" : 78983.121674122973,
+      "sourceOrdinal" : 525
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.153673916677,
+      "target" : 78983.130007456304,
+      "sourceOrdinal" : 526
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.162007291685,
+      "target" : 78983.138340789636,
+      "sourceOrdinal" : 526
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.170340625016,
+      "target" : 78983.146674122967,
+      "sourceOrdinal" : 527
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.178673833347,
+      "target" : 78983.155007456298,
+      "sourceOrdinal" : 527
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.187007250017,
+      "target" : 78983.16334078963,
+      "sourceOrdinal" : 528
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.195340416685,
+      "target" : 78983.171674122961,
+      "sourceOrdinal" : 528
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.203673750017,
+      "target" : 78983.180007456293,
+      "sourceOrdinal" : 529
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.212007500013,
+      "target" : 78983.188340789624,
+      "sourceOrdinal" : 529
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.220340333355,
+      "target" : 78983.196674122955,
+      "sourceOrdinal" : 530
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.228673708349,
+      "target" : 78983.205007456287,
+      "sourceOrdinal" : 530
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.23700704168,
+      "target" : 78983.213340789618,
+      "sourceOrdinal" : 531
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.245340291687,
+      "target" : 78983.221674122949,
+      "sourceOrdinal" : 531
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.253673625019,
+      "target" : 78983.230007456281,
+      "sourceOrdinal" : 532
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.262006916688,
+      "target" : 78983.238340789612,
+      "sourceOrdinal" : 532
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.270340208357,
+      "target" : 78983.246674122944,
+      "sourceOrdinal" : 533
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.278673541688,
+      "target" : 78983.255007456275,
+      "sourceOrdinal" : 533
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.287006833358,
+      "target" : 78983.263340789606,
+      "sourceOrdinal" : 534
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.295340166689,
+      "target" : 78983.271674122938,
+      "sourceOrdinal" : 534
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.303673500021,
+      "target" : 78983.280007456269,
+      "sourceOrdinal" : 535
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.31200679169,
+      "target" : 78983.288340789601,
+      "sourceOrdinal" : 535
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.320340083344,
+      "target" : 78983.296674122932,
+      "sourceOrdinal" : 536
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.328673375014,
+      "target" : 78983.305007456263,
+      "sourceOrdinal" : 536
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.337006833346,
+      "target" : 78983.313340789595,
+      "sourceOrdinal" : 537
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.345340000014,
+      "target" : 78983.321674122926,
+      "sourceOrdinal" : 537
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.353673333346,
+      "target" : 78983.330007456258,
+      "sourceOrdinal" : 538
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.362006583353,
+      "target" : 78983.338340789589,
+      "sourceOrdinal" : 538
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.370339916684,
+      "target" : 78983.34667412292,
+      "sourceOrdinal" : 539
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.378673208354,
+      "target" : 78983.355007456252,
+      "sourceOrdinal" : 539
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.387006541685,
+      "target" : 78983.363340789583,
+      "sourceOrdinal" : 540
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.395339833354,
+      "target" : 78983.371674122915,
+      "sourceOrdinal" : 540
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.403673125023,
+      "target" : 78983.380007456246,
+      "sourceOrdinal" : 541
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.412006458355,
+      "target" : 78983.388340789577,
+      "sourceOrdinal" : 541
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.420339750024,
+      "target" : 78983.396674122909,
+      "sourceOrdinal" : 542
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.428673083356,
+      "target" : 78983.40500745624,
+      "sourceOrdinal" : 542
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.437006416687,
+      "target" : 78983.413340789572,
+      "sourceOrdinal" : 543
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.44533966668,
+      "target" : 78983.421674122903,
+      "sourceOrdinal" : 543
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.453672916687,
+      "target" : 78983.430007456234,
+      "sourceOrdinal" : 544
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.462006333357,
+      "target" : 78983.438340789566,
+      "sourceOrdinal" : 544
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.470339625012,
+      "target" : 78983.446674122897,
+      "sourceOrdinal" : 545
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.478672916681,
+      "target" : 78983.455007456228,
+      "sourceOrdinal" : 545
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.48700620835,
+      "target" : 78983.46334078956,
+      "sourceOrdinal" : 546
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.495339500019,
+      "target" : 78983.471674122891,
+      "sourceOrdinal" : 546
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.503672791689,
+      "target" : 78983.480007456223,
+      "sourceOrdinal" : 547
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.51200612502,
+      "target" : 78983.488340789554,
+      "sourceOrdinal" : 547
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.520339416689,
+      "target" : 78983.496674122885,
+      "sourceOrdinal" : 548
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.528672666682,
+      "target" : 78983.505007456217,
+      "sourceOrdinal" : 548
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.537006125014,
+      "target" : 78983.513340789548,
+      "sourceOrdinal" : 549
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.545339291682,
+      "target" : 78983.52167412288,
+      "sourceOrdinal" : 549
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.553672666691,
+      "target" : 78983.530007456211,
+      "sourceOrdinal" : 550
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.562005958345,
+      "target" : 78983.538340789542,
+      "sourceOrdinal" : 550
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.570339250015,
+      "target" : 78983.546674122874,
+      "sourceOrdinal" : 551
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.578672541684,
+      "target" : 78983.555007456205,
+      "sourceOrdinal" : 551
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.587005875015,
+      "target" : 78983.563340789537,
+      "sourceOrdinal" : 552
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.595339166684,
+      "target" : 78983.571674122868,
+      "sourceOrdinal" : 552
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.603672500016,
+      "target" : 78983.580007456199,
+      "sourceOrdinal" : 553
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.612005791685,
+      "target" : 78983.588340789531,
+      "sourceOrdinal" : 553
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.620339125016,
+      "target" : 78983.596674122862,
+      "sourceOrdinal" : 554
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.628672416686,
+      "target" : 78983.605007456194,
+      "sourceOrdinal" : 554
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.637005875018,
+      "target" : 78983.613340789525,
+      "sourceOrdinal" : 555
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.645339083349,
+      "target" : 78983.621674122856,
+      "sourceOrdinal" : 555
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.653672333356,
+      "target" : 78983.630007456188,
+      "sourceOrdinal" : 556
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.662005666687,
+      "target" : 78983.638340789519,
+      "sourceOrdinal" : 556
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.670339000018,
+      "target" : 78983.646674122851,
+      "sourceOrdinal" : 557
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.678672250011,
+      "target" : 78983.655007456182,
+      "sourceOrdinal" : 557
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.68700554168,
+      "target" : 78983.663340789513,
+      "sourceOrdinal" : 558
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.695339041689,
+      "target" : 78983.671674122845,
+      "sourceOrdinal" : 558
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.703672208358,
+      "target" : 78983.680007456176,
+      "sourceOrdinal" : 559
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.712005583351,
+      "target" : 78983.688340789507,
+      "sourceOrdinal" : 559
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.720338833344,
+      "target" : 78983.696674122839,
+      "sourceOrdinal" : 560
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.728672250014,
+      "target" : 78983.70500745617,
+      "sourceOrdinal" : 560
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.737005458344,
+      "target" : 78983.713340789502,
+      "sourceOrdinal" : 561
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.745338666689,
+      "target" : 78983.721674122833,
+      "sourceOrdinal" : 561
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.753672000021,
+      "target" : 78983.730007456164,
+      "sourceOrdinal" : 562
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.76200529169,
+      "target" : 78983.738340789496,
+      "sourceOrdinal" : 562
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.770338625021,
+      "target" : 78983.746674122827,
+      "sourceOrdinal" : 563
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.778671916691,
+      "target" : 78983.755007456159,
+      "sourceOrdinal" : 563
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.787005250022,
+      "target" : 78983.76334078949,
+      "sourceOrdinal" : 564
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.795338583353,
+      "target" : 78983.771674122821,
+      "sourceOrdinal" : 564
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.803671875023,
+      "target" : 78983.780007456153,
+      "sourceOrdinal" : 565
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.812005125015,
+      "target" : 78983.788340789484,
+      "sourceOrdinal" : 565
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.820338416685,
+      "target" : 78983.796674122816,
+      "sourceOrdinal" : 566
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.82867204168,
+      "target" : 78983.805007456147,
+      "sourceOrdinal" : 566
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.837005125024,
+      "target" : 78983.813340789478,
+      "sourceOrdinal" : 567
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.845338416679,
+      "target" : 78983.82167412281,
+      "sourceOrdinal" : 567
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.853671708348,
+      "target" : 78983.830007456141,
+      "sourceOrdinal" : 568
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.862005125018,
+      "target" : 78983.838340789473,
+      "sourceOrdinal" : 568
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.870338333349,
+      "target" : 78983.846674122804,
+      "sourceOrdinal" : 569
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.87867166668,
+      "target" : 78983.855007456135,
+      "sourceOrdinal" : 569
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.887004958349,
+      "target" : 78983.863340789467,
+      "sourceOrdinal" : 570
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.895338250019,
+      "target" : 78983.871674122798,
+      "sourceOrdinal" : 570
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.903671541688,
+      "target" : 78983.88000745613,
+      "sourceOrdinal" : 571
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.912004833357,
+      "target" : 78983.888340789461,
+      "sourceOrdinal" : 571
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.920338166688,
+      "target" : 78983.896674122792,
+      "sourceOrdinal" : 572
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.92867150002,
+      "target" : 78983.905007456124,
+      "sourceOrdinal" : 572
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.937004875013,
+      "target" : 78983.913340789455,
+      "sourceOrdinal" : 573
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.945338083344,
+      "target" : 78983.921674122786,
+      "sourceOrdinal" : 573
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.953671375013,
+      "target" : 78983.930007456118,
+      "sourceOrdinal" : 574
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.962004708344,
+      "target" : 78983.938340789449,
+      "sourceOrdinal" : 574
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.970338000014,
+      "target" : 78983.946674122781,
+      "sourceOrdinal" : 575
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.978671333345,
+      "target" : 78983.955007456112,
+      "sourceOrdinal" : 575
+    },
+    {
+      "generated" : true,
+      "actual" : 78983.987004625014,
+      "target" : 78983.963340789443,
+      "sourceOrdinal" : 576
+    },
+    {
+      "generated" : false,
+      "actual" : 78983.995337916684,
+      "target" : 78983.971674122775,
+      "sourceOrdinal" : 576
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.003671250015,
+      "target" : 78983.980007456106,
+      "sourceOrdinal" : 577
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.012004583346,
+      "target" : 78983.988340789438,
+      "sourceOrdinal" : 577
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.020337833354,
+      "target" : 78983.996674122769,
+      "sourceOrdinal" : 578
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.028671125023,
+      "target" : 78984.0050074561,
+      "sourceOrdinal" : 578
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.037004500016,
+      "target" : 78984.013340789432,
+      "sourceOrdinal" : 579
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.045337791686,
+      "target" : 78984.021674122763,
+      "sourceOrdinal" : 579
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.053671083355,
+      "target" : 78984.030007456095,
+      "sourceOrdinal" : 580
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.062004333347,
+      "target" : 78984.038340789426,
+      "sourceOrdinal" : 580
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.070337625017,
+      "target" : 78984.046674122757,
+      "sourceOrdinal" : 581
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.078670916686,
+      "target" : 78984.055007456089,
+      "sourceOrdinal" : 581
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.087004291679,
+      "target" : 78984.06334078942,
+      "sourceOrdinal" : 582
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.095337583349,
+      "target" : 78984.071674122752,
+      "sourceOrdinal" : 582
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.103670875018,
+      "target" : 78984.080007456083,
+      "sourceOrdinal" : 583
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.112004166687,
+      "target" : 78984.088340789414,
+      "sourceOrdinal" : 583
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.120337458357,
+      "target" : 78984.096674122746,
+      "sourceOrdinal" : 584
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.12867083335,
+      "target" : 78984.105007456077,
+      "sourceOrdinal" : 584
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.137004458345,
+      "target" : 78984.113340789409,
+      "sourceOrdinal" : 585
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.145337500013,
+      "target" : 78984.12167412274,
+      "sourceOrdinal" : 585
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.15367075002,
+      "target" : 78984.130007456071,
+      "sourceOrdinal" : 586
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.162004083351,
+      "target" : 78984.138340789403,
+      "sourceOrdinal" : 586
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.170337375021,
+      "target" : 78984.146674122734,
+      "sourceOrdinal" : 587
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.178670625013,
+      "target" : 78984.155007456066,
+      "sourceOrdinal" : 587
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.187003916682,
+      "target" : 78984.163340789397,
+      "sourceOrdinal" : 588
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.195337250014,
+      "target" : 78984.171674122728,
+      "sourceOrdinal" : 588
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.203670583345,
+      "target" : 78984.18000745606,
+      "sourceOrdinal" : 589
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.212003916691,
+      "target" : 78984.188340789391,
+      "sourceOrdinal" : 589
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.220337250023,
+      "target" : 78984.196674122722,
+      "sourceOrdinal" : 590
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.228670458353,
+      "target" : 78984.205007456054,
+      "sourceOrdinal" : 590
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.237003750022,
+      "target" : 78984.213340789385,
+      "sourceOrdinal" : 591
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.245337125016,
+      "target" : 78984.221674122717,
+      "sourceOrdinal" : 591
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.253670458347,
+      "target" : 78984.230007456048,
+      "sourceOrdinal" : 592
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.262003875017,
+      "target" : 78984.238340789379,
+      "sourceOrdinal" : 592
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.270337000024,
+      "target" : 78984.246674122711,
+      "sourceOrdinal" : 593
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.278670333355,
+      "target" : 78984.255007456042,
+      "sourceOrdinal" : 593
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.287003708348,
+      "target" : 78984.263340789374,
+      "sourceOrdinal" : 594
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.295337125019,
+      "target" : 78984.271674122705,
+      "sourceOrdinal" : 594
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.303670291687,
+      "target" : 78984.280007456036,
+      "sourceOrdinal" : 595
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.312003583356,
+      "target" : 78984.288340789368,
+      "sourceOrdinal" : 595
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.32033695835,
+      "target" : 78984.296674122699,
+      "sourceOrdinal" : 596
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.328670208357,
+      "target" : 78984.305007456031,
+      "sourceOrdinal" : 596
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.337003541688,
+      "target" : 78984.313340789362,
+      "sourceOrdinal" : 597
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.345336833358,
+      "target" : 78984.321674122693,
+      "sourceOrdinal" : 597
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.353670125012,
+      "target" : 78984.330007456025,
+      "sourceOrdinal" : 598
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.362003416682,
+      "target" : 78984.338340789356,
+      "sourceOrdinal" : 598
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.370336750013,
+      "target" : 78984.346674122688,
+      "sourceOrdinal" : 599
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.378670041682,
+      "target" : 78984.355007456019,
+      "sourceOrdinal" : 599
+    },
+    {
+      "generated" : true,
+      "actual" : 78984.387003333351,
+      "target" : 78984.36334078935,
+      "sourceOrdinal" : 600
+    },
+    {
+      "generated" : false,
+      "actual" : 78984.395336625021,
+      "target" : 78984.371674122682,
+      "sourceOrdinal" : 600
+    }
+  ],
+  "orderingErrors" : 0,
+  "pacerSubmissions" : 1200,
+  "real" : 599,
+  "gameplayValidated" : false,
+  "gpuErrors" : 0,
+  "device" : "Apple M4 Pro"
+}

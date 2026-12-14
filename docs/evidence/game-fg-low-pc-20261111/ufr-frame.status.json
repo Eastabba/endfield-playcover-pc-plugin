@@ -1,0 +1,29 @@
+{
+  "vSyncRequested" : 0,
+  "vSyncSetterWrites" : 0,
+  "targetFrameRateRequested" : 120,
+  "targetFrameRateCurrent" : 120,
+  "targetFrameRateGetterReads" : 467,
+  "vSyncGetterReads" : 467,
+  "displayPresentation" : [
+    {
+      "recentP95IntervalMs" : 199.99970833305269,
+      "presentedFrames" : 22887,
+      "lifetimeWindowSeconds" : 469.66148462500132,
+      "recentIntervalCount" : 512,
+      "recentRateHz" : 14.961671692807078,
+      "recentWindowSeconds" : 34.220774958332186,
+      "lifetimeRateHz" : 48.728713656971898,
+      "layerIdentity" : "0x75c77aaa00",
+      "callbacks" : 51505,
+      "skippedOrUnpresented" : 28241,
+      "measurement" : "MTLDrawable.presentedTime via addPresentedHandler",
+      "nonIncreasingTimestamps" : 377,
+      "recentMeanIntervalMs" : 66.83745109049255
+    }
+  ],
+  "targetFrameRateSetterWrites" : 7,
+  "timeUTC" : "2026-11-11T13:52:59Z",
+  "vSyncCurrent" : 0,
+  "pid" : 65316
+}

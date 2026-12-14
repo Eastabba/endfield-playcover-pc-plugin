@@ -1,0 +1,30 @@
+{
+  "schema": "ufr.fg-30-target-control.v1",
+  "before": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+    "size": 1332,
+    "sha256": "7d920618ec45a6a0399314b099389b70e72a38435de22c32d39e983d5adfbdac",
+    "mode": 384,
+    "inode": 373745816,
+    "device": 16777231,
+    "nlink": 1
+  },
+  "after": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+    "size": 1332,
+    "sha256": "66ce5307891e8492e51b02b28d71ffff5cb7636f5a7bd8621949923881cfb4c9",
+    "mode": 384,
+    "inode": 373751238,
+    "device": 16777231,
+    "nlink": 1
+  },
+  "values": {
+    "UFR_FG": 1,
+    "UFR_FG_PRODUCER_FPS": 30,
+    "UFR_FG_HUD": 1,
+    "UFR_PC_TEXTURES": 0
+  },
+  "expectedProductGridHz": 60,
+  "reason": "bound Product display grid to 2x producer budget after 120Hz present-time-zero evidence",
+  "changedAtUTC": "2026-11-11T19:06:05Z"
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "CPU-only helper policy; no game, Metal, or container writes",
+  "sourceSHA256": "4f567290be9acf5cf9ef9063e57e436e67c0db09858c8545561f016a6491b9f7",
+  "passed": true,
+  "compileExit": 0,
+  "compileOutput": "",
+  "runExit": 0,
+  "runOutput": "product status cache policy PASS\n"
+}

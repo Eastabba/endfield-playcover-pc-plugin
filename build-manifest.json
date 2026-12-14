@@ -1,0 +1,13 @@
+{
+  "createdAtUTC": "2026-12-14T13:18:09Z",
+  "target": "arm64-apple-ios15.0-macabi",
+  "sdkVersion": "27.2",
+  "sourceSHA256": "88342b129ce35c39ceea65d96801156b950d3514915a0e3569963533d8f20722",
+  "dylibSHA256": "1cfb45794a79ed880158c9ca9987f07f36284be40ded3d07c7a22d02a513b459",
+  "embeddedAssets": [
+    {"path": "UFRCharacterSnowShaders.S", "bytes": 529, "sha256": "0c231c9e4bbdd724530d5d5c798af7ba19e30c172ad295ebfb42db4504f5add0"},
+    {"path": "UFRCharacterSnowShaders.bin", "bytes": 26662490, "sha256": "2154292f24b61a65e40c617d590bf50ed670ade1155d647349745ca64895e475"},
+    {"path": "UFRPCCharacterSnowTex.S", "bytes": 482, "sha256": "3a1f02140ccb0d8c99766e283670dd447027a0d0b7af91b5def0fcbde66d285c"},
+    {"path": "UFRPCCharacterSnowTex.bin", "bytes": 5592432, "sha256": "389ef9f4eeebc938ac692ac90c4df7561b85c96932d153602673543f9c2a39e7"}
+  ]
+}

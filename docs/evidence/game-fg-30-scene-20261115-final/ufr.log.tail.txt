@@ -1,0 +1,1200 @@
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmShadowMapTileResolution>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.884 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplitCount>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Single> params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_paramValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_defaultValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.op_Implicit static=1 return=12/System.Single params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0> field=<paramValue>k__BackingField type=12/System.Single offset=40 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0> field=<defaultValue>k__BackingField type=12/System.Single offset=44 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit0>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Single> params=3 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_paramValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_defaultValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.op_Implicit static=1 return=12/System.Single params=1 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1> field=<paramValue>k__BackingField type=12/System.Single offset=40 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1> field=<defaultValue>k__BackingField type=12/System.Single offset=44 flags=0x1
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.885 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit1>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Single> params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_paramValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_defaultValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.op_Implicit static=1 return=12/System.Single params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2> field=<paramValue>k__BackingField type=12/System.Single offset=40 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2> field=<defaultValue>k__BackingField type=12/System.Single offset=44 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit2>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Single> params=3 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_paramValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_defaultValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.op_Implicit static=1 return=12/System.Single params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3> field=<paramValue>k__BackingField type=12/System.Single offset=40 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3> field=<defaultValue>k__BackingField type=12/System.Single offset=44 flags=0x1
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.886 pid=41546] [LIGHT] SettingParameter<csmSplit3> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmSplit3>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Single> params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_paramValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_defaultValue static=0 return=12/System.Single params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.op_Implicit static=1 return=12/System.Single params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance> field=<paramValue>k__BackingField type=12/System.Single offset=40 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance> field=<defaultValue>k__BackingField type=12/System.Single offset=44 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<csmFadeInnerDistance>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.887 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<characterShadowMapResolution>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsAtlasHeight>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.888 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<hdplsScreenSpaceReduceResolution>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<asmShadowMapTileResolution>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.889 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<contactShadowEnableParam>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoEnable>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.890 pid=41546] [LIGHT] SettingParameter<gtaoQualityLevel>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrEnable>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Int32> params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_paramValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_defaultValue static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.op_Implicit static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount> field=<paramValue>k__BackingField type=8/System.Int32 offset=40 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount> field=<defaultValue>k__BackingField type=8/System.Int32 offset=44 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<ssrRayMarchingSampleCount>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.891 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<visSHHalfRez>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomEnabled>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomQuality>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<UnityEngine.HyperGryphEngineCode.BloomQuality> params=3 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_paramValue static=0 return=17/UnityEngine.HyperGryphEngineCode.BloomQuality params=0 setterCandidate=0
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomQuality>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.892 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_defaultValue static=0 return=17/UnityEngine.HyperGryphEngineCode.BloomQuality params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.op_Implicit static=1 return=17/UnityEngine.HyperGryphEngineCode.BloomQuality params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality> field=<paramValue>k__BackingField type=17/UnityEngine.HyperGryphEngineCode.BloomQuality offset=40 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality> field=<defaultValue>k__BackingField type=17/UnityEngine.HyperGryphEngineCode.BloomQuality offset=44 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<bloomQuality>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>..ctor static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Create static=1 return=21/HG.Rendering.Runtime.SettingParameter<System.Boolean> params=3 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_paramValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.set_paramValue static=0 return=1/System.Void params=1 setterCandidate=1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_defaultValue static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.set_defaultValue static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Override static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.IsOverrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.IsFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.ChangeParamValue static=0 return=2/System.Boolean params=2 setterCandidate=1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.RefreshInternal static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.OverrideWithString static=0 return=2/System.Boolean params=1 setterCandidate=1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.op_Implicit static=1 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.ToString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf> field=<paramValue>k__BackingField type=2/System.Boolean offset=40 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf> field=<defaultValue>k__BackingField type=2/System.Boolean offset=41 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>..ctor static=0 return=1/System.Void params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_featureName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_paramName static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Reset static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Refresh static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.MarkFeatureDirty static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.DumpParameterInfo static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_overrided static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.set_overrided static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_shouldRefresh static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_valueString static=0 return=14/System.String params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.get_isFromCode static=0 return=2/System.Boolean params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.AcquireParamValueInSettingTable static=0 return=1/System.Void params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.<AcquireParamValueInSettingTable>g___FindParam|24_0 static=1 return=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.HGRenderPipelineSettings.ParamInfo params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf> field=<featureName>k__BackingField type=14/System.String offset=16 flags=0x21
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf> field=<paramName>k__BackingField type=14/System.String offset=24 flags=0x21
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf> field=m_paramLookupResult type=18/HG.Rendering.Runtime.HGRenderPipelineSettingHub.SettingParameterBase.ParamLookupResult offset=32 flags=0x1
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Equals static=0 return=2/System.Boolean params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Equals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>..ctor static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.Finalize static=0 return=1/System.Void params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.GetHashCode static=0 return=8/System.Int32 params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.GetType static=0 return=18/System.Type params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.MemberwiseClone static=0 return=28/System.Object params=0 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.ReferenceEquals static=1 return=2/System.Boolean params=2 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.InternalGetHashCode static=1 return=8/System.Int32 params=1 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.FieldGetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.893 pid=41546] [LIGHT] SettingParameter<reflectionProbeUseRGBAHalf>.FieldSetter static=0 return=1/System.Void params=3 setterCandidate=0
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_shadowDistance native=0x147c84afc moduleOffset=0x10680AFC (not a file offset)
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_shadowDistance: native entry trace installed at 0x147c84afc (absolute 16-byte jump, trampoline 0x16bb58000)
+[2026-11-15 18:08:48.899 pid=41546] [DISTANCE] QualitySettings.set_shadowDistance hook installed
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_lodBias native=0x147c84e74 moduleOffset=0x10680E74 (not a file offset)
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_lodBias: native entry trace installed at 0x147c84e74 (absolute 16-byte jump, trampoline 0x16bb5c000)
+[2026-11-15 18:08:48.899 pid=41546] [DISTANCE] QualitySettings.set_lodBias hook installed
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_maximumLODLevel native=0x147c85048 moduleOffset=0x10681048 (not a file offset)
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_maximumLODLevel: native entry trace installed at 0x147c85048 (absolute 16-byte jump, trampoline 0x16bb60000)
+[2026-11-15 18:08:48.899 pid=41546] [DISTANCE] QualitySettings.set_maximumLODLevel hook installed
+[2026-11-15 18:08:48.899 pid=41546] [RT] QualitySettings.set_softVegetation native=0x147c851a4 moduleOffset=0x106811A4 (not a file offset)
+[2026-11-15 18:08:48.900 pid=41546] [RT] QualitySettings.set_softVegetation: native entry trace installed at 0x147c851a4 (absolute 16-byte jump, trampoline 0x16bb64000)
+[2026-11-15 18:08:48.900 pid=41546] [DISTANCE] QualitySettings.set_softVegetation hook installed
+[2026-11-15 18:08:48.900 pid=41546] [RT] Shader.set_globalMaximumLOD native=0x147c70f54 moduleOffset=0x1066CF54 (not a file offset)
+[2026-11-15 18:08:48.900 pid=41546] [RT] Shader.set_globalMaximumLOD: native entry trace installed at 0x147c70f54 (absolute 16-byte jump, trampoline 0x16bb68000)
+[2026-11-15 18:08:48.900 pid=41546] [DISTANCE] Shader.set_globalMaximumLOD hook installed
+[2026-11-15 18:08:48.900 pid=41546] [RT] HGCullingSystem.set_parentLODBias native=0x147cc23fc moduleOffset=0x106BE3FC (not a file offset)
+[2026-11-15 18:08:48.900 pid=41546] [RT] HGCullingSystem.set_parentLODBias: native entry trace installed at 0x147cc23fc (absolute 16-byte jump, trampoline 0x16bb6c000)
+[2026-11-15 18:08:48.900 pid=41546] [DISTANCE] HGCullingSystem.set_parentLODBias hook installed
+[2026-11-15 18:08:48.900 pid=41546] [RT] HGCullingSystem.SetArtTagLODBias native=0x147cc2440 moduleOffset=0x106BE440 (not a file offset)
+[2026-11-15 18:08:48.900 pid=41546] [RT] HGCullingSystem.SetArtTagLODBias: native entry trace installed at 0x147cc2440 (absolute 16-byte jump, trampoline 0x16bb70000)
+[2026-11-15 18:08:48.900 pid=41546] [DISTANCE] HGCullingSystem.SetArtTagLODBias hook installed
+[2026-11-15 18:08:48.900 pid=41546] [RT] HGLODStreamingSystem.set_enableLODStreamingKeepLastLODResource native=0x147cf7c5c moduleOffset=0x106F3C5C (not a file offset)
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGLODStreamingSystem.set_enableLODStreamingKeepLastLODResource: native entry trace installed at 0x147cf7c5c (absolute 16-byte jump, trampoline 0x16bb74000)
+[2026-11-15 18:08:48.901 pid=41546] [DISTANCE] HGLODStreamingSystem.set_enableLODStreamingKeepLastLODResource hook installed
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGLODStreamingSystem.set_enableLODStreaming native=0x147cf7c1c moduleOffset=0x106F3C1C (not a file offset)
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGLODStreamingSystem.set_enableLODStreaming: native entry trace installed at 0x147cf7c1c (absolute 16-byte jump, trampoline 0x16bb78000)
+[2026-11-15 18:08:48.901 pid=41546] [DISTANCE] HGLODStreamingSystem.set_enableLODStreaming hook installed
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGLODStreamingSystem.SetHLODUnloadDistance native=0x147cf7d6c moduleOffset=0x106F3D6C (not a file offset)
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGLODStreamingSystem.SetHLODUnloadDistance: native entry trace installed at 0x147cf7d6c (absolute 16-byte jump, trampoline 0x16bb7c000)
+[2026-11-15 18:08:48.901 pid=41546] [DISTANCE] HGLODStreamingSystem.SetHLODUnloadDistance hook installed
+[2026-11-15 18:08:48.901 pid=41546] [PRECISION] HGCamera.ForceOverrideCsmDistance shape static=0 returnType=1(System.Void) params=1
+[2026-11-15 18:08:48.901 pid=41546] [PRECISION] HGCamera.ForceOverrideCsmDistance param[0] type=12(System.Single) byref=0
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGGrassRender.set_grassGlobalSparsity native=0x147cf95f4 moduleOffset=0x106F55F4 (not a file offset)
+[2026-11-15 18:08:48.901 pid=41546] [RT] HGGrassRender.set_grassGlobalSparsity: native entry trace installed at 0x147cf95f4 (absolute 16-byte jump, trampoline 0x16bb80000)
+[2026-11-15 18:08:48.901 pid=41546] [DISTANCE] HGGrassRender.set_grassGlobalSparsity hook installed
+[2026-11-15 18:08:48.901 pid=41546] [DISTANCE] ready quality=1 shader=1 culling=1 streaming=1 grass=1 force=1
+[2026-11-15 18:08:48.903 pid=41546] [TEX] streamingMipmapsMaxLevelReduction getter requested=2 selected=0
+[2026-11-15 18:08:48.905 pid=41546] [HID] game settings motion=on adaptiveTrigger=on (read-only)
+[2026-11-15 18:08:48.905 pid=41546] [HID-input] read-only manager=1 flags=0x503 valid=0xfff controller=0 template=1 changing=0 suppressed=0 frames=0 unityFocus=1 autoMask=0 updates=1 checks=1
+[2026-11-15 18:08:48.905 pid=41546] main-thread initialization complete t=8.329s observeOnly=0
+[2026-11-15 18:08:48.916 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:08:48.938 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:08:49.922 pid=41546] [FX-settings] persisted choice=ON loaded; awaiting real camera
+[2026-11-15 18:08:49.922 pid=41546] [FG-settings] persisted choice=ON loaded
+[2026-11-15 18:08:49.922 pid=41546] [FX-settings] choice=ON controllerAccepted=0; GPU completion evidence remains required
+[2026-11-15 18:08:49.924 pid=41546] [TEX] streamingMipmapsMaxLevelReduction getter requested=2 selected=0
+[2026-11-15 18:08:52.908 pid=41546] [PRECISION] HGCamera.taauRTSize UnityEngine.Vector2Int raw=00000bd0,00000762 int=3024,1890 float=0.000,0.000
+[2026-11-15 18:08:52.908 pid=41546] [PRECISION] HGCamera.sceneRTSize UnityEngine.Vector2Int raw=000008dc,0000058a int=2268,1418 float=0.000,0.000
+[2026-11-15 18:08:52.908 pid=41546] [PRECISION] HGCamera.finalRTSize UnityEngine.Vector2Int raw=00000bd0,00000762 int=3024,1890 float=0.000,0.000
+[2026-11-15 18:08:52.909 pid=41546] [PRECISION] HGCamera.taauRTSizeParam type=UnityEngine.Vector4 bytes=00:00:3d:45:00:40:ec:44:2b:60:ad:39:56:b3:0a:3a
+[2026-11-15 18:08:52.909 pid=41546] [PRECISION] HGCamera.sceneRTSizeParam type=UnityEngine.Vector4 bytes=00:c0:0d:45:00:40:b1:44:e4:2a:e7:39:6c:de:38:3a
+[2026-11-15 18:08:52.909 pid=41546] [PRECISION] HGCamera.finalRTSizeParam type=UnityEngine.Vector4 bytes=00:00:3d:45:00:40:ec:44:2b:60:ad:39:56:b3:0a:3a
+[2026-11-15 18:08:52.911 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:08:52.913 pid=41546] [MTLFX] production Spatial graft armed input=2268x1418 output=3024x1890 scale=0.750 arm=1; genuine GPU completion required
+[2026-11-15 18:08:52.923 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:08:52.925 pid=41546] [GAME-FG] layer props displaySync=1 presentsWithTransaction=0 maxDrawable=3 allowsTimeout=1 drawable=3024x1890 screenMaxHz=120
+[2026-11-15 18:08:53.590 pid=41546] [HID-audio] complete PC file bank=0x86d58f96 type=30 bytes=704 original iOS SHA verified
+[2026-11-15 18:08:53.928 pid=41546] [MTLFX] spatial created descriptor=MTLFXSpatialScalerDescriptor input=2268x1418 output=3024x1890 scale=-1.000..-1.000 dynamic=0
+[2026-11-15 18:08:53.928 pid=41546] [MTLFX] spatial encodeToCommandBuffer observed count=1
+[2026-11-15 18:08:53.934 pid=41546] [MTLFX] spatial created descriptor=MTLFXSpatialScalerDescriptor input=2268x1418 output=3024x1890 scale=-1.000..-1.000 dynamic=0
+[2026-11-15 18:08:53.934 pid=41546] [MTLFX] spatial encodeToCommandBuffer observed count=2
+[2026-11-15 18:08:53.936 pid=41546] [CPP-SPATIAL] completed saved=1 path=~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-spatial-metalfx-spatial-075-native-41546-4.json error=none
+[2026-11-15 18:08:53.939 pid=41546] [CPP-SPATIAL] completed saved=1 path=~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-spatial-metalfx-spatial-075-native-41546-37.json error=none
+[2026-11-15 18:08:53.942 pid=41546] [MTLFX] spatial encodeToCommandBuffer observed count=3
+[2026-11-15 18:08:53.947 pid=41546] [CPP-SPATIAL] completed saved=1 path=~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-cpp-spatial-metalfx-spatial-075-native-41546-70.json error=none
+[2026-11-15 18:08:54.915 pid=41546] [HID-input] read-only manager=1 flags=0x507 valid=0xfff controller=0 template=1 changing=0 suppressed=0 frames=0 unityFocus=1 autoMask=0 updates=487 checks=487
+[2026-11-15 18:08:56.935 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:08:56.957 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:08:57.913 pid=41546] [HID-input] read-only manager=1 flags=0x503 valid=0xfff controller=0 template=1 changing=0 suppressed=0 frames=0 unityFocus=1 autoMask=0 updates=576 checks=576
+[2026-11-15 18:09:01.918 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:01.925 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:09:04.500 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:09:04.500 pid=41546] [DISTANCE] HGGrassRender.grassGlobalSparsity requested=1.0000 selected=1.0000
+[2026-11-15 18:09:04.517 pid=41546] [DISCORD-profile] live role=<redacted> level=<redacted> server=<redacted>
+[2026-11-15 18:09:05.223 pid=41546] [HID-audio] complete PC file bank=0xe344d683 type=30 bytes=1201 original iOS SHA verified
+[2026-11-15 18:09:06.088 pid=41546] [QUALITY] setQualityTier instance requested=1 selected=1 call=1
+[2026-11-15 18:09:06.102 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:09:06.103 pid=41546] [TRACE] supportsFamily(1010)=NO t=25.527s thread=5320326 caller=/System/Library/Extensions/AGXMetalG16X.bundle/Contents/MacOS/AGXMetalG16X+0x8CEC94
+[2026-11-15 18:09:06.103 pid=41546] [TRACE] supportsFamily(-1009)=YES t=25.527s thread=5320326 caller=/System/Library/Extensions/AGXMetalG16X.bundle/Contents/MacOS/AGXMetalG16X+0x8CECC0
+[2026-11-15 18:09:06.103 pid=41546] [TRACE] heapASOffset t=25.527s thread=5320326 caller=~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UnityFramework.framework/UnityFramework+0x12827EE8
+[2026-11-15 18:09:06.103 pid=41546] [TRACE] asEncoder t=25.528s thread=5320326 caller=/System/Volumes/Preboot/Cryptexes/OS/usr/lib/libMetalMetricsInterpose.dylib+0x3F58
+[2026-11-15 18:09:06.105 pid=41546] [MTL] AS encoder observed: AGXG16XFamilyRayTracingGPUBuilder
+[2026-11-15 18:09:06.105 pid=41546] [TRACE] asBuild3 t=25.529s thread=5320326 caller=~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Frameworks/UnityFramework.framework/UnityFramework+0x1282835C
+[2026-11-15 18:09:06.126 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:06.129 pid=41546] [FX-settings] LuaEnv changed old=0x0 new=0x79090a1508; reinstalling adapter
+[2026-11-15 18:09:06.129 pid=41546] [FX-settings] page=closed detail=ok
+[2026-11-15 18:09:06.180 pid=41546] [PRECISION] resolution policy heights 1080/1080 -> 1890/1890 using real Screen.height=1890 nativeSurface=1
+[2026-11-15 18:09:07.448 pid=41546] [GAME-FG] pair timing soft-skip ordinal=666 generated=259978.989926083 real=259978.998259250 deltaMs=8.333 genTarget=259978.978362164 realTarget=259978.995028830
+[2026-11-15 18:09:10.915 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:14.936 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:19.929 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:23.930 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:28.917 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:33.922 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:37.937 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=-1009 calls=1 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1001 calls=205604 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1002 calls=31513 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1003 calls=13197 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1004 calls=29058 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1005 calls=194 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1006 calls=100 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1007 calls=2 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1008 calls=51931 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1009 calls=80 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=1010 calls=1 first=NO
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic family=5002 calls=1 first=YES
+[2026-11-15 18:09:42.446 pid=41546] [MTL] periodic elapsed=61.870s (API call counts; delta since previous snapshot)
+[2026-11-15 18:09:42.446 pid=41546] [MTL] heapASOffset=1072 delta=1072
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asCreateSuccess=1072 delta=1072
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asCreateNil=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asEncoder=1072 delta=1072
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asBuild3=1072 delta=1072
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asRefit3=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asBuild4=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] asRefit4=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] computeASBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] vertexASBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] fragmentASBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] argumentASBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] iftCreate=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] computeIFTBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] renderIFTBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] argumentIFTBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] tableASBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] tableIFTBind=0 delta=0
+[2026-11-15 18:09:42.446 pid=41546] [MTL] commandBuffer=8396 delta=8396
+[2026-11-15 18:09:42.446 pid=41546] [MTL] commandBuffer4=1 delta=1
+[2026-11-15 18:09:42.446 pid=41546] [MTL] renderEncoder=19342 delta=19342
+[2026-11-15 18:09:42.446 pid=41546] [MTL] computeEncoder=3854 delta=3854
+[2026-11-15 18:09:42.446 pid=41546] [MTL] blitEncoder=43 delta=43
+[2026-11-15 18:09:42.446 pid=41546] [MTL] commit3=8395 delta=8395
+[2026-11-15 18:09:42.446 pid=41546] [MTL] renderEncoder4=2 delta=2
+[2026-11-15 18:09:42.446 pid=41546] [MTL] computeEncoder4=1 delta=1
+[2026-11-15 18:09:42.446 pid=41546] [MTL] queue4=2 delta=2
+[2026-11-15 18:09:42.446 pid=41546] [MTL] deviceName=158 delta=158
+[2026-11-15 18:09:42.446 pid=41546] [MTL] supportsRaytracing=1 delta=1
+[2026-11-15 18:09:42.446 pid=41546] [MTL] isiOSAppOnMac=140 delta=140
+[2026-11-15 18:09:42.446 pid=41546] [MTL] isMacCatalystApp=9 delta=9
+[2026-11-15 18:09:42.446 pid=41546] [MTL] installed class/selector pairs=136
+[2026-11-15 18:09:42.446 pid=41546] [MTL] AS activity observed; encoding/binding alone does not prove visible ray-traced output or successful GPU execution
+[2026-11-15 18:09:42.939 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:43.730 pid=41546] [GAME-FG] pair timing soft-skip ordinal=1747 generated=260015.273220083 real=260015.281553417 deltaMs=8.333 genTarget=260015.261695489 realTarget=260015.278362155
+[2026-11-15 18:09:47.928 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:52.927 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:09:56.929 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:01.927 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:02.978 pid=41546] [GAME-FG] pair timing soft-skip ordinal=2318 generated=260034.523199000 real=260034.531532250 deltaMs=8.333 genTarget=260034.511695484 realTarget=260034.528362151
+[2026-11-15 18:10:05.935 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:10.930 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:15.928 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:19.929 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:23.937 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:28.937 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:33.928 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:38.919 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:43.442 pid=41546] [MTL] periodic family=-1009 calls=1 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1001 calls=416311 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1002 calls=63425 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1003 calls=25874 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1004 calls=59159 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1005 calls=194 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1006 calls=100 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1007 calls=2 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1008 calls=107707 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1009 calls=80 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=1010 calls=1 first=NO
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic family=5002 calls=1 first=YES
+[2026-11-15 18:10:43.443 pid=41546] [MTL] periodic elapsed=122.867s (API call counts; delta since previous snapshot)
+[2026-11-15 18:10:43.443 pid=41546] [MTL] heapASOffset=2883 delta=1811
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asCreateSuccess=2883 delta=1811
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asCreateNil=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asEncoder=2883 delta=1811
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asBuild3=2883 delta=1811
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asRefit3=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asBuild4=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] asRefit4=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] computeASBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] vertexASBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] fragmentASBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] argumentASBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] iftCreate=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] computeIFTBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] renderIFTBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] argumentIFTBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] tableASBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] tableIFTBind=0 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] commandBuffer=18340 delta=9944
+[2026-11-15 18:10:43.443 pid=41546] [MTL] commandBuffer4=1 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] renderEncoder=40388 delta=21046
+[2026-11-15 18:10:43.443 pid=41546] [MTL] computeEncoder=9287 delta=5433
+[2026-11-15 18:10:43.443 pid=41546] [MTL] blitEncoder=43 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] commit3=18339 delta=9944
+[2026-11-15 18:10:43.443 pid=41546] [MTL] renderEncoder4=2 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] computeEncoder4=1 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] queue4=2 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] deviceName=158 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] supportsRaytracing=1 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] isiOSAppOnMac=149 delta=9
+[2026-11-15 18:10:43.443 pid=41546] [MTL] isMacCatalystApp=9 delta=0
+[2026-11-15 18:10:43.443 pid=41546] [MTL] installed class/selector pairs=136
+[2026-11-15 18:10:43.443 pid=41546] [MTL] AS activity observed; encoding/binding alone does not prove visible ray-traced output or successful GPU execution
+[2026-11-15 18:10:43.917 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:47.917 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:48.177 pid=41546] [GAME-FG] pair timing soft-skip ordinal=3661 generated=260079.723144250 real=260079.731477792 deltaMs=8.334 genTarget=260079.711695474 realTarget=260079.728362140
+[2026-11-15 18:10:51.939 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:10:56.937 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:01.922 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:05.922 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:08.360 pid=41546] [GAME-FG] pair timing soft-skip ordinal=4262 generated=260099.906450458 real=260099.914783750 deltaMs=8.333 genTarget=260099.895028802 realTarget=260099.911695469
+[2026-11-15 18:11:10.922 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:14.923 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:19.921 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:23.923 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:28.922 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:32.934 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:34.927 pid=41546] [GAME-FG] pair timing soft-skip ordinal=5049 generated=260126.473077917 real=260126.481411375 deltaMs=8.333 genTarget=260126.461695463 realTarget=260126.478362129
+[2026-11-15 18:11:36.943 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:40.060 pid=41546] [GAME-FG] pair timing soft-skip ordinal=5200 generated=260131.589735792 real=260131.614736250 deltaMs=25.000 genTarget=260131.578362128 realTarget=260131.595028795
+[2026-11-15 18:11:41.920 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=-1009 calls=1 first=YES
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=1001 calls=625387 first=YES
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=1002 calls=95101 first=YES
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=1003 calls=38530 first=YES
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=1004 calls=89027 first=YES
+[2026-11-15 18:11:44.442 pid=41546] [MTL] periodic family=1005 calls=194 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=1006 calls=100 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=1007 calls=2 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=1008 calls=162841 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=1009 calls=80 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=1010 calls=1 first=NO
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic family=5002 calls=1 first=YES
+[2026-11-15 18:11:44.443 pid=41546] [MTL] periodic elapsed=183.867s (API call counts; delta since previous snapshot)
+[2026-11-15 18:11:44.443 pid=41546] [MTL] heapASOffset=4691 delta=1808
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asCreateSuccess=4691 delta=1808
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asCreateNil=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asEncoder=4691 delta=1808
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asBuild3=4691 delta=1808
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asRefit3=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asBuild4=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] asRefit4=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] computeASBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] vertexASBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] fragmentASBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] argumentASBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] iftCreate=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] computeIFTBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] renderIFTBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] argumentIFTBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] tableASBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] tableIFTBind=0 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] commandBuffer=28084 delta=9744
+[2026-11-15 18:11:44.443 pid=41546] [MTL] commandBuffer4=1 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] renderEncoder=61216 delta=20828
+[2026-11-15 18:11:44.443 pid=41546] [MTL] computeEncoder=14711 delta=5424
+[2026-11-15 18:11:44.443 pid=41546] [MTL] blitEncoder=43 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] commit3=28083 delta=9744
+[2026-11-15 18:11:44.443 pid=41546] [MTL] renderEncoder4=2 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] computeEncoder4=1 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] queue4=2 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] deviceName=158 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] supportsRaytracing=1 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] isiOSAppOnMac=151 delta=2
+[2026-11-15 18:11:44.443 pid=41546] [MTL] isMacCatalystApp=9 delta=0
+[2026-11-15 18:11:44.443 pid=41546] [MTL] installed class/selector pairs=136
+[2026-11-15 18:11:44.443 pid=41546] [MTL] AS activity observed; encoding/binding alone does not prove visible ray-traced output or successful GPU execution
+[2026-11-15 18:11:45.927 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:50.924 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:54.924 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:11:58.944 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:03.942 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:08.927 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:13.925 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:17.931 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:22.944 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:27.942 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:31.944 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:36.947 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:38.694 pid=41546] [GAME-FG] pair timing soft-skip ordinal=6923 generated=260190.239634125 real=260190.247967417 deltaMs=8.333 genTarget=260190.228362115 realTarget=260190.245028781
+[2026-11-15 18:12:41.924 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=-1009 calls=2 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1001 calls=832307 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1002 calls=126453 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1003 calls=51074 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1004 calls=118587 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1005 calls=194 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1006 calls=100 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1007 calls=2 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1008 calls=217355 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1009 calls=80 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=1010 calls=2 first=NO
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic family=5002 calls=1 first=YES
+[2026-11-15 18:12:45.443 pid=41546] [MTL] periodic elapsed=244.867s (API call counts; delta since previous snapshot)
+[2026-11-15 18:12:45.443 pid=41546] [MTL] heapASOffset=6483 delta=1792
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asCreateSuccess=6483 delta=1792
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asCreateNil=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asEncoder=6483 delta=1792
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asBuild3=6483 delta=1792
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asRefit3=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asBuild4=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] asRefit4=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] computeASBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] vertexASBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] fragmentASBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] argumentASBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] iftCreate=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] computeIFTBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] renderIFTBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] argumentIFTBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] tableASBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] tableIFTBind=0 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] commandBuffer=37696 delta=9612
+[2026-11-15 18:12:45.443 pid=41546] [MTL] commandBuffer4=1 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] renderEncoder=81816 delta=20600
+[2026-11-15 18:12:45.443 pid=41546] [MTL] computeEncoder=20087 delta=5376
+[2026-11-15 18:12:45.443 pid=41546] [MTL] blitEncoder=43 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] commit3=37695 delta=9612
+[2026-11-15 18:12:45.443 pid=41546] [MTL] renderEncoder4=2 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] computeEncoder4=1 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] queue4=2 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] deviceName=158 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] supportsRaytracing=1 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] isiOSAppOnMac=151 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] isMacCatalystApp=9 delta=0
+[2026-11-15 18:12:45.443 pid=41546] [MTL] installed class/selector pairs=136
+[2026-11-15 18:12:45.443 pid=41546] [MTL] AS activity observed; encoding/binding alone does not prove visible ray-traced output or successful GPU execution
+[2026-11-15 18:12:46.943 pid=41546] [PRECISION] HGCamera.UpdateAntialiasing invoked

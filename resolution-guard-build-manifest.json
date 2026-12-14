@@ -1,0 +1,6 @@
+{
+  "createdAtUTC": "2026-12-14T13:18:10Z",
+  "target": "arm64-apple-ios15.0-macabi",
+  "sourceSHA256": "87111526955cfa5bba7fadd2b207dbda5b20e84884523b9ec4c0a9ad8163f647",
+  "dylibSHA256": "bf640f139687ed78e6b4c2b50bf6380139e74638f3e71f6c1c9da7dd9ae333ea"
+}

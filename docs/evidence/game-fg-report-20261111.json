@@ -1,0 +1,32 @@
+{
+  "scope": "CPU-only production report writer, no game or GPU interaction",
+  "bridgeSHA256": "a39ebf9e1281c2b49dcfebad94f9ae7981447f265b5f224d8a0e4fd75616856b",
+  "results": {
+    "O0": {
+      "compileExit": 0,
+      "compileOutput": "",
+      "runExit": 0,
+      "runOutput": "production FG writer: small, sampled long run, explicit oversized fallback PASS\n",
+      "passed": true
+    },
+    "O2": {
+      "compileExit": 0,
+      "compileOutput": "",
+      "runExit": 0,
+      "runOutput": "production FG writer: small, sampled long run, explicit oversized fallback PASS\n",
+      "passed": true
+    },
+    "ASanUBSan": {
+      "compileExit": 0,
+      "compileOutput": "",
+      "runExit": 0,
+      "runOutput": "production FG writer: small, sampled long run, explicit oversized fallback PASS\n",
+      "passed": true
+    },
+    "CatalystSyntax": {
+      "compileExit": 0,
+      "compileOutput": "",
+      "passed": true
+    }
+  }
+}

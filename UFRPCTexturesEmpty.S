@@ -1,0 +1,60 @@
+// Empty fallback symbols for source-only builds without the optional local
+// UFRPCTextures.part00.bin..part07.bin payload files. UFRPCTexturePackV1::OpenParts
+// treats zero-length parts as unavailable while keeping all other plugin features active.
+.section __DATA,__const
+.p2align 3
+.globl _ufr_pc_texture_blob_part_0
+.globl _ufr_pc_texture_blob_part_0_end
+.private_extern _ufr_pc_texture_blob_part_0
+.private_extern _ufr_pc_texture_blob_part_0_end
+_ufr_pc_texture_blob_part_0:
+_ufr_pc_texture_blob_part_0_end:
+
+.globl _ufr_pc_texture_blob_part_1
+.globl _ufr_pc_texture_blob_part_1_end
+.private_extern _ufr_pc_texture_blob_part_1
+.private_extern _ufr_pc_texture_blob_part_1_end
+_ufr_pc_texture_blob_part_1:
+_ufr_pc_texture_blob_part_1_end:
+
+.globl _ufr_pc_texture_blob_part_2
+.globl _ufr_pc_texture_blob_part_2_end
+.private_extern _ufr_pc_texture_blob_part_2
+.private_extern _ufr_pc_texture_blob_part_2_end
+_ufr_pc_texture_blob_part_2:
+_ufr_pc_texture_blob_part_2_end:
+
+.globl _ufr_pc_texture_blob_part_3
+.globl _ufr_pc_texture_blob_part_3_end
+.private_extern _ufr_pc_texture_blob_part_3
+.private_extern _ufr_pc_texture_blob_part_3_end
+_ufr_pc_texture_blob_part_3:
+_ufr_pc_texture_blob_part_3_end:
+
+.globl _ufr_pc_texture_blob_part_4
+.globl _ufr_pc_texture_blob_part_4_end
+.private_extern _ufr_pc_texture_blob_part_4
+.private_extern _ufr_pc_texture_blob_part_4_end
+_ufr_pc_texture_blob_part_4:
+_ufr_pc_texture_blob_part_4_end:
+
+.globl _ufr_pc_texture_blob_part_5
+.globl _ufr_pc_texture_blob_part_5_end
+.private_extern _ufr_pc_texture_blob_part_5
+.private_extern _ufr_pc_texture_blob_part_5_end
+_ufr_pc_texture_blob_part_5:
+_ufr_pc_texture_blob_part_5_end:
+
+.globl _ufr_pc_texture_blob_part_6
+.globl _ufr_pc_texture_blob_part_6_end
+.private_extern _ufr_pc_texture_blob_part_6
+.private_extern _ufr_pc_texture_blob_part_6_end
+_ufr_pc_texture_blob_part_6:
+_ufr_pc_texture_blob_part_6_end:
+
+.globl _ufr_pc_texture_blob_part_7
+.globl _ufr_pc_texture_blob_part_7_end
+.private_extern _ufr_pc_texture_blob_part_7
+.private_extern _ufr_pc_texture_blob_part_7_end
+_ufr_pc_texture_blob_part_7:
+_ufr_pc_texture_blob_part_7_end:

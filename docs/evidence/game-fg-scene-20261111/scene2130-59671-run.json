@@ -1,0 +1,46 @@
+{
+  "schema": "ufr.finite-game-fg-run.v1",
+  "startedAtUTC": "2026-11-11T13:32:00.352829+00:00",
+  "processIdentity": "Wed Nov 11 21:12:01 2026     ~/Library/Containers/io.playcover.PlayCover/Applications/com.gryphline.endfield.ios.app/Endfield",
+  "request": {
+    "schema": "ufr.game-fg.request.v1",
+    "pid": 59671,
+    "tag": "scene2130",
+    "mode": "present",
+    "frames": 240,
+    "seconds": 8.0,
+    "checks": 1,
+    "capture": 0,
+    "producerFPS": 60,
+    "presentationMode": "offscreen-queue",
+    "readinessLeadSourceIntervals": 2
+  },
+  "before": [
+    "scene2130-59671-before-ufr-frame.status.json",
+    "scene2130-59671-before-ufr-fx-settings.status.json",
+    "scene2130-59671-before-ufr-memory.status.json",
+    "scene2130-59671-before-ufr-metal.status.json",
+    "scene2130-59671-before-ufr-resolution-guard-status.json"
+  ],
+  "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=23461987)\t80%; AC attached; not charging present: true\n",
+  "diskBuildManifest": {
+    "createdAtUTC": "2026-11-11T13:08:29Z",
+    "target": "arm64-apple-ios15.0-macabi",
+    "sdkVersion": "27.2",
+    "sourceSHA256": "8eebfbdb5f6f6b0e02873b17362ce1919f0af3f42d904673f35179143879ddb4",
+    "dylibSHA256": "227ad46f91346ce4fbc00741b2fa5e60695a37735c47b765683546d67083173a"
+  },
+  "controlledGap": null,
+  "qualityAccepted": false,
+  "sustained120Verified": false,
+  "scope": "Finite request transport, real terminal counters and optional externally induced pause; scene, pixels and sustained performance require separate review.",
+  "after": [
+    "scene2130-59671-after-ufr-frame.status.json",
+    "scene2130-59671-after-ufr-fx-settings.status.json",
+    "scene2130-59671-after-ufr-memory.status.json",
+    "scene2130-59671-after-ufr-metal.status.json",
+    "scene2130-59671-after-ufr-resolution-guard-status.json"
+  ],
+  "endedAtUTC": "2026-11-11T13:32:28.477813+00:00",
+  "finiteOperationNoFailure": false
+}

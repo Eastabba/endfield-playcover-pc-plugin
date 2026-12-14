@@ -1,0 +1,47 @@
+{
+  "schema": "ufr.fg-off-control.v1",
+  "createdAtUTC": "2026-11-11T13:56:37Z",
+  "reason": "isolate persistent Product FG overhead while retaining MetalFX and other settings",
+  "changedKeys": {
+    "UFR_FG": [
+      1,
+      0
+    ]
+  },
+  "configBefore": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+    "size": 1531,
+    "sha256": "4a555c826e6b3627a21e1c7a8d8e187360e376c5bd1ad7be897f0c887cfc7ede",
+    "mode": 384,
+    "inode": 373550673,
+    "device": 16777231,
+    "nlink": 1
+  },
+  "configAfter": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/tmp/ufr-config.json",
+    "size": 1531,
+    "sha256": "588e2c14d7117e08fb1e4a2713f3b3c50343aebafb2d0e76d173e42a3ff24f98",
+    "mode": 384,
+    "inode": 373574369,
+    "device": 16777231,
+    "nlink": 1
+  },
+  "preferenceBefore": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/Library/Application Support/UnityFPSResolutionUnlocker/frame-generation.json",
+    "size": 49,
+    "sha256": "bb68b48c20c8ba90529c58c6c5fc288540dc7c1151e2496ffab70039a3e3b38d",
+    "mode": 384,
+    "inode": 372236040,
+    "device": 16777231,
+    "nlink": 1
+  },
+  "preferenceAfter": {
+    "path": "~/Library/Containers/com.gryphline.endfield.ios/Data/Library/Application Support/UnityFPSResolutionUnlocker/frame-generation.json",
+    "size": 50,
+    "sha256": "49191f88c878570a27c4d3c46ba3dbee31dcc3a2799ce1322a1d810f153d7748",
+    "mode": 384,
+    "inode": 373574370,
+    "device": 16777231,
+    "nlink": 1
+  }
+}

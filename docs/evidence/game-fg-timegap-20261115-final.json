@@ -1,0 +1,85 @@
+{
+  "schema": "ufr.fg-timegap-regression.v1",
+  "bridgeSHA256": "4f567290be9acf5cf9ef9063e57e436e67c0db09858c8545561f016a6491b9f7",
+  "scope": "Actual production pre-freeze control flow plus actual FI CPU Policy; no Metal device/GPU/display result claimed.",
+  "passed": true,
+  "runs": [
+    {
+      "name": "O0",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: sane ordinal gaps continue history, reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "O2",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: sane ordinal gaps continue history, reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "asan-ubsan",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 0,
+      "stdout": "PASS actual bridge time-gap recovery: sane ordinal gaps continue history, reseed/two warmups/candidate, finite budget/deadline, unfinished/projection/path/ordinal/queue failures\n",
+      "stderr": ""
+    },
+    {
+      "name": "Catalyst",
+      "compileExit": 0,
+      "compilerOutput": ""
+    },
+    {
+      "name": "missing-reset",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 130: Boundary(s,&f,c,202)\n"
+    },
+    {
+      "name": "reset-normal-intervals",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 152: s.historyResetCount==0&&s.stream->resets==0\n"
+    },
+    {
+      "name": "hide-unfinished-UI",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 200: !Boundary(pending,&f,Camera(),202)\n"
+    },
+    {
+      "name": "hide-projection-change",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 195: !Boundary(s,&f,c,202)\n"
+    },
+    {
+      "name": "reset-invalid-camera",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 195: s.stream->resets==0&&s.historyResetCount==0\n"
+    },
+    {
+      "name": "hide-ui-ordinal-skip",
+      "compileExit": 0,
+      "compilerOutput": "",
+      "runExit": 1,
+      "stdout": "",
+      "stderr": "FAIL line 158: s.historyResetCount==0&&s.stream->resets==0\n"
+    }
+  ]
+}
